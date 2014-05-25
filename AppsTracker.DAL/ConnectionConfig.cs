@@ -7,9 +7,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Task_Logger_Pro.Utils
+namespace AppsTracker.DAL
 {
-    static class ConnectionConfig
+    public static class ConnectionConfig
     {
         public static void CheckConnection()
         {
@@ -27,10 +27,9 @@ namespace Task_Logger_Pro.Utils
 
                 config.ConnectionStrings.ConnectionStrings.Add(new ConnectionStringSettings("AppsEntities", sqlBuilder.ConnectionString));
 
-                config.Save();
+                config.Save(ConfigurationSaveMode.Full, true);
+                ToggleConfigEncryption();
             }
-
-            ToggleConfigEncryption();
         }
 
         static void ToggleConfigEncryption()
