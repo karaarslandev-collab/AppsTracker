@@ -26,6 +26,7 @@ namespace Task_Logger_Pro.Controls
 
 
         #region Animations
+
         private void ScaleLoaded()
         {
             DoubleAnimation scaleX = new DoubleAnimation(0.3, 1.0, new Duration(TimeSpan.FromSeconds(0.5)));
