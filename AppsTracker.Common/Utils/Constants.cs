@@ -10,12 +10,11 @@ using System.Threading.Tasks;
 
 namespace AppsTracker
 {
-    internal class Constants
+    public class Constants
     {
-        internal const string APP_NAME = "Apps tracker";
-        internal const string CMD_ARGS_AUTOSTART = "AUTOSTART";
-        internal const int SECONDS_IN_MINUTE = 60;
-        internal const int MILISECONDS_IN_SECOND = 1000;
-
+        public const string APP_NAME = "Apps tracker";
+        public const string CMD_ARGS_AUTOSTART = "AUTOSTART";
+        public const int SECONDS_IN_MINUTE = 60;
+        public const int MILISECONDS_IN_SECOND = 1000;
     }
 }

@@ -4,10 +4,10 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace AppsTracker.Hooks
+namespace AppsTracker.Exceptions
 {
-    public abstract class HookBase
+    interface ILogger
     {
-        protected abstract void SetHook();
+        void Log(Exception ex);
     }
 }
