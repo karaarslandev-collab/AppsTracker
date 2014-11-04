@@ -32263,20 +32263,23 @@
         <member name="P:AppsTracker.Fakes.ShimApp._ctorb__1">
             <summary>Sets the shim of App.&lt;.ctor&gt;b__1()</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp._ctorb__2ObjectPropertyChangedEventArgs">
-            <summary>Sets the shim of App.&lt;.ctor&gt;b__2(Object s, PropertyChangedEventArgs e)</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp._ctorb__2">
+            <summary>Sets the shim of App.&lt;.ctor&gt;b__2()</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp._ctorb__3">
-            <summary>Sets the shim of App.&lt;.ctor&gt;b__3()</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp._ctorb__3ObjectPropertyChangedEventArgs">
+            <summary>Sets the shim of App.&lt;.ctor&gt;b__3(Object s, PropertyChangedEventArgs e)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp._ctorb__4ObjectStartupEventArgs">
-            <summary>Sets the shim of App.&lt;.ctor&gt;b__4(Object s, StartupEventArgs e)</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp._ctorb__4">
+            <summary>Sets the shim of App.&lt;.ctor&gt;b__4()</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp._ctorb__5ObjectSessionEndingCancelEventArgs">
-            <summary>Sets the shim of App.&lt;.ctor&gt;b__5(Object s, SessionEndingCancelEventArgs e)</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp._ctorb__5ObjectStartupEventArgs">
+            <summary>Sets the shim of App.&lt;.ctor&gt;b__5(Object s, StartupEventArgs e)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp._ctorb__6ObjectEventArgs">
-            <summary>Sets the shim of App.&lt;.ctor&gt;b__6(Object s, EventArgs e)</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp._ctorb__6ObjectSessionEndingCancelEventArgs">
+            <summary>Sets the shim of App.&lt;.ctor&gt;b__6(Object s, SessionEndingCancelEventArgs e)</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimApp._ctorb__7ObjectEventArgs">
+            <summary>Sets the shim of App.&lt;.ctor&gt;b__7(Object s, EventArgs e)</summary>
         </member>
         <member name="T:AppsTracker.Fakes.ShimApp.AllInstances">
             <summary>Define shims for all instances members</summary>
@@ -32341,14 +32344,14 @@
         <member name="P:AppsTracker.Fakes.ShimApp.AllInstances.ShowHideTrayIcon">
             <summary>Sets the shim of App.ShowHideTrayIcon()</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp.AllInstances._ctorb__2ObjectPropertyChangedEventArgs">
-            <summary>Sets the shim of App.&lt;.ctor&gt;b__2(Object s, PropertyChangedEventArgs e)</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp.AllInstances._ctorb__3ObjectPropertyChangedEventArgs">
+            <summary>Sets the shim of App.&lt;.ctor&gt;b__3(Object s, PropertyChangedEventArgs e)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp.AllInstances._ctorb__5ObjectSessionEndingCancelEventArgs">
-            <summary>Sets the shim of App.&lt;.ctor&gt;b__5(Object s, SessionEndingCancelEventArgs e)</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp.AllInstances._ctorb__6ObjectSessionEndingCancelEventArgs">
+            <summary>Sets the shim of App.&lt;.ctor&gt;b__6(Object s, SessionEndingCancelEventArgs e)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp.AllInstances._ctorb__6ObjectEventArgs">
-            <summary>Sets the shim of App.&lt;.ctor&gt;b__6(Object s, EventArgs e)</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp.AllInstances._ctorb__7ObjectEventArgs">
+            <summary>Sets the shim of App.&lt;.ctor&gt;b__7(Object s, EventArgs e)</summary>
         </member>
         <member name="T:AppsTracker.Fakes.ShimBlockedProcessMultiConverter">
             <summary>Shim type of AppsTracker.BlockedProcessMultiConverter</summary>
@@ -34567,21 +34570,6 @@
         <member name="P:AppsTracker.Fakes.ShimExtensionMethods.Behavior">
             <summary>Assigns the behavior for all methods of the shimmed type</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.CheckIfAppExistsDbSetOfAplicationAplicationUzer">
-            <summary>Sets the shim of ExtensionMethods.CheckIfAppExists(DbSet`1&lt;Aplication&gt; collection, Aplication item, Uzer uzer)</summary>
-        </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.CheckIfAppExistsDbSetOfAplicationStringUzer">
-            <summary>Sets the shim of ExtensionMethods.CheckIfAppExists(DbSet`1&lt;Aplication&gt; collection, String appName, Uzer uzer)</summary>
-        </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.CheckIfUserExistsDbSetOfUzerString">
-            <summary>Sets the shim of ExtensionMethods.CheckIfUserExists(DbSet`1&lt;Uzer&gt; collection, String username)</summary>
-        </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.CheckIfWindowExistsDbSetOfWindowStringInt32">
-            <summary>Sets the shim of ExtensionMethods.CheckIfWindowExists(DbSet`1&lt;Window&gt; collection, String windowTitle, Int32 appID)</summary>
-        </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.CheckIfWindowExistsDbSetOfWindowWindowInt32">
-            <summary>Sets the shim of ExtensionMethods.CheckIfWindowExists(DbSet`1&lt;Window&gt; collection, Window item, Int32 appID)</summary>
-        </member>
         <member name="P:AppsTracker.Fakes.ShimExtensionMethods.ConvertToDoubleScreenShotInterval">
             <summary>Sets the shim of ExtensionMethods.ConvertToDouble(ScreenShotInterval interval)</summary>
         </member>
@@ -34597,21 +34585,6 @@
         <member name="P:AppsTracker.Fakes.ShimExtensionMethods.CovertToDoubleEmailInterval">
             <summary>Sets the shim of ExtensionMethods.CovertToDouble(EmailInterval interval)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.GetAllAppDurationDbSetOfAplication">
-            <summary>Sets the shim of ExtensionMethods.GetAllAppDuration(DbSet`1&lt;Aplication&gt; collection)</summary>
-        </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.GetAllWindowDurationDbSetOfWindow">
-            <summary>Sets the shim of ExtensionMethods.GetAllWindowDuration(DbSet`1&lt;Window&gt; collection)</summary>
-        </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.GetAllWindowDurationIEnumerableOfWindow">
-            <summary>Sets the shim of ExtensionMethods.GetAllWindowDuration(IEnumerable`1&lt;Window&gt; collection)</summary>
-        </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.GetAppDurationAplication">
-            <summary>Sets the shim of ExtensionMethods.GetAppDuration(Aplication aplication)</summary>
-        </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.GetWindowDurationWindow">
-            <summary>Sets the shim of ExtensionMethods.GetWindowDuration(Window window)</summary>
-        </member>
         <member name="P:AppsTracker.Fakes.ShimExtensionMethods.InvokeSafelyEventHandlerObjectEventArgs">
             <summary>Sets the shim of ExtensionMethods.InvokeSafely(EventHandler handler, Object sender, EventArgs args)</summary>
         </member>
@@ -34620,9 +34593,6 @@
         </member>
         <member name="P:AppsTracker.Fakes.ShimExtensionMethods.ResetDispatcherTimer">
             <summary>Sets the shim of ExtensionMethods.Reset(DispatcherTimer timer)</summary>
-        </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.ResetTimer">
-            <summary>Sets the shim of ExtensionMethods.Reset(Timer timer)</summary>
         </member>
         <member name="P:AppsTracker.Fakes.ShimExtensionMethods.RunningLoggingStatus">
             <summary>Sets the shim of ExtensionMethods.Running(LoggingStatus status)</summary>
@@ -39433,6 +39403,12 @@
         <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.Bind(System.IDisposable)">
             <summary>Binds the members of the interface to the shim.</summary>
         </member>
+        <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.LoadAsyncOf1FuncOfM0ActionOfM0Boolean``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Func{System.Func{``0},System.Action{``0},System.Boolean,System.Threading.Tasks.Task})">
+            <summary>Sets the shim of ViewModelBase.LoadAsync(Func`1&lt;!!0&gt; getter, Action`1&lt;!!0&gt; onComplete, Boolean captureContext)</summary>
+        </member>
+        <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.LoadOf1FuncOfM0ActionOfM0Boolean``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{System.Func{``0},System.Action{``0},System.Boolean})">
+            <summary>Sets the shim of ViewModelBase.Load(Func`1&lt;!!0&gt; getter, Action`1&lt;!!0&gt; onComplete, Boolean captureContext)</summary>
+        </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.Behavior">
             <summary>Assigns the behavior for all methods of the shimmed type</summary>
         </member>
@@ -39445,14 +39421,32 @@
         <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.Disposing">
             <summary>Sets the shim of ViewModelBase.Disposing()</summary>
         </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.WorkingGet">
+            <summary>Sets the shim of ViewModelBase.get_Working()</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.WorkingSetBoolean">
+            <summary>Sets the shim of ViewModelBase.set_Working(Boolean value)</summary>
+        </member>
         <member name="T:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances">
             <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.LoadAsyncOf1FuncOfM0ActionOfM0Boolean``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Func{AppsTracker.MVVM.ViewModelBase,System.Func{``0},System.Action{``0},System.Boolean,System.Threading.Tasks.Task})">
+            <summary>Sets the shim of ViewModelBase.LoadAsync(Func`1&lt;!!0&gt; getter, Action`1&lt;!!0&gt; onComplete, Boolean captureContext)</summary>
+        </member>
+        <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.LoadOf1FuncOfM0ActionOfM0Boolean``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{AppsTracker.MVVM.ViewModelBase,System.Func{``0},System.Action{``0},System.Boolean})">
+            <summary>Sets the shim of ViewModelBase.Load(Func`1&lt;!!0&gt; getter, Action`1&lt;!!0&gt; onComplete, Boolean captureContext)</summary>
         </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.Dispose">
             <summary>Sets the shim of ViewModelBase.Dispose()</summary>
         </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.Disposing">
             <summary>Sets the shim of ViewModelBase.Disposing()</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.WorkingGet">
+            <summary>Sets the shim of ViewModelBase.get_Working()</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.WorkingSetBoolean">
+            <summary>Sets the shim of ViewModelBase.set_Working(Boolean value)</summary>
         </member>
         <member name="T:AppsTracker.MVVM.Fakes.StubDelegateCommand">
             <summary>Stub type of AppsTracker.MVVM.DelegateCommand</summary>
