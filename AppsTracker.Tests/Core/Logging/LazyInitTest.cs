@@ -12,35 +12,35 @@ using Microsoft.VisualStudio.TestTools.UnitTesting;
 namespace AppsTracker.Tests.Core.Logging
 {
     [TestClass]
-    public class ServiceWrapTest
+    public class LazyInitTest
     {
         bool _testEventFired = false;
         bool _disposeEventFired = false;
 
         [TestMethod]
-        public void TestService()
+        public void TestLazyInit()
         {
-            ServiceWrap<DisposableMock> service = new ServiceWrap<DisposableMock>(() => new DisposableMock(),
+            LazyInit<DisposableMock> mockDisposable = new LazyInit<DisposableMock>(() => new DisposableMock(),
                 d => { d.TestEvent += d_TestEvent; d.DisposeTestEvent += d_DisposeTestEvent; },
-                d => { d.DisposeTestEvent -= d_TestEvent; });
+                d => { d.TestEvent -= d_TestEvent; });
 
-            service.Enabled = true;
+            mockDisposable.Enabled = true;
 
-            service.CallOnService(s => s.FireEvent());
+            mockDisposable.CallOn(s => s.FireEvent());
 
             Assert.IsTrue(_testEventFired, "On Init service method failed");
 
-            service.Enabled = false;
+            mockDisposable.Enabled = false;
 
             Assert.IsTrue(_disposeEventFired, "On Dispose service method failed");
 
-            service.CallOnService(s => s.FireEvent());
+            mockDisposable.CallOn(s => s.FireEvent());
 
             Assert.IsTrue(_testEventFired, "Call on action should have failed");
 
-            var mock = service.Component;
+            var mock = mockDisposable.Component;
 
-            service.CallOnService(s => s.FireEvent());
+            mockDisposable.CallOn(s => s.FireEvent());
 
             Assert.IsFalse(_testEventFired, "Init on property failed");
         }

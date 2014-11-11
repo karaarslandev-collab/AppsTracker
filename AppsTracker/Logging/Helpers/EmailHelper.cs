@@ -9,13 +9,14 @@ using System.Net.Mail;
 using System.Threading.Tasks;
 using System.Timers;
 using System.Web.UI;
+
 using AppsTracker.DAL;
 using AppsTracker.DAL.Service;
 using AppsTracker.Models.EntityModels;
 
 namespace AppsTracker.Logging
 {
-    internal sealed class EmailService : IDisposable
+    internal sealed class EmailHelper : IDisposable
     {
         #region Fields
 
@@ -142,7 +143,7 @@ namespace AppsTracker.Logging
 
         #region Constructor
 
-        public EmailService()
+        public EmailHelper()
         {
             _service = ServiceFactory.Get<IAppsService>();
 

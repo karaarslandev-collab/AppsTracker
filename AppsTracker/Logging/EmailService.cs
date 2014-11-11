@@ -7,13 +7,13 @@ using AppsTracker.Models.Proxy;
 
 namespace AppsTracker.Logging
 {
-    internal sealed class EmailHelper : IComponent
+    internal sealed class EmailService : IComponent
     {
-        ServiceWrap<EmailService> _emailService;
+        LazyInit<EmailHelper> _emailService;
 
-        public EmailHelper(ISettings settings)
+        public EmailService(ISettings settings)
         {
-            _emailService = new ServiceWrap<EmailService>(() => new EmailService());
+            _emailService = new LazyInit<EmailHelper>(() => new EmailHelper());
             Configure(settings);
         }
 
@@ -44,7 +44,7 @@ namespace AppsTracker.Logging
         }
 
 
-        public void SetLoggingEnabled(bool enabled)
+        public void SetComponentEnabled(bool enabled)
         {
             //do nothing
         }

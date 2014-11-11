@@ -47,7 +47,7 @@ namespace AppsTracker.Logging
 
         public AppBlocker()
         {
-            Mediator.Register(MediatorMessages.AppsToBlockChanged, new Action<List<AppsToBlock>>(RefreshAppsToBlock));
+            Mediator.Register(MediatorMessages.AppsToBlockChanged, new Action<IList<AppsToBlock>>(RefreshAppsToBlock));
             WqlEventQuery query = new WqlEventQuery("__InstanceCreationEvent", new TimeSpan(0, 0, 1), "TargetInstance isa \"Win32_Process\"");
             _managementEventWatcher = new ManagementEventWatcher();
             _managementEventWatcher.Query = query;
@@ -70,7 +70,7 @@ namespace AppsTracker.Logging
             _managementEventWatcher.EventArrived -= processStartEvent_EventArrived;
         }
 
-        public void RefreshAppsToBlock(List<AppsToBlock> appsToBlockList)
+        public void RefreshAppsToBlock(IList<AppsToBlock> appsToBlockList)
         {
             _appsToBlockList = appsToBlockList;
             BlockAsync();
@@ -186,7 +186,7 @@ namespace AppsTracker.Logging
         }
 
 
-        public void SetLoggingEnabled(bool enabled)
+        public void SetComponentEnabled(bool enabled)
         {
             
         }
