@@ -39400,9 +39400,6 @@
         <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.LoadAsyncOf1FuncOfM0ActionOfM0Boolean``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Func{System.Func{``0},System.Action{``0},System.Boolean,System.Threading.Tasks.Task})">
             <summary>Sets the shim of ViewModelBase.LoadAsync(Func`1&lt;!!0&gt; getter, Action`1&lt;!!0&gt; onComplete, Boolean captureContext)</summary>
         </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.LoadOf1FuncOfM0ActionOfM0Boolean``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{System.Func{``0},System.Action{``0},System.Boolean})">
-            <summary>Sets the shim of ViewModelBase.Load(Func`1&lt;!!0&gt; getter, Action`1&lt;!!0&gt; onComplete, Boolean captureContext)</summary>
-        </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.Behavior">
             <summary>Assigns the behavior for all methods of the shimmed type</summary>
         </member>
@@ -39426,9 +39423,6 @@
         </member>
         <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.LoadAsyncOf1FuncOfM0ActionOfM0Boolean``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Func{AppsTracker.MVVM.ViewModelBase,System.Func{``0},System.Action{``0},System.Boolean,System.Threading.Tasks.Task})">
             <summary>Sets the shim of ViewModelBase.LoadAsync(Func`1&lt;!!0&gt; getter, Action`1&lt;!!0&gt; onComplete, Boolean captureContext)</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.LoadOf1FuncOfM0ActionOfM0Boolean``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{AppsTracker.MVVM.ViewModelBase,System.Func{``0},System.Action{``0},System.Boolean})">
-            <summary>Sets the shim of ViewModelBase.Load(Func`1&lt;!!0&gt; getter, Action`1&lt;!!0&gt; onComplete, Boolean captureContext)</summary>
         </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.Dispose">
             <summary>Sets the shim of ViewModelBase.Dispose()</summary>
@@ -39616,6 +39610,9 @@
         <member name="M:AppsTracker.MVVM.Fakes.StubViewModelBase.InitializeStub">
             <summary>Initializes a new instance of type StubViewModelBase</summary>
         </member>
+        <member name="F:AppsTracker.MVVM.Fakes.StubViewModelBase.TitleGet">
+            <summary>Sets the stub of ViewModelBase.get_Title()</summary>
+        </member>
         <member name="M:AppsTracker.MVVM.Fakes.StubViewModelBase.VerifyPropertyName(System.String)">
             <summary>Sets the stub of ObservableObject.VerifyPropertyName(String propertyName)</summary>
         </member>
@@ -39630,6 +39627,9 @@
         </member>
         <member name="P:AppsTracker.MVVM.Fakes.StubViewModelBase.InstanceObserver">
             <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.StubViewModelBase.Title">
+            <summary>Sets the stub of ViewModelBase.get_Title()</summary>
         </member>
         <member name="T:AppsTracker.Pages.Views.ChartViews.Fakes.ShimAppByDayView">
             <summary>Shim type of AppsTracker.Pages.Views.ChartViews.AppByDayView</summary>
@@ -59351,162 +59351,6 @@
             <summary>Gets or sets the instance behavior.</summary>
         </member>
         <member name="P:AppsTracker.Utils.Fakes.StubListViewBehavior.InstanceObserver">
-            <summary>Gets or sets the instance observer.</summary>
-        </member>
-        <member name="T:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel">
-            <summary>Shim type of AppsTracker.ViewModels.Settings_licenseViewModel</summary>
-        </member>
-        <member name="M:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.#ctor">
-            <summary>Initializes a new shim instance</summary>
-        </member>
-        <member name="M:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.#ctor(AppsTracker.ViewModels.Settings_licenseViewModel)">
-            <summary>Initializes a new shim for the given instance</summary>
-        </member>
-        <member name="M:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.BehaveAsCurrent">
-            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="M:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.BehaveAsNotImplemented">
-            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="M:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.Bind(System.ComponentModel.INotifyPropertyChanged)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="M:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.Bind(System.IDisposable)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.ApplyLicenseCommandGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_ApplyLicenseCommand()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.ApplyLicenseObject">
-            <summary>Sets the shim of Settings_licenseViewModel.ApplyLicense(Object parameter)</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.Behavior">
-            <summary>Assigns the behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.Constructor">
-            <summary>Sets the shim of Settings_licenseViewModel.Settings_licenseViewModel()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.CreateLicenceStringString">
-            <summary>Sets the shim of Settings_licenseViewModel.CreateLicence(String username, String license)</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.GetLicense">
-            <summary>Sets the shim of Settings_licenseViewModel.GetLicense()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.GetLicenseCommandGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_GetLicenseCommand()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.IsContentLoadedGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_IsContentLoaded()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.IsContentLoadedSetBoolean">
-            <summary>Sets the shim of Settings_licenseViewModel.set_IsContentLoaded(Boolean value)</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.IsPopupLicenseOpenGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_IsPopupLicenseOpen()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.IsPopupLicenseOpenSetBoolean">
-            <summary>Sets the shim of Settings_licenseViewModel.set_IsPopupLicenseOpen(Boolean value)</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.LicenceGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_Licence()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.LicenceSetBoolean">
-            <summary>Sets the shim of Settings_licenseViewModel.set_Licence(Boolean value)</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.LoadContent">
-            <summary>Sets the shim of Settings_licenseViewModel.LoadContent()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.ShowHidePopup">
-            <summary>Sets the shim of Settings_licenseViewModel.ShowHidePopup()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.ShowHidePopupLicenceCommandGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_ShowHidePopupLicenceCommand()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.TitleGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_Title()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.UserSettingsGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_UserSettings()</summary>
-        </member>
-        <member name="T:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances">
-            <summary>Define shims for all instances members</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.ApplyLicenseCommandGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_ApplyLicenseCommand()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.ApplyLicenseObject">
-            <summary>Sets the shim of Settings_licenseViewModel.ApplyLicense(Object parameter)</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.CreateLicenceStringString">
-            <summary>Sets the shim of Settings_licenseViewModel.CreateLicence(String username, String license)</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.GetLicense">
-            <summary>Sets the shim of Settings_licenseViewModel.GetLicense()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.GetLicenseCommandGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_GetLicenseCommand()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.IsContentLoadedGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_IsContentLoaded()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.IsContentLoadedSetBoolean">
-            <summary>Sets the shim of Settings_licenseViewModel.set_IsContentLoaded(Boolean value)</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.IsPopupLicenseOpenGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_IsPopupLicenseOpen()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.IsPopupLicenseOpenSetBoolean">
-            <summary>Sets the shim of Settings_licenseViewModel.set_IsPopupLicenseOpen(Boolean value)</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.LicenceGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_Licence()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.LicenceSetBoolean">
-            <summary>Sets the shim of Settings_licenseViewModel.set_Licence(Boolean value)</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.LoadContent">
-            <summary>Sets the shim of Settings_licenseViewModel.LoadContent()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.ShowHidePopup">
-            <summary>Sets the shim of Settings_licenseViewModel.ShowHidePopup()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.ShowHidePopupLicenceCommandGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_ShowHidePopupLicenceCommand()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.TitleGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_Title()</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.ShimSettings_licenseViewModel.AllInstances.UserSettingsGet">
-            <summary>Sets the shim of Settings_licenseViewModel.get_UserSettings()</summary>
-        </member>
-        <member name="T:AppsTracker.ViewModels.Fakes.StubSettings_licenseViewModel">
-            <summary>Stub type of AppsTracker.ViewModels.Settings_licenseViewModel</summary>
-        </member>
-        <member name="M:AppsTracker.ViewModels.Fakes.StubSettings_licenseViewModel.#ctor">
-            <summary>Initializes a new instance</summary>
-        </member>
-        <member name="M:AppsTracker.ViewModels.Fakes.StubSettings_licenseViewModel.Disposing">
-            <summary>Sets the stub of ViewModelBase.Disposing()</summary>
-        </member>
-        <member name="F:AppsTracker.ViewModels.Fakes.StubSettings_licenseViewModel.Disposing01">
-            <summary>Sets the stub of ViewModelBase.Disposing()</summary>
-        </member>
-        <member name="M:AppsTracker.ViewModels.Fakes.StubSettings_licenseViewModel.InitializeStub">
-            <summary>Initializes a new instance of type StubSettings_licenseViewModel</summary>
-        </member>
-        <member name="M:AppsTracker.ViewModels.Fakes.StubSettings_licenseViewModel.VerifyPropertyName(System.String)">
-            <summary>Sets the stub of ObservableObject.VerifyPropertyName(String propertyName)</summary>
-        </member>
-        <member name="F:AppsTracker.ViewModels.Fakes.StubSettings_licenseViewModel.VerifyPropertyNameString">
-            <summary>Sets the stub of ObservableObject.VerifyPropertyName(String propertyName)</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.StubSettings_licenseViewModel.CallBase">
-            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.StubSettings_licenseViewModel.InstanceBehavior">
-            <summary>Gets or sets the instance behavior.</summary>
-        </member>
-        <member name="P:AppsTracker.ViewModels.Fakes.StubSettings_licenseViewModel.InstanceObserver">
             <summary>Gets or sets the instance observer.</summary>
         </member>
         <member name="T:AppsTracker.Views.Fakes.ShimAppDetailedView">
