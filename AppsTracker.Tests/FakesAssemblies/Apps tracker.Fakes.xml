@@ -38683,8 +38683,8 @@
         <member name="P:AppsTracker.Hooks.Fakes.ShimWinHook.EnableHookBoolean">
             <summary>Sets the shim of WinHook.EnableHook(Boolean enable)</summary>
         </member>
-        <member name="P:AppsTracker.Hooks.Fakes.ShimWinHook.GetProcessIntPtr">
-            <summary>Sets the shim of WinHook.GetProcess(IntPtr hWnd)</summary>
+        <member name="P:AppsTracker.Hooks.Fakes.ShimWinHook.GetProcessFromHandleIntPtr">
+            <summary>Sets the shim of WinHook.GetProcessFromHandle(IntPtr hWnd)</summary>
         </member>
         <member name="P:AppsTracker.Hooks.Fakes.ShimWinHook.HookProcAddEventHandlerOfWinHookArgs">
             <summary>Sets the shim of WinHook.add_HookProc(EventHandler`1&lt;WinHookArgs&gt; value)</summary>
@@ -38710,8 +38710,8 @@
         <member name="P:AppsTracker.Hooks.Fakes.ShimWinHook.AllInstances.EnableHookBoolean">
             <summary>Sets the shim of WinHook.EnableHook(Boolean enable)</summary>
         </member>
-        <member name="P:AppsTracker.Hooks.Fakes.ShimWinHook.AllInstances.GetProcessIntPtr">
-            <summary>Sets the shim of WinHook.GetProcess(IntPtr hWnd)</summary>
+        <member name="P:AppsTracker.Hooks.Fakes.ShimWinHook.AllInstances.GetProcessFromHandleIntPtr">
+            <summary>Sets the shim of WinHook.GetProcessFromHandle(IntPtr hWnd)</summary>
         </member>
         <member name="P:AppsTracker.Hooks.Fakes.ShimWinHook.AllInstances.HookProcAddEventHandlerOfWinHookArgs">
             <summary>Sets the shim of WinHook.add_HookProc(EventHandler`1&lt;WinHookArgs&gt; value)</summary>
