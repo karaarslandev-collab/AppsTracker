@@ -400,6 +400,9 @@
         <member name="P:AppsTracker.Controls.Fakes.ShimDBCleanerWindow.Constructor">
             <summary>Sets the shim of DBCleanerWindow.DBCleanerWindow()</summary>
         </member>
+        <member name="P:AppsTracker.Controls.Fakes.ShimDBCleanerWindow.DeleteOldScreenshotsInt32">
+            <summary>Sets the shim of DBCleanerWindow.DeleteOldScreenshots(Int32 days)</summary>
+        </member>
         <member name="P:AppsTracker.Controls.Fakes.ShimDBCleanerWindow.InitializeComponent">
             <summary>Sets the shim of DBCleanerWindow.InitializeComponent()</summary>
         </member>
@@ -429,6 +432,9 @@
         </member>
         <member name="T:AppsTracker.Controls.Fakes.ShimDBCleanerWindow.AllInstances">
             <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:AppsTracker.Controls.Fakes.ShimDBCleanerWindow.AllInstances.DeleteOldScreenshotsInt32">
+            <summary>Sets the shim of DBCleanerWindow.DeleteOldScreenshots(Int32 days)</summary>
         </member>
         <member name="P:AppsTracker.Controls.Fakes.ShimDBCleanerWindow.AllInstances.InitializeComponent">
             <summary>Sets the shim of DBCleanerWindow.InitializeComponent()</summary>
@@ -33712,9 +33718,6 @@
         <member name="P:AppsTracker.Fakes.ShimGlobals.UserNameSetString">
             <summary>Sets the shim of Globals.set_UserName(String value)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimGlobals._GetDBSizeAsyncb__0">
-            <summary>Sets the shim of Globals.&lt;GetDBSizeAsync&gt;b__0()</summary>
-        </member>
         <member name="T:AppsTracker.Fakes.ShimLengthValidation">
             <summary>Shim type of AppsTracker.LengthValidation</summary>
         </member>
@@ -38416,9 +38419,6 @@
         <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.Bind(System.IDisposable)">
             <summary>Binds the members of the interface to the shim.</summary>
         </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.LoadAsyncOf1FuncOfM0ActionOfM0Boolean``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Func{System.Func{``0},System.Action{``0},System.Boolean,System.Threading.Tasks.Task})">
-            <summary>Sets the shim of ViewModelBase.LoadAsync(Func`1&lt;!!0&gt; getter, Action`1&lt;!!0&gt; onComplete, Boolean captureContext)</summary>
-        </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.Behavior">
             <summary>Assigns the behavior for all methods of the shimmed type</summary>
         </member>
@@ -38439,9 +38439,6 @@
         </member>
         <member name="T:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances">
             <summary>Define shims for all instances members</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.LoadAsyncOf1FuncOfM0ActionOfM0Boolean``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Func{AppsTracker.MVVM.ViewModelBase,System.Func{``0},System.Action{``0},System.Boolean,System.Threading.Tasks.Task})">
-            <summary>Sets the shim of ViewModelBase.LoadAsync(Func`1&lt;!!0&gt; getter, Action`1&lt;!!0&gt; onComplete, Boolean captureContext)</summary>
         </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.Dispose">
             <summary>Sets the shim of ViewModelBase.Dispose()</summary>
@@ -53089,9 +53086,6 @@
         <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimScreenshotsView.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
             <summary>Sets the shim of ScreenshotsView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
         </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimScreenshotsView._CreateDelegateTypeString">
-            <summary>Sets the shim of ScreenshotsView._CreateDelegate(Type delegateType, String handler)</summary>
-        </member>
         <member name="T:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimScreenshotsView.AllInstances">
             <summary>Define shims for all instances members</summary>
         </member>
@@ -53100,9 +53094,6 @@
         </member>
         <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimScreenshotsView.AllInstances.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
             <summary>Sets the shim of ScreenshotsView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimScreenshotsView.AllInstances._CreateDelegateTypeString">
-            <summary>Sets the shim of ScreenshotsView._CreateDelegate(Type delegateType, String handler)</summary>
         </member>
         <member name="T:AppsTracker.Pages.Views.SettingsViews.Fakes.StubBlockedAppsView">
             <summary>Stub type of AppsTracker.Pages.Views.SettingsViews.BlockedAppsView</summary>
