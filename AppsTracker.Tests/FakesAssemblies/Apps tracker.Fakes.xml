@@ -415,6 +415,9 @@
         <member name="P:AppsTracker.Controls.Fakes.ShimDBCleanerWindow.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
             <summary>Sets the shim of DBCleanerWindow.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
         </member>
+        <member name="P:AppsTracker.Controls.Fakes.ShimDBCleanerWindow._CreateDelegateTypeString">
+            <summary>Sets the shim of DBCleanerWindow._CreateDelegate(Type delegateType, String handler)</summary>
+        </member>
         <member name="P:AppsTracker.Controls.Fakes.ShimDBCleanerWindow._ScaleUnloadedb__2ObjectEventArgs">
             <summary>Sets the shim of DBCleanerWindow.&lt;ScaleUnloaded&gt;b__2(Object s, EventArgs e)</summary>
         </member>
@@ -447,6 +450,9 @@
         </member>
         <member name="P:AppsTracker.Controls.Fakes.ShimDBCleanerWindow.AllInstances.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
             <summary>Sets the shim of DBCleanerWindow.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
+        </member>
+        <member name="P:AppsTracker.Controls.Fakes.ShimDBCleanerWindow.AllInstances._CreateDelegateTypeString">
+            <summary>Sets the shim of DBCleanerWindow._CreateDelegate(Type delegateType, String handler)</summary>
         </member>
         <member name="P:AppsTracker.Controls.Fakes.ShimDBCleanerWindow.AllInstances._ScaleUnloadedb__2ObjectEventArgs">
             <summary>Sets the shim of DBCleanerWindow.&lt;ScaleUnloaded&gt;b__2(Object s, EventArgs e)</summary>
@@ -33481,6 +33487,45 @@
         <member name="P:AppsTracker.Fakes.ShimConvertVisibilityToVisibilityBack.AllInstances.ConvertObjectTypeObjectCultureInfo">
             <summary>Sets the shim of ConvertVisibilityToVisibilityBack.Convert(Object value, Type targetType, Object parameter, CultureInfo culture)</summary>
         </member>
+        <member name="T:AppsTracker.Fakes.ShimConvertVisibiltyToBool">
+            <summary>Shim type of AppsTracker.ConvertVisibiltyToBool</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimConvertVisibiltyToBool.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimConvertVisibiltyToBool.#ctor(AppsTracker.ConvertVisibiltyToBool)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimConvertVisibiltyToBool.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimConvertVisibiltyToBool.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimConvertVisibiltyToBool.Bind(System.Windows.Data.IValueConverter)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimConvertVisibiltyToBool.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimConvertVisibiltyToBool.Constructor">
+            <summary>Sets the shim of ConvertVisibiltyToBool.ConvertVisibiltyToBool()</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimConvertVisibiltyToBool.ConvertBackObjectTypeObjectCultureInfo">
+            <summary>Sets the shim of ConvertVisibiltyToBool.ConvertBack(Object value, Type targetType, Object parameter, CultureInfo culture)</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimConvertVisibiltyToBool.ConvertObjectTypeObjectCultureInfo">
+            <summary>Sets the shim of ConvertVisibiltyToBool.Convert(Object value, Type targetType, Object parameter, CultureInfo culture)</summary>
+        </member>
+        <member name="T:AppsTracker.Fakes.ShimConvertVisibiltyToBool.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimConvertVisibiltyToBool.AllInstances.ConvertBackObjectTypeObjectCultureInfo">
+            <summary>Sets the shim of ConvertVisibiltyToBool.ConvertBack(Object value, Type targetType, Object parameter, CultureInfo culture)</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimConvertVisibiltyToBool.AllInstances.ConvertObjectTypeObjectCultureInfo">
+            <summary>Sets the shim of ConvertVisibiltyToBool.Convert(Object value, Type targetType, Object parameter, CultureInfo culture)</summary>
+        </member>
         <member name="T:AppsTracker.Fakes.ShimEmailValidation">
             <summary>Shim type of AppsTracker.EmailValidation</summary>
         </member>
@@ -35699,6 +35744,24 @@
             <summary>Gets or sets the instance behavior.</summary>
         </member>
         <member name="P:AppsTracker.Fakes.StubConvertVisibilityToVisibilityBack.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="T:AppsTracker.Fakes.StubConvertVisibiltyToBool">
+            <summary>Stub type of AppsTracker.ConvertVisibiltyToBool</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.StubConvertVisibiltyToBool.#ctor">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.StubConvertVisibiltyToBool.InitializeStub">
+            <summary>Initializes a new instance of type StubConvertVisibiltyToBool</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.StubConvertVisibiltyToBool.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.StubConvertVisibiltyToBool.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.StubConvertVisibiltyToBool.InstanceObserver">
             <summary>Gets or sets the instance observer.</summary>
         </member>
         <member name="T:AppsTracker.Fakes.StubEmailValidation">
