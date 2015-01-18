@@ -57361,15 +57361,6 @@
         <member name="P:AppsTracker.Utils.Fakes.ShimConnectionConfig.CreateDBFolder">
             <summary>Sets the shim of ConnectionConfig.CreateDBFolder()</summary>
         </member>
-        <member name="P:AppsTracker.Utils.Fakes.ShimConnectionConfig.DeleteExp">
-            <summary>Sets the shim of ConnectionConfig.DeleteExp()</summary>
-        </member>
-        <member name="P:AppsTracker.Utils.Fakes.ShimConnectionConfig.ExpExists">
-            <summary>Sets the shim of ConnectionConfig.ExpExists()</summary>
-        </member>
-        <member name="P:AppsTracker.Utils.Fakes.ShimConnectionConfig.FlushExp">
-            <summary>Sets the shim of ConnectionConfig.FlushExp()</summary>
-        </member>
         <member name="P:AppsTracker.Utils.Fakes.ShimConnectionConfig.GetConnectionDebug">
             <summary>Sets the shim of ConnectionConfig.GetConnectionDebug()</summary>
         </member>
