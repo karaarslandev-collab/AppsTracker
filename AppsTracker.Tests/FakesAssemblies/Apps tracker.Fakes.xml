@@ -38335,54 +38335,6 @@
         <member name="P:AppsTracker.MVVM.Fakes.ShimMediator.AllInstances.RegisterStringAction">
             <summary>Sets the shim of Mediator.Register(String message, Action callback)</summary>
         </member>
-        <member name="T:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute">
-            <summary>Shim type of AppsTracker.MVVM.MediatorMessageSinkAttribute</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.#ctor">
-            <summary>Initializes a new shim instance</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.#ctor(AppsTracker.MVVM.MediatorMessageSinkAttribute)">
-            <summary>Initializes a new shim for the given instance</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.BehaveAsCurrent">
-            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.BehaveAsNotImplemented">
-            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.Behavior">
-            <summary>Assigns the behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.ConstructorString">
-            <summary>Sets the shim of MediatorMessageSinkAttribute.MediatorMessageSinkAttribute(String message)</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.MessageGet">
-            <summary>Sets the shim of MediatorMessageSinkAttribute.get_Message()</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.MessageSetString">
-            <summary>Sets the shim of MediatorMessageSinkAttribute.set_Message(String value)</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.ParameterTypeGet">
-            <summary>Sets the shim of MediatorMessageSinkAttribute.get_ParameterType()</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.ParameterTypeSetType">
-            <summary>Sets the shim of MediatorMessageSinkAttribute.set_ParameterType(Type value)</summary>
-        </member>
-        <member name="T:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.AllInstances">
-            <summary>Define shims for all instances members</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.AllInstances.MessageGet">
-            <summary>Sets the shim of MediatorMessageSinkAttribute.get_Message()</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.AllInstances.MessageSetString">
-            <summary>Sets the shim of MediatorMessageSinkAttribute.set_Message(String value)</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.AllInstances.ParameterTypeGet">
-            <summary>Sets the shim of MediatorMessageSinkAttribute.get_ParameterType()</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute.AllInstances.ParameterTypeSetType">
-            <summary>Sets the shim of MediatorMessageSinkAttribute.set_ParameterType(Type value)</summary>
-        </member>
         <member name="T:AppsTracker.MVVM.Fakes.ShimMediatorMessages">
             <summary>Shim type of AppsTracker.MVVM.MediatorMessages</summary>
         </member>
@@ -38604,54 +38556,6 @@
         </member>
         <member name="F:AppsTracker.MVVM.Fakes.StubIMediator.RegisterStringAction">
             <summary>Sets the stub of IMediator.Register(String message, Action callBack)</summary>
-        </member>
-        <member name="T:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute">
-            <summary>Stub type of AppsTracker.MVVM.MediatorMessageSinkAttribute</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.#ctor(System.String)">
-            <summary>Initializes a new instance</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.Equals(System.Object)">
-            <summary>Sets the stub of Attribute.Equals(Object obj)</summary>
-        </member>
-        <member name="F:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.EqualsObject">
-            <summary>Sets the stub of Attribute.Equals(Object obj)</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.GetHashCode">
-            <summary>Sets the stub of Attribute.GetHashCode()</summary>
-        </member>
-        <member name="F:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.GetHashCode01">
-            <summary>Sets the stub of Attribute.GetHashCode()</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.InitializeStub">
-            <summary>Initializes a new instance of type StubMediatorMessageSinkAttribute</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.IsDefaultAttribute">
-            <summary>Sets the stub of Attribute.IsDefaultAttribute()</summary>
-        </member>
-        <member name="F:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.IsDefaultAttribute01">
-            <summary>Sets the stub of Attribute.IsDefaultAttribute()</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.Match(System.Object)">
-            <summary>Sets the stub of Attribute.Match(Object obj)</summary>
-        </member>
-        <member name="F:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.MatchObject">
-            <summary>Sets the stub of Attribute.Match(Object obj)</summary>
-        </member>
-        <member name="F:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.TypeIdGet">
-            <summary>Sets the stub of Attribute.get_TypeId()</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.CallBase">
-            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.InstanceBehavior">
-            <summary>Gets or sets the instance behavior.</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.InstanceObserver">
-            <summary>Gets or sets the instance observer.</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute.TypeId">
-            <summary>Sets the stub of Attribute.get_TypeId()</summary>
         </member>
         <member name="T:AppsTracker.MVVM.Fakes.StubObservableObject">
             <summary>Stub type of AppsTracker.MVVM.ObservableObject</summary>
