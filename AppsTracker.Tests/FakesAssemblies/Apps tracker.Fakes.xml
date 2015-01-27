@@ -33577,6 +33577,9 @@
         <member name="P:AppsTracker.Fakes.ShimEntryPoint.MainStringArray">
             <summary>Sets the shim of EntryPoint.Main(String[] args)</summary>
         </member>
+        <member name="P:AppsTracker.Fakes.ShimEntryPoint.RunAppReadOnlyCollectionOfString">
+            <summary>Sets the shim of EntryPoint.RunApp(ReadOnlyCollection`1&lt;String&gt; eventArgs)</summary>
+        </member>
         <member name="T:AppsTracker.Fakes.ShimEntryPoint.ShimSingleInstanceManager">
             <summary>Shim type of AppsTracker.EntryPoint+SingleInstanceManager</summary>
         </member>
@@ -38287,14 +38290,11 @@
         <member name="M:AppsTracker.MVVM.Fakes.ShimMediator.Bind(AppsTracker.MVVM.IMediator)">
             <summary>Binds the members of the interface to the shim.</summary>
         </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimMediator.NotifyColleaguesOf1String``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{System.String})">
-            <summary>Sets the shim of Mediator.NotifyColleagues(String message)</summary>
-        </member>
         <member name="M:AppsTracker.MVVM.Fakes.ShimMediator.NotifyColleaguesOf1StringM0``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{System.String,``0})">
             <summary>Sets the shim of Mediator.NotifyColleagues(String message, !!0 parameter)</summary>
         </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimMediator._NotifyColleaguesb__3Of1Delegate``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{System.Delegate})">
-            <summary>Sets the shim of Mediator.&lt;NotifyColleagues&gt;b__3(Delegate action)</summary>
+        <member name="M:AppsTracker.MVVM.Fakes.ShimMediator.RegisterOf1StringActionOfM0``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{System.String,System.Action{``0}})">
+            <summary>Sets the shim of Mediator.Register(String message, Action`1&lt;!!0&gt; callback)</summary>
         </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimMediator.Behavior">
             <summary>Assigns the behavior for all methods of the shimmed type</summary>
@@ -38305,32 +38305,35 @@
         <member name="P:AppsTracker.MVVM.Fakes.ShimMediator.InstanceGet">
             <summary>Sets the shim of Mediator.get_Instance()</summary>
         </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediator.RegisterObject">
-            <summary>Sets the shim of Mediator.Register(Object target)</summary>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimMediator.NotifyColleaguesString">
+            <summary>Sets the shim of Mediator.NotifyColleagues(String message)</summary>
         </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediator.RegisterStringDelegate">
-            <summary>Sets the shim of Mediator.Register(String message, Delegate callback)</summary>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimMediator.RegisterStringAction">
+            <summary>Sets the shim of Mediator.Register(String message, Action callback)</summary>
         </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimMediator.StaticConstructor">
             <summary>Sets the shim of Mediator.Mediator()</summary>
         </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediator._cctorb__4">
-            <summary>Sets the shim of Mediator.&lt;.cctor&gt;b__4()</summary>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimMediator._NotifyColleaguesb__3Delegate">
+            <summary>Sets the shim of Mediator.&lt;NotifyColleagues&gt;b__3(Delegate action)</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimMediator._cctorb__5">
+            <summary>Sets the shim of Mediator.&lt;.cctor&gt;b__5()</summary>
         </member>
         <member name="T:AppsTracker.MVVM.Fakes.ShimMediator.AllInstances">
             <summary>Define shims for all instances members</summary>
         </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimMediator.AllInstances.NotifyColleaguesOf1String``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{AppsTracker.MVVM.Mediator,System.String})">
-            <summary>Sets the shim of Mediator.NotifyColleagues(String message)</summary>
-        </member>
         <member name="M:AppsTracker.MVVM.Fakes.ShimMediator.AllInstances.NotifyColleaguesOf1StringM0``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{AppsTracker.MVVM.Mediator,System.String,``0})">
             <summary>Sets the shim of Mediator.NotifyColleagues(String message, !!0 parameter)</summary>
         </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediator.AllInstances.RegisterObject">
-            <summary>Sets the shim of Mediator.Register(Object target)</summary>
+        <member name="M:AppsTracker.MVVM.Fakes.ShimMediator.AllInstances.RegisterOf1StringActionOfM0``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{AppsTracker.MVVM.Mediator,System.String,System.Action{``0}})">
+            <summary>Sets the shim of Mediator.Register(String message, Action`1&lt;!!0&gt; callback)</summary>
         </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimMediator.AllInstances.RegisterStringDelegate">
-            <summary>Sets the shim of Mediator.Register(String message, Delegate callback)</summary>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimMediator.AllInstances.NotifyColleaguesString">
+            <summary>Sets the shim of Mediator.NotifyColleagues(String message)</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimMediator.AllInstances.RegisterStringAction">
+            <summary>Sets the shim of Mediator.Register(String message, Action callback)</summary>
         </member>
         <member name="T:AppsTracker.MVVM.Fakes.ShimMediatorMessageSinkAttribute">
             <summary>Shim type of AppsTracker.MVVM.MediatorMessageSinkAttribute</summary>
@@ -38578,29 +38581,29 @@
         <member name="M:AppsTracker.MVVM.Fakes.StubIMediator.#ctor">
             <summary>Initializes a new instance of type StubIMediator</summary>
         </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubIMediator.a::AppsTracker#MVVM#IMediator#NotifyColleagues``1(System.String)">
+        <member name="M:AppsTracker.MVVM.Fakes.StubIMediator.a::AppsTracker#MVVM#IMediator#NotifyColleagues(System.String)">
             <summary>Sets the stub of IMediator.NotifyColleagues(String message)</summary>
         </member>
         <member name="M:AppsTracker.MVVM.Fakes.StubIMediator.a::AppsTracker#MVVM#IMediator#NotifyColleagues``1(System.String,``0)">
             <summary>Sets the stub of IMediator.NotifyColleagues(String message, !!0 parameter)</summary>
         </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubIMediator.a::AppsTracker#MVVM#IMediator#Register(System.Object)">
-            <summary>Sets the stub of IMediator.Register(Object target)</summary>
+        <member name="M:AppsTracker.MVVM.Fakes.StubIMediator.a::AppsTracker#MVVM#IMediator#Register(System.String,System.Action)">
+            <summary>Sets the stub of IMediator.Register(String message, Action callBack)</summary>
         </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubIMediator.a::AppsTracker#MVVM#IMediator#Register(System.String,System.Delegate)">
-            <summary>Sets the stub of IMediator.Register(String message, Delegate callback)</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubIMediator.NotifyColleaguesOf1String``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{System.String})">
-            <summary>Sets stubs of NotifyColleagues(String message)</summary>
+        <member name="M:AppsTracker.MVVM.Fakes.StubIMediator.a::AppsTracker#MVVM#IMediator#Register``1(System.String,System.Action{``0})">
+            <summary>Sets the stub of IMediator.Register(String message, Action`1&lt;!!0&gt; callBack)</summary>
         </member>
         <member name="M:AppsTracker.MVVM.Fakes.StubIMediator.NotifyColleaguesOf1StringM0``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{System.String,``0})">
             <summary>Sets stubs of NotifyColleagues(String message, !!0 parameter)</summary>
         </member>
-        <member name="F:AppsTracker.MVVM.Fakes.StubIMediator.RegisterObject">
-            <summary>Sets the stub of IMediator.Register(Object target)</summary>
+        <member name="F:AppsTracker.MVVM.Fakes.StubIMediator.NotifyColleaguesString">
+            <summary>Sets the stub of IMediator.NotifyColleagues(String message)</summary>
         </member>
-        <member name="F:AppsTracker.MVVM.Fakes.StubIMediator.RegisterStringDelegate">
-            <summary>Sets the stub of IMediator.Register(String message, Delegate callback)</summary>
+        <member name="M:AppsTracker.MVVM.Fakes.StubIMediator.RegisterOf1StringActionOfM0``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{System.String,System.Action{``0}})">
+            <summary>Sets stubs of Register(String message, Action`1&lt;!!0&gt; callBack)</summary>
+        </member>
+        <member name="F:AppsTracker.MVVM.Fakes.StubIMediator.RegisterStringAction">
+            <summary>Sets the stub of IMediator.Register(String message, Action callBack)</summary>
         </member>
         <member name="T:AppsTracker.MVVM.Fakes.StubMediatorMessageSinkAttribute">
             <summary>Stub type of AppsTracker.MVVM.MediatorMessageSinkAttribute</summary>
