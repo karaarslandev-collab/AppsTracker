@@ -593,7 +593,7 @@
             <summary>Sets the shim of FaderContentControl.FaderContentControl()</summary>
         </member>
         <member name="P:AppsTracker.Controls.Fakes.ShimFaderContentControl.CreateBrushFromVisualVisual">
-            <summary>Sets the shim of FaderContentControl.CreateBrushFromVisual(Visual v)</summary>
+            <summary>Sets the shim of FaderContentControl.CreateBrushFromVisual(Visual visual)</summary>
         </member>
         <member name="P:AppsTracker.Controls.Fakes.ShimFaderContentControl.FadeVerticalCallBackDependencyObjectDependencyPropertyChangedEventArgs">
             <summary>Sets the shim of FaderContentControl.FadeVerticalCallBack(DependencyObject d, DependencyPropertyChangedEventArgs e)</summary>
@@ -644,7 +644,7 @@
             <summary>Sets the shim of FaderContentControl.ChangeVisibility(Boolean visible)</summary>
         </member>
         <member name="P:AppsTracker.Controls.Fakes.ShimFaderContentControl.AllInstances.CreateBrushFromVisualVisual">
-            <summary>Sets the shim of FaderContentControl.CreateBrushFromVisual(Visual v)</summary>
+            <summary>Sets the shim of FaderContentControl.CreateBrushFromVisual(Visual visual)</summary>
         </member>
         <member name="P:AppsTracker.Controls.Fakes.ShimFaderContentControl.AllInstances.FadeVerticallyGet">
             <summary>Sets the shim of FaderContentControl.get_FadeVertically()</summary>
