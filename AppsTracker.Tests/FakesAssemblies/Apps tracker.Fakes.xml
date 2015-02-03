@@ -38221,57 +38221,6 @@
         <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommand.AllInstances.ExecuteObject">
             <summary>Sets the shim of DelegateCommand.Execute(Object parameter)</summary>
         </member>
-        <member name="T:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1">
-            <summary>Shim type of AppsTracker.MVVM.DelegateCommand`1</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.#ctor">
-            <summary>Initializes a new shim instance</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.#ctor(AppsTracker.MVVM.DelegateCommand{`0})">
-            <summary>Initializes a new shim for the given instance</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.BehaveAsCurrent">
-            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.BehaveAsNotImplemented">
-            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.Bind(System.Windows.Input.ICommand)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.Behavior">
-            <summary>Assigns the behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.CanExecuteChangedAddEventHandler">
-            <summary>Sets the shim of DelegateCommand`1.add_CanExecuteChanged(EventHandler value)</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.CanExecuteChangedRemoveEventHandler">
-            <summary>Sets the shim of DelegateCommand`1.remove_CanExecuteChanged(EventHandler value)</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.CanExecuteObject">
-            <summary>Sets the shim of DelegateCommand`1.CanExecute(Object parameter)</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.ConstructorActionOfT0">
-            <summary>Sets the shim of DelegateCommand`1.DelegateCommand`1(Action`1&lt;!0&gt; action)</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.ExecuteObject">
-            <summary>Sets the shim of DelegateCommand`1.Execute(Object parameter)</summary>
-        </member>
-        <member name="T:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.AllInstances">
-            <summary>Define shims for all instances members</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.AllInstances.CanExecuteChangedAddEventHandler">
-            <summary>Sets the shim of DelegateCommand`1.add_CanExecuteChanged(EventHandler value)</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.AllInstances.CanExecuteChangedRemoveEventHandler">
-            <summary>Sets the shim of DelegateCommand`1.remove_CanExecuteChanged(EventHandler value)</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.AllInstances.CanExecuteObject">
-            <summary>Sets the shim of DelegateCommand`1.CanExecute(Object parameter)</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommand`1.AllInstances.ExecuteObject">
-            <summary>Sets the shim of DelegateCommand`1.Execute(Object parameter)</summary>
-        </member>
         <member name="T:AppsTracker.MVVM.Fakes.ShimMediator">
             <summary>Shim type of AppsTracker.MVVM.Mediator</summary>
         </member>
@@ -38386,15 +38335,6 @@
         <member name="P:AppsTracker.MVVM.Fakes.ShimObservableObject.PropertyChangingString">
             <summary>Sets the shim of ObservableObject.PropertyChanging(String propertyName)</summary>
         </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimObservableObject.ThrowExceptionOnInvalidPropertyGet">
-            <summary>Sets the shim of ObservableObject.get_ThrowExceptionOnInvalidProperty()</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimObservableObject.ThrowExceptionOnInvalidPropertySetBoolean">
-            <summary>Sets the shim of ObservableObject.set_ThrowExceptionOnInvalidProperty(Boolean value)</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimObservableObject.VerifyPropertyNameString">
-            <summary>Sets the shim of ObservableObject.VerifyPropertyName(String propertyName)</summary>
-        </member>
         <member name="T:AppsTracker.MVVM.Fakes.ShimObservableObject.AllInstances">
             <summary>Define shims for all instances members</summary>
         </member>
@@ -38409,15 +38349,6 @@
         </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimObservableObject.AllInstances.PropertyChangingString">
             <summary>Sets the shim of ObservableObject.PropertyChanging(String propertyName)</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimObservableObject.AllInstances.ThrowExceptionOnInvalidPropertyGet">
-            <summary>Sets the shim of ObservableObject.get_ThrowExceptionOnInvalidProperty()</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimObservableObject.AllInstances.ThrowExceptionOnInvalidPropertySetBoolean">
-            <summary>Sets the shim of ObservableObject.set_ThrowExceptionOnInvalidProperty(Boolean value)</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimObservableObject.AllInstances.VerifyPropertyNameString">
-            <summary>Sets the shim of ObservableObject.VerifyPropertyName(String propertyName)</summary>
         </member>
         <member name="T:AppsTracker.MVVM.Fakes.ShimViewModelBase">
             <summary>Shim type of AppsTracker.MVVM.ViewModelBase</summary>
@@ -38497,24 +38428,6 @@
         <member name="P:AppsTracker.MVVM.Fakes.StubDelegateCommand.InstanceObserver">
             <summary>Gets or sets the instance observer.</summary>
         </member>
-        <member name="T:AppsTracker.MVVM.Fakes.StubDelegateCommand`1">
-            <summary>Stub type of AppsTracker.MVVM.DelegateCommand`1</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubDelegateCommand`1.#ctor(System.Action{`0})">
-            <summary>Initializes a new instance</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubDelegateCommand`1.InitializeStub">
-            <summary>Initializes a new instance of type StubDelegateCommand</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.StubDelegateCommand`1.CallBase">
-            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.StubDelegateCommand`1.InstanceBehavior">
-            <summary>Gets or sets the instance behavior.</summary>
-        </member>
-        <member name="P:AppsTracker.MVVM.Fakes.StubDelegateCommand`1.InstanceObserver">
-            <summary>Gets or sets the instance observer.</summary>
-        </member>
         <member name="T:AppsTracker.MVVM.Fakes.StubICommunicator">
             <summary>Stub type of AppsTracker.MVVM.ICommunicator</summary>
         </member>
@@ -38566,12 +38479,6 @@
         <member name="M:AppsTracker.MVVM.Fakes.StubObservableObject.InitializeStub">
             <summary>Initializes a new instance of type StubObservableObject</summary>
         </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubObservableObject.VerifyPropertyName(System.String)">
-            <summary>Sets the stub of ObservableObject.VerifyPropertyName(String propertyName)</summary>
-        </member>
-        <member name="F:AppsTracker.MVVM.Fakes.StubObservableObject.VerifyPropertyNameString">
-            <summary>Sets the stub of ObservableObject.VerifyPropertyName(String propertyName)</summary>
-        </member>
         <member name="P:AppsTracker.MVVM.Fakes.StubObservableObject.CallBase">
             <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
         </member>
@@ -38598,12 +38505,6 @@
         </member>
         <member name="F:AppsTracker.MVVM.Fakes.StubViewModelBase.TitleGet">
             <summary>Sets the stub of ViewModelBase.get_Title()</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.StubViewModelBase.VerifyPropertyName(System.String)">
-            <summary>Sets the stub of ObservableObject.VerifyPropertyName(String propertyName)</summary>
-        </member>
-        <member name="F:AppsTracker.MVVM.Fakes.StubViewModelBase.VerifyPropertyNameString">
-            <summary>Sets the stub of ObservableObject.VerifyPropertyName(String propertyName)</summary>
         </member>
         <member name="P:AppsTracker.MVVM.Fakes.StubViewModelBase.CallBase">
             <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
