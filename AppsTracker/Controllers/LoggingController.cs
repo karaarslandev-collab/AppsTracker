@@ -1,27 +1,20 @@
-﻿#region Licence
-/*
-  *  Author: Marko Devcic, madevcic@gmail.com
-  *  Copyright: Marko Devcic, 2014
-  *  Licence: http://creativecommons.org/licenses/by-nc-nd/4.0/
- */
-#endregion
-
-using System;
+﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel.Composition;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using AppsTracker.Logging;
 
-using AppsTracker.DAL.Service;
-using AppsTracker.Models.Proxy;
-
-namespace AppsTracker.Logging
+namespace AppsTracker.Controllers
 {
-    internal sealed class ComponentContainer : IDisposable
+    [Export(typeof(ILoggingController))]
+    internal sealed class LoggingController : ILoggingController
     {
+
         IList<IComponent> _components = new List<IComponent>();
 
-        public ComponentContainer(ISettings settings)
+        public void Initialize(Models.EntityModels.Setting settings)
         {
             _components.Add(new WindowLogger(settings));
             _components.Add(new UsageLogger(settings));
@@ -41,13 +34,13 @@ namespace AppsTracker.Logging
             Parallel.ForEach<IComponent>(_components, action);
         }
 
-        public void SettingsChanging(ISettings settings)
+        public void SettingsChanging(Models.EntityModels.Setting settings)
         {
             foreach (var comp in _components)
                 comp.SettingsChanged(settings);
         }
 
-        public void SetKeyboardHookEnabled(bool enabled)
+        public void ToggleKeyboardHook(bool enabled)
         {
             var windowLogger = _components.FirstOrDefault(c => c.GetType() == typeof(WindowLogger)) as WindowLogger;
             if (windowLogger != null)
@@ -56,7 +49,7 @@ namespace AppsTracker.Logging
 
         public void Dispose()
         {
-            OnAll(l => l.Dispose());            
+            OnAll(l => l.Dispose());    
         }
     }
 }
