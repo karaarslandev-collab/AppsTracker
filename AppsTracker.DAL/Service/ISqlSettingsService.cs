@@ -8,7 +8,7 @@ using AppsTracker.Models.EntityModels;
 
 namespace AppsTracker.DAL.Service
 {
-    public interface ISettingsService : IBaseService, INotifyPropertyChanged
+    public interface ISqlSettingsService : IBaseService, INotifyPropertyChanged
     {
         Setting Settings { get; }
         void SaveChanges(Setting settings);

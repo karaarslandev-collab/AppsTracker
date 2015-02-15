@@ -8,11 +8,11 @@ using AppsTracker.Models.EntityModels;
 
 namespace AppsTracker.DAL.Service
 {
-    public class SettingsService : ISettingsService
+    public sealed class SqlSettingsService : ISqlSettingsService
     {
-        private static Lazy<SettingsService> _instance = new Lazy<SettingsService>(() => new SettingsService());
+        private static Lazy<SqlSettingsService> _instance = new Lazy<SqlSettingsService>(() => new SqlSettingsService());
 
-        public static SettingsService Instance
+        public static SqlSettingsService Instance
         {
             get { return _instance.Value; }
         }
@@ -28,7 +28,7 @@ namespace AppsTracker.DAL.Service
             }
         }
 
-        private SettingsService()
+        private SqlSettingsService()
         {
             CreateSettingsAndUsageTypes();
         }

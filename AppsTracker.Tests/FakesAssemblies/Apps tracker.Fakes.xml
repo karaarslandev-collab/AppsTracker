@@ -31339,6 +31339,9 @@
         <member name="P:AppsTracker.Fakes.ShimApp._RegisterServiceFactoryb__5">
             <summary>Sets the shim of App.&lt;RegisterServiceFactory&gt;b__5()</summary>
         </member>
+        <member name="P:AppsTracker.Fakes.ShimApp._RegisterServiceFactoryb__6">
+            <summary>Sets the shim of App.&lt;RegisterServiceFactory&gt;b__6()</summary>
+        </member>
         <member name="P:AppsTracker.Fakes.ShimApp._ctorb__1ObjectSessionEndingCancelEventArgs">
             <summary>Sets the shim of App.&lt;.ctor&gt;b__1(Object s, SessionEndingCancelEventArgs e)</summary>
         </member>
@@ -48535,9 +48538,6 @@
         <member name="P:AppsTracker.Pages.Views.Fakes.ShimData_logsView.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
             <summary>Sets the shim of Data_logsView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
         </member>
-        <member name="P:AppsTracker.Pages.Views.Fakes.ShimData_logsView.Thumb_DragDeltaObjectDragDeltaEventArgs">
-            <summary>Sets the shim of Data_logsView.Thumb_DragDelta(Object sender, DragDeltaEventArgs e)</summary>
-        </member>
         <member name="P:AppsTracker.Pages.Views.Fakes.ShimData_logsView.Thumb_DragDelta_1ObjectDragDeltaEventArgs">
             <summary>Sets the shim of Data_logsView.Thumb_DragDelta_1(Object sender, DragDeltaEventArgs e)</summary>
         </member>
@@ -48555,9 +48555,6 @@
         </member>
         <member name="P:AppsTracker.Pages.Views.Fakes.ShimData_logsView.AllInstances.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
             <summary>Sets the shim of Data_logsView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.Fakes.ShimData_logsView.AllInstances.Thumb_DragDeltaObjectDragDeltaEventArgs">
-            <summary>Sets the shim of Data_logsView.Thumb_DragDelta(Object sender, DragDeltaEventArgs e)</summary>
         </member>
         <member name="P:AppsTracker.Pages.Views.Fakes.ShimData_logsView.AllInstances.Thumb_DragDelta_1ObjectDragDeltaEventArgs">
             <summary>Sets the shim of Data_logsView.Thumb_DragDelta_1(Object sender, DragDeltaEventArgs e)</summary>
@@ -48673,9 +48670,6 @@
         <member name="P:AppsTracker.Pages.Views.Fakes.ShimScreenShotsView.Behavior">
             <summary>Assigns the behavior for all methods of the shimmed type</summary>
         </member>
-        <member name="P:AppsTracker.Pages.Views.Fakes.ShimScreenShotsView.Button_ClickObjectRoutedEventArgs">
-            <summary>Sets the shim of ScreenShotsView.Button_Click(Object sender, RoutedEventArgs e)</summary>
-        </member>
         <member name="P:AppsTracker.Pages.Views.Fakes.ShimScreenShotsView.Constructor">
             <summary>Sets the shim of ScreenShotsView.ScreenShotsView()</summary>
         </member>
@@ -48693,9 +48687,6 @@
         </member>
         <member name="T:AppsTracker.Pages.Views.Fakes.ShimScreenShotsView.AllInstances">
             <summary>Define shims for all instances members</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.Fakes.ShimScreenShotsView.AllInstances.Button_ClickObjectRoutedEventArgs">
-            <summary>Sets the shim of ScreenShotsView.Button_Click(Object sender, RoutedEventArgs e)</summary>
         </member>
         <member name="P:AppsTracker.Pages.Views.Fakes.ShimScreenShotsView.AllInstances.InitializeComponent">
             <summary>Sets the shim of ScreenShotsView.InitializeComponent()</summary>
