@@ -31327,20 +31327,20 @@
         <member name="P:AppsTracker.Fakes.ShimApp.Main">
             <summary>Sets the shim of App.Main()</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp.RegisterServiceFactory">
-            <summary>Sets the shim of App.RegisterServiceFactory()</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp.RegisterServices">
+            <summary>Sets the shim of App.RegisterServices()</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp._RegisterServiceFactoryb__3">
-            <summary>Sets the shim of App.&lt;RegisterServiceFactory&gt;b__3()</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp._RegisterServicesb__3">
+            <summary>Sets the shim of App.&lt;RegisterServices&gt;b__3()</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp._RegisterServiceFactoryb__4">
-            <summary>Sets the shim of App.&lt;RegisterServiceFactory&gt;b__4()</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp._RegisterServicesb__4">
+            <summary>Sets the shim of App.&lt;RegisterServices&gt;b__4()</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp._RegisterServiceFactoryb__5">
-            <summary>Sets the shim of App.&lt;RegisterServiceFactory&gt;b__5()</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp._RegisterServicesb__5">
+            <summary>Sets the shim of App.&lt;RegisterServices&gt;b__5()</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp._RegisterServiceFactoryb__6">
-            <summary>Sets the shim of App.&lt;RegisterServiceFactory&gt;b__6()</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp._RegisterServicesb__6">
+            <summary>Sets the shim of App.&lt;RegisterServices&gt;b__6()</summary>
         </member>
         <member name="P:AppsTracker.Fakes.ShimApp._ctorb__1ObjectSessionEndingCancelEventArgs">
             <summary>Sets the shim of App.&lt;.ctor&gt;b__1(Object s, SessionEndingCancelEventArgs e)</summary>
@@ -31366,8 +31366,8 @@
         <member name="P:AppsTracker.Fakes.ShimApp.AllInstances.InitializeComponent">
             <summary>Sets the shim of App.InitializeComponent()</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimApp.AllInstances.RegisterServiceFactory">
-            <summary>Sets the shim of App.RegisterServiceFactory()</summary>
+        <member name="P:AppsTracker.Fakes.ShimApp.AllInstances.RegisterServices">
+            <summary>Sets the shim of App.RegisterServices()</summary>
         </member>
         <member name="P:AppsTracker.Fakes.ShimApp.AllInstances._ctorb__1ObjectSessionEndingCancelEventArgs">
             <summary>Sets the shim of App.&lt;.ctor&gt;b__1(Object s, SessionEndingCancelEventArgs e)</summary>
@@ -51274,63 +51274,6 @@
         <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimEmailReportsView.AllInstances._CreateDelegateTypeString">
             <summary>Sets the shim of EmailReportsView._CreateDelegate(Type delegateType, String handler)</summary>
         </member>
-        <member name="T:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView">
-            <summary>Shim type of AppsTracker.Pages.Views.SettingsViews.MasterPasswordView</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.#ctor">
-            <summary>Initializes a new shim instance</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.#ctor(AppsTracker.Pages.Views.SettingsViews.MasterPasswordView)">
-            <summary>Initializes a new shim for the given instance</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.BehaveAsCurrent">
-            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.BehaveAsNotImplemented">
-            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.Windows.IInputElement)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.Windows.Markup.IAddChild)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.Windows.Media.Animation.IAnimatable)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.Windows.IFrameworkInputElement)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.ComponentModel.ISupportInitialize)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.Windows.Markup.IComponentConnector)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.Windows.Markup.IQueryAmbient)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.Behavior">
-            <summary>Assigns the behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.Constructor">
-            <summary>Sets the shim of MasterPasswordView.MasterPasswordView()</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.InitializeComponent">
-            <summary>Sets the shim of MasterPasswordView.InitializeComponent()</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
-            <summary>Sets the shim of MasterPasswordView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
-        </member>
-        <member name="T:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.AllInstances">
-            <summary>Define shims for all instances members</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.AllInstances.InitializeComponent">
-            <summary>Sets the shim of MasterPasswordView.InitializeComponent()</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.ShimMasterPasswordView.AllInstances.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
-            <summary>Sets the shim of MasterPasswordView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
-        </member>
         <member name="T:AppsTracker.Pages.Views.SettingsViews.Fakes.StubBlockedAppsView">
             <summary>Stub type of AppsTracker.Pages.Views.SettingsViews.BlockedAppsView</summary>
         </member>
@@ -52961,822 +52904,6 @@
             <summary>Sets the stub of ContentControl.get_LogicalChildren()</summary>
         </member>
         <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.StubEmailReportsView.VisualChildrenCount">
-            <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
-        </member>
-        <member name="T:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView">
-            <summary>Stub type of AppsTracker.Pages.Views.SettingsViews.MasterPasswordView</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.#ctor">
-            <summary>Initializes a new instance</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.AddChild(System.Object)">
-            <summary>Sets the stub of ContentControl.AddChild(Object value)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.AddChildObject">
-            <summary>Sets the stub of ContentControl.AddChild(Object value)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.AddText(System.String)">
-            <summary>Sets the stub of ContentControl.AddText(String text)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.AddTextString">
-            <summary>Sets the stub of ContentControl.AddText(String text)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.ArrangeOverride(System.Windows.Size)">
-            <summary>Sets the stub of Control.ArrangeOverride(Size arrangeBounds)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.ArrangeOverrideSize">
-            <summary>Sets the stub of Control.ArrangeOverride(Size arrangeBounds)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.BeginInit">
-            <summary>Sets the stub of FrameworkElement.BeginInit()</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.BeginInit01">
-            <summary>Sets the stub of FrameworkElement.BeginInit()</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.EndInit">
-            <summary>Sets the stub of FrameworkElement.EndInit()</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.EndInit01">
-            <summary>Sets the stub of FrameworkElement.EndInit()</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.GetLayoutClip(System.Windows.Size)">
-            <summary>Sets the stub of FrameworkElement.GetLayoutClip(Size layoutSlotSize)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.GetLayoutClipSize">
-            <summary>Sets the stub of FrameworkElement.GetLayoutClip(Size layoutSlotSize)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.GetUIParentCore">
-            <summary>Sets the stub of FrameworkElement.GetUIParentCore()</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.GetUIParentCore01">
-            <summary>Sets the stub of FrameworkElement.GetUIParentCore()</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.GetVisualChild(System.Int32)">
-            <summary>Sets the stub of FrameworkElement.GetVisualChild(Int32 index)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.GetVisualChildInt32">
-            <summary>Sets the stub of FrameworkElement.GetVisualChild(Int32 index)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.HandlesScrollingGet">
-            <summary>Sets the stub of Control.get_HandlesScrolling()</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.HasEffectiveKeyboardFocusGet">
-            <summary>Sets the stub of UIElement.get_HasEffectiveKeyboardFocus()</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.HitTestCore(System.Windows.Media.GeometryHitTestParameters)">
-            <summary>Sets the stub of UIElement.HitTestCore(GeometryHitTestParameters hitTestParameters)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.HitTestCore(System.Windows.Media.PointHitTestParameters)">
-            <summary>Sets the stub of UIElement.HitTestCore(PointHitTestParameters hitTestParameters)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.HitTestCoreGeometryHitTestParameters">
-            <summary>Sets the stub of UIElement.HitTestCore(GeometryHitTestParameters hitTestParameters)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.HitTestCorePointHitTestParameters">
-            <summary>Sets the stub of UIElement.HitTestCore(PointHitTestParameters hitTestParameters)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.InitializeStub">
-            <summary>Initializes a new instance of type StubMasterPasswordView</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.IsEnabledCoreGet">
-            <summary>Sets the stub of UIElement.get_IsEnabledCore()</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.LogicalChildrenGet">
-            <summary>Sets the stub of ContentControl.get_LogicalChildren()</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.MeasureOverride(System.Windows.Size)">
-            <summary>Sets the stub of Control.MeasureOverride(Size constraint)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.MeasureOverrideSize">
-            <summary>Sets the stub of Control.MeasureOverride(Size constraint)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnAccessKey(System.Windows.Input.AccessKeyEventArgs)">
-            <summary>Sets the stub of UIElement.OnAccessKey(AccessKeyEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnAccessKeyAccessKeyEventArgs">
-            <summary>Sets the stub of UIElement.OnAccessKey(AccessKeyEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnApplyTemplate">
-            <summary>Sets the stub of FrameworkElement.OnApplyTemplate()</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnApplyTemplate01">
-            <summary>Sets the stub of FrameworkElement.OnApplyTemplate()</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnChildDesiredSizeChanged(System.Windows.UIElement)">
-            <summary>Sets the stub of UIElement.OnChildDesiredSizeChanged(UIElement child)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnChildDesiredSizeChangedUIElement">
-            <summary>Sets the stub of UIElement.OnChildDesiredSizeChanged(UIElement child)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentChanged(System.Object,System.Object)">
-            <summary>Sets the stub of ContentControl.OnContentChanged(Object oldContent, Object newContent)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentChangedObjectObject">
-            <summary>Sets the stub of ContentControl.OnContentChanged(Object oldContent, Object newContent)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentStringFormatChanged(System.String,System.String)">
-            <summary>Sets the stub of ContentControl.OnContentStringFormatChanged(String oldContentStringFormat, String newContentStringFormat)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentStringFormatChangedStringString">
-            <summary>Sets the stub of ContentControl.OnContentStringFormatChanged(String oldContentStringFormat, String newContentStringFormat)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentTemplateChanged(System.Windows.DataTemplate,System.Windows.DataTemplate)">
-            <summary>Sets the stub of ContentControl.OnContentTemplateChanged(DataTemplate oldContentTemplate, DataTemplate newContentTemplate)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentTemplateChangedDataTemplateDataTemplate">
-            <summary>Sets the stub of ContentControl.OnContentTemplateChanged(DataTemplate oldContentTemplate, DataTemplate newContentTemplate)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentTemplateSelectorChanged(System.Windows.Controls.DataTemplateSelector,System.Windows.Controls.DataTemplateSelector)">
-            <summary>Sets the stub of ContentControl.OnContentTemplateSelectorChanged(DataTemplateSelector oldContentTemplateSelector, DataTemplateSelector newContentTemplateSelector)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentTemplateSelectorChangedDataTemplateSelectorDataTemplateSelector">
-            <summary>Sets the stub of ContentControl.OnContentTemplateSelectorChanged(DataTemplateSelector oldContentTemplateSelector, DataTemplateSelector newContentTemplateSelector)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContextMenuClosing(System.Windows.Controls.ContextMenuEventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnContextMenuClosing(ContextMenuEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContextMenuClosingContextMenuEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnContextMenuClosing(ContextMenuEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContextMenuOpening(System.Windows.Controls.ContextMenuEventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnContextMenuOpening(ContextMenuEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContextMenuOpeningContextMenuEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnContextMenuOpening(ContextMenuEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnCreateAutomationPeer">
-            <summary>Sets the stub of UserControl.OnCreateAutomationPeer()</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnCreateAutomationPeer01">
-            <summary>Sets the stub of UserControl.OnCreateAutomationPeer()</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDragEnter(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnDragEnter(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDragEnterDragEventArgs">
-            <summary>Sets the stub of UIElement.OnDragEnter(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDragLeave(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnDragLeave(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDragLeaveDragEventArgs">
-            <summary>Sets the stub of UIElement.OnDragLeave(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDragOver(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnDragOver(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDragOverDragEventArgs">
-            <summary>Sets the stub of UIElement.OnDragOver(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDrop(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnDrop(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDropDragEventArgs">
-            <summary>Sets the stub of UIElement.OnDrop(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGiveFeedback(System.Windows.GiveFeedbackEventArgs)">
-            <summary>Sets the stub of UIElement.OnGiveFeedback(GiveFeedbackEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGiveFeedbackGiveFeedbackEventArgs">
-            <summary>Sets the stub of UIElement.OnGiveFeedback(GiveFeedbackEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotFocus(System.Windows.RoutedEventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnGotFocus(RoutedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotFocusRoutedEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnGotFocus(RoutedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotKeyboardFocusKeyboardFocusChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotMouseCapture(System.Windows.Input.MouseEventArgs)">
-            <summary>Sets the stub of UIElement.OnGotMouseCapture(MouseEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotMouseCaptureMouseEventArgs">
-            <summary>Sets the stub of UIElement.OnGotMouseCapture(MouseEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotStylusCapture(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnGotStylusCapture(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotStylusCaptureStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnGotStylusCapture(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotTouchCapture(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnGotTouchCapture(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotTouchCaptureTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnGotTouchCapture(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnInitialized(System.EventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnInitialized(EventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnInitializedEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnInitialized(EventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsKeyboardFocusWithinChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsKeyboardFocusWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsKeyboardFocusWithinChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsKeyboardFocusWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsKeyboardFocusedChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsKeyboardFocusedChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsKeyboardFocusedChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsKeyboardFocusedChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsMouseCaptureWithinChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsMouseCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsMouseCaptureWithinChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsMouseCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsMouseCapturedChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsMouseCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsMouseCapturedChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsMouseCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsMouseDirectlyOverChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsMouseDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsMouseDirectlyOverChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsMouseDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsStylusCaptureWithinChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsStylusCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsStylusCaptureWithinChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsStylusCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsStylusCapturedChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsStylusCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsStylusCapturedChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsStylusCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsStylusDirectlyOverChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsStylusDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsStylusDirectlyOverChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsStylusDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnKeyDown(System.Windows.Input.KeyEventArgs)">
-            <summary>Sets the stub of UIElement.OnKeyDown(KeyEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnKeyDownKeyEventArgs">
-            <summary>Sets the stub of UIElement.OnKeyDown(KeyEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnKeyUp(System.Windows.Input.KeyEventArgs)">
-            <summary>Sets the stub of UIElement.OnKeyUp(KeyEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnKeyUpKeyEventArgs">
-            <summary>Sets the stub of UIElement.OnKeyUp(KeyEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostFocus(System.Windows.RoutedEventArgs)">
-            <summary>Sets the stub of UIElement.OnLostFocus(RoutedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostFocusRoutedEventArgs">
-            <summary>Sets the stub of UIElement.OnLostFocus(RoutedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostKeyboardFocusKeyboardFocusChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostMouseCapture(System.Windows.Input.MouseEventArgs)">
-            <summary>Sets the stub of UIElement.OnLostMouseCapture(MouseEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostMouseCaptureMouseEventArgs">
-            <summary>Sets the stub of UIElement.OnLostMouseCapture(MouseEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostStylusCapture(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnLostStylusCapture(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostStylusCaptureStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnLostStylusCapture(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostTouchCapture(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnLostTouchCapture(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostTouchCaptureTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnLostTouchCapture(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationBoundaryFeedback(System.Windows.Input.ManipulationBoundaryFeedbackEventArgs)">
-            <summary>Sets the stub of UIElement.OnManipulationBoundaryFeedback(ManipulationBoundaryFeedbackEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationBoundaryFeedbackManipulationBoundaryFeedbackEventArgs">
-            <summary>Sets the stub of UIElement.OnManipulationBoundaryFeedback(ManipulationBoundaryFeedbackEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationCompleted(System.Windows.Input.ManipulationCompletedEventArgs)">
-            <summary>Sets the stub of UIElement.OnManipulationCompleted(ManipulationCompletedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationCompletedManipulationCompletedEventArgs">
-            <summary>Sets the stub of UIElement.OnManipulationCompleted(ManipulationCompletedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationDelta(System.Windows.Input.ManipulationDeltaEventArgs)">
-            <summary>Sets the stub of UIElement.OnManipulationDelta(ManipulationDeltaEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationDeltaManipulationDeltaEventArgs">
-            <summary>Sets the stub of UIElement.OnManipulationDelta(ManipulationDeltaEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationInertiaStarting(System.Windows.Input.ManipulationInertiaStartingEventArgs)">
-            <summary>Sets the stub of UIElement.OnManipulationInertiaStarting(ManipulationInertiaStartingEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationInertiaStartingManipulationInertiaStartingEventArgs">
-            <summary>Sets the stub of UIElement.OnManipulationInertiaStarting(ManipulationInertiaStartingEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationStarted(System.Windows.Input.ManipulationStartedEventArgs)">
-            <summary>Sets the stub of UIElement.OnManipulationStarted(ManipulationStartedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationStartedManipulationStartedEventArgs">
-            <summary>Sets the stub of UIElement.OnManipulationStarted(ManipulationStartedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationStarting(System.Windows.Input.ManipulationStartingEventArgs)">
-            <summary>Sets the stub of UIElement.OnManipulationStarting(ManipulationStartingEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationStartingManipulationStartingEventArgs">
-            <summary>Sets the stub of UIElement.OnManipulationStarting(ManipulationStartingEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseDoubleClick(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of Control.OnMouseDoubleClick(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseDoubleClickMouseButtonEventArgs">
-            <summary>Sets the stub of Control.OnMouseDoubleClick(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseDown(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseDownMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseEnter(System.Windows.Input.MouseEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseEnter(MouseEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseEnterMouseEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseEnter(MouseEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseLeave(System.Windows.Input.MouseEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseLeave(MouseEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseLeaveMouseEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseLeave(MouseEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseLeftButtonDown(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseLeftButtonDownMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseLeftButtonUp(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseLeftButtonUpMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseMove(System.Windows.Input.MouseEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseMove(MouseEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseMoveMouseEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseMove(MouseEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseRightButtonDown(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseRightButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseRightButtonDownMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseRightButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseRightButtonUp(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseRightButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseRightButtonUpMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseRightButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseUp(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseUpMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseWheel(System.Windows.Input.MouseWheelEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseWheel(MouseWheelEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseWheelMouseWheelEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseWheel(MouseWheelEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDragEnter(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewDragEnter(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDragEnterDragEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewDragEnter(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDragLeave(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewDragLeave(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDragLeaveDragEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewDragLeave(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDragOver(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewDragOver(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDragOverDragEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewDragOver(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDrop(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewDrop(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDropDragEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewDrop(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewGiveFeedback(System.Windows.GiveFeedbackEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewGiveFeedback(GiveFeedbackEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewGiveFeedbackGiveFeedbackEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewGiveFeedback(GiveFeedbackEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewGotKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewGotKeyboardFocusKeyboardFocusChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewKeyDown(System.Windows.Input.KeyEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewKeyDown(KeyEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewKeyDownKeyEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewKeyDown(KeyEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewKeyUp(System.Windows.Input.KeyEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewKeyUp(KeyEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewKeyUpKeyEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewKeyUp(KeyEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewLostKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewLostKeyboardFocusKeyboardFocusChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseDoubleClick(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of Control.OnPreviewMouseDoubleClick(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseDoubleClickMouseButtonEventArgs">
-            <summary>Sets the stub of Control.OnPreviewMouseDoubleClick(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseDown(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseDownMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseLeftButtonDown(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseLeftButtonDownMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseLeftButtonUp(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseLeftButtonUpMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseMove(System.Windows.Input.MouseEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseMove(MouseEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseMoveMouseEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseMove(MouseEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseRightButtonDown(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseRightButtonDownMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseRightButtonUp(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseRightButtonUpMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseUp(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseUpMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseWheel(System.Windows.Input.MouseWheelEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseWheel(MouseWheelEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseWheelMouseWheelEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseWheel(MouseWheelEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewQueryContinueDrag(System.Windows.QueryContinueDragEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewQueryContinueDragQueryContinueDragEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusButtonDown(System.Windows.Input.StylusButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusButtonDown(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusButtonDownStylusButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusButtonDown(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusButtonUp(System.Windows.Input.StylusButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusButtonUp(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusButtonUpStylusButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusButtonUp(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusDown(System.Windows.Input.StylusDownEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusDown(StylusDownEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusDownStylusDownEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusDown(StylusDownEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusInAirMove(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusInAirMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusInAirMoveStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusInAirMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusInRange(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusInRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusInRangeStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusInRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusMove(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusMoveStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusOutOfRange(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusOutOfRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusOutOfRangeStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusOutOfRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusSystemGesture(System.Windows.Input.StylusSystemGestureEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusSystemGestureStylusSystemGestureEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusUp(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusUp(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusUpStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusUp(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTextInput(System.Windows.Input.TextCompositionEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewTextInput(TextCompositionEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTextInputTextCompositionEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewTextInput(TextCompositionEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTouchDown(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewTouchDown(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTouchDownTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewTouchDown(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTouchMove(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewTouchMove(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTouchMoveTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewTouchMove(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTouchUp(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewTouchUp(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTouchUpTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewTouchUp(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPropertyChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnPropertyChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPropertyChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnPropertyChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnQueryContinueDrag(System.Windows.QueryContinueDragEventArgs)">
-            <summary>Sets the stub of UIElement.OnQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnQueryContinueDragQueryContinueDragEventArgs">
-            <summary>Sets the stub of UIElement.OnQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnQueryCursor(System.Windows.Input.QueryCursorEventArgs)">
-            <summary>Sets the stub of UIElement.OnQueryCursor(QueryCursorEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnQueryCursorQueryCursorEventArgs">
-            <summary>Sets the stub of UIElement.OnQueryCursor(QueryCursorEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnRender(System.Windows.Media.DrawingContext)">
-            <summary>Sets the stub of UIElement.OnRender(DrawingContext drawingContext)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnRenderDrawingContext">
-            <summary>Sets the stub of UIElement.OnRender(DrawingContext drawingContext)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnRenderSizeChanged(System.Windows.SizeChangedInfo)">
-            <summary>Sets the stub of FrameworkElement.OnRenderSizeChanged(SizeChangedInfo sizeInfo)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnRenderSizeChangedSizeChangedInfo">
-            <summary>Sets the stub of FrameworkElement.OnRenderSizeChanged(SizeChangedInfo sizeInfo)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStyleChanged(System.Windows.Style,System.Windows.Style)">
-            <summary>Sets the stub of FrameworkElement.OnStyleChanged(Style oldStyle, Style newStyle)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStyleChangedStyleStyle">
-            <summary>Sets the stub of FrameworkElement.OnStyleChanged(Style oldStyle, Style newStyle)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusButtonDown(System.Windows.Input.StylusButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusButtonDown(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusButtonDownStylusButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusButtonDown(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusButtonUp(System.Windows.Input.StylusButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusButtonUp(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusButtonUpStylusButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusButtonUp(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusDown(System.Windows.Input.StylusDownEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusDown(StylusDownEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusDownStylusDownEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusDown(StylusDownEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusEnter(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusEnter(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusEnterStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusEnter(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusInAirMove(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusInAirMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusInAirMoveStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusInAirMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusInRange(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusInRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusInRangeStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusInRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusLeave(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusLeave(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusLeaveStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusLeave(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusMove(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusMoveStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusOutOfRange(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusOutOfRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusOutOfRangeStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusOutOfRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusSystemGesture(System.Windows.Input.StylusSystemGestureEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusSystemGestureStylusSystemGestureEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusUp(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusUp(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusUpStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusUp(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTemplateChanged(System.Windows.Controls.ControlTemplate,System.Windows.Controls.ControlTemplate)">
-            <summary>Sets the stub of Control.OnTemplateChanged(ControlTemplate oldTemplate, ControlTemplate newTemplate)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTemplateChangedControlTemplateControlTemplate">
-            <summary>Sets the stub of Control.OnTemplateChanged(ControlTemplate oldTemplate, ControlTemplate newTemplate)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTextInput(System.Windows.Input.TextCompositionEventArgs)">
-            <summary>Sets the stub of UIElement.OnTextInput(TextCompositionEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTextInputTextCompositionEventArgs">
-            <summary>Sets the stub of UIElement.OnTextInput(TextCompositionEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnToolTipClosing(System.Windows.Controls.ToolTipEventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnToolTipClosing(ToolTipEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnToolTipClosingToolTipEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnToolTipClosing(ToolTipEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnToolTipOpening(System.Windows.Controls.ToolTipEventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnToolTipOpening(ToolTipEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnToolTipOpeningToolTipEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnToolTipOpening(ToolTipEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchDown(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnTouchDown(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchDownTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnTouchDown(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchEnter(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnTouchEnter(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchEnterTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnTouchEnter(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchLeave(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnTouchLeave(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchLeaveTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnTouchLeave(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchMove(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnTouchMove(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchMoveTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnTouchMove(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchUp(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnTouchUp(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchUpTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnTouchUp(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnVisualChildrenChanged(System.Windows.DependencyObject,System.Windows.DependencyObject)">
-            <summary>Sets the stub of Visual.OnVisualChildrenChanged(DependencyObject visualAdded, DependencyObject visualRemoved)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnVisualChildrenChangedDependencyObjectDependencyObject">
-            <summary>Sets the stub of Visual.OnVisualChildrenChanged(DependencyObject visualAdded, DependencyObject visualRemoved)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnVisualParentChanged(System.Windows.DependencyObject)">
-            <summary>Sets the stub of FrameworkElement.OnVisualParentChanged(DependencyObject oldParent)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.OnVisualParentChangedDependencyObject">
-            <summary>Sets the stub of FrameworkElement.OnVisualParentChanged(DependencyObject oldParent)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.ParentLayoutInvalidated(System.Windows.UIElement)">
-            <summary>Sets the stub of FrameworkElement.ParentLayoutInvalidated(UIElement child)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.ParentLayoutInvalidatedUIElement">
-            <summary>Sets the stub of FrameworkElement.ParentLayoutInvalidated(UIElement child)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.ShouldSerializeContent">
-            <summary>Sets the stub of ContentControl.ShouldSerializeContent()</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.ShouldSerializeContent01">
-            <summary>Sets the stub of ContentControl.ShouldSerializeContent()</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.ShouldSerializeProperty(System.Windows.DependencyProperty)">
-            <summary>Sets the stub of DependencyObject.ShouldSerializeProperty(DependencyProperty dp)</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.ShouldSerializePropertyDependencyProperty">
-            <summary>Sets the stub of DependencyObject.ShouldSerializeProperty(DependencyProperty dp)</summary>
-        </member>
-        <member name="M:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.ToString">
-            <summary>Sets the stub of Control.ToString()</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.ToString01">
-            <summary>Sets the stub of Control.ToString()</summary>
-        </member>
-        <member name="F:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.VisualChildrenCountGet">
-            <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.CallBase">
-            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.HandlesScrolling">
-            <summary>Sets the stub of Control.get_HandlesScrolling()</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.HasEffectiveKeyboardFocus">
-            <summary>Sets the stub of UIElement.get_HasEffectiveKeyboardFocus()</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.InstanceBehavior">
-            <summary>Gets or sets the instance behavior.</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.InstanceObserver">
-            <summary>Gets or sets the instance observer.</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.IsEnabledCore">
-            <summary>Sets the stub of UIElement.get_IsEnabledCore()</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.LogicalChildren">
-            <summary>Sets the stub of ContentControl.get_LogicalChildren()</summary>
-        </member>
-        <member name="P:AppsTracker.Pages.Views.SettingsViews.Fakes.StubMasterPasswordView.VisualChildrenCount">
             <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
         </member>
         <member name="T:AppsTracker.Themes.Fakes.ShimStopped">
@@ -60325,6 +59452,63 @@
         <member name="P:AppsTracker.Views.SettingsViews.Fakes.ShimLoggingView.AllInstances._CreateDelegateTypeString">
             <summary>Sets the shim of LoggingView._CreateDelegate(Type delegateType, String handler)</summary>
         </member>
+        <member name="T:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView">
+            <summary>Shim type of AppsTracker.Views.SettingsViews.MasterPasswordView</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.#ctor(AppsTracker.Views.SettingsViews.MasterPasswordView)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.Windows.IInputElement)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.Windows.Markup.IAddChild)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.Windows.Media.Animation.IAnimatable)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.Windows.IFrameworkInputElement)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.ComponentModel.ISupportInitialize)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.Windows.Markup.IComponentConnector)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.Bind(System.Windows.Markup.IQueryAmbient)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.Constructor">
+            <summary>Sets the shim of MasterPasswordView.MasterPasswordView()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.InitializeComponent">
+            <summary>Sets the shim of MasterPasswordView.InitializeComponent()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
+            <summary>Sets the shim of MasterPasswordView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
+        </member>
+        <member name="T:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.AllInstances.InitializeComponent">
+            <summary>Sets the shim of MasterPasswordView.InitializeComponent()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.ShimMasterPasswordView.AllInstances.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
+            <summary>Sets the shim of MasterPasswordView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
+        </member>
         <member name="T:AppsTracker.Views.SettingsViews.Fakes.ShimScreenshotsView">
             <summary>Shim type of AppsTracker.Views.SettingsViews.ScreenshotsView</summary>
         </member>
@@ -62012,6 +61196,822 @@
             <summary>Sets the stub of ContentControl.get_LogicalChildren()</summary>
         </member>
         <member name="P:AppsTracker.Views.SettingsViews.Fakes.StubLoggingView.VisualChildrenCount">
+            <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
+        </member>
+        <member name="T:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView">
+            <summary>Stub type of AppsTracker.Views.SettingsViews.MasterPasswordView</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.#ctor">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.AddChild(System.Object)">
+            <summary>Sets the stub of ContentControl.AddChild(Object value)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.AddChildObject">
+            <summary>Sets the stub of ContentControl.AddChild(Object value)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.AddText(System.String)">
+            <summary>Sets the stub of ContentControl.AddText(String text)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.AddTextString">
+            <summary>Sets the stub of ContentControl.AddText(String text)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.ArrangeOverride(System.Windows.Size)">
+            <summary>Sets the stub of Control.ArrangeOverride(Size arrangeBounds)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.ArrangeOverrideSize">
+            <summary>Sets the stub of Control.ArrangeOverride(Size arrangeBounds)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.BeginInit">
+            <summary>Sets the stub of FrameworkElement.BeginInit()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.BeginInit01">
+            <summary>Sets the stub of FrameworkElement.BeginInit()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.EndInit">
+            <summary>Sets the stub of FrameworkElement.EndInit()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.EndInit01">
+            <summary>Sets the stub of FrameworkElement.EndInit()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.GetLayoutClip(System.Windows.Size)">
+            <summary>Sets the stub of FrameworkElement.GetLayoutClip(Size layoutSlotSize)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.GetLayoutClipSize">
+            <summary>Sets the stub of FrameworkElement.GetLayoutClip(Size layoutSlotSize)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.GetUIParentCore">
+            <summary>Sets the stub of FrameworkElement.GetUIParentCore()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.GetUIParentCore01">
+            <summary>Sets the stub of FrameworkElement.GetUIParentCore()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.GetVisualChild(System.Int32)">
+            <summary>Sets the stub of FrameworkElement.GetVisualChild(Int32 index)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.GetVisualChildInt32">
+            <summary>Sets the stub of FrameworkElement.GetVisualChild(Int32 index)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.HandlesScrollingGet">
+            <summary>Sets the stub of Control.get_HandlesScrolling()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.HasEffectiveKeyboardFocusGet">
+            <summary>Sets the stub of UIElement.get_HasEffectiveKeyboardFocus()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.HitTestCore(System.Windows.Media.GeometryHitTestParameters)">
+            <summary>Sets the stub of UIElement.HitTestCore(GeometryHitTestParameters hitTestParameters)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.HitTestCore(System.Windows.Media.PointHitTestParameters)">
+            <summary>Sets the stub of UIElement.HitTestCore(PointHitTestParameters hitTestParameters)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.HitTestCoreGeometryHitTestParameters">
+            <summary>Sets the stub of UIElement.HitTestCore(GeometryHitTestParameters hitTestParameters)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.HitTestCorePointHitTestParameters">
+            <summary>Sets the stub of UIElement.HitTestCore(PointHitTestParameters hitTestParameters)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.InitializeStub">
+            <summary>Initializes a new instance of type StubMasterPasswordView</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.IsEnabledCoreGet">
+            <summary>Sets the stub of UIElement.get_IsEnabledCore()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.LogicalChildrenGet">
+            <summary>Sets the stub of ContentControl.get_LogicalChildren()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.MeasureOverride(System.Windows.Size)">
+            <summary>Sets the stub of Control.MeasureOverride(Size constraint)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.MeasureOverrideSize">
+            <summary>Sets the stub of Control.MeasureOverride(Size constraint)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnAccessKey(System.Windows.Input.AccessKeyEventArgs)">
+            <summary>Sets the stub of UIElement.OnAccessKey(AccessKeyEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnAccessKeyAccessKeyEventArgs">
+            <summary>Sets the stub of UIElement.OnAccessKey(AccessKeyEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnApplyTemplate">
+            <summary>Sets the stub of FrameworkElement.OnApplyTemplate()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnApplyTemplate01">
+            <summary>Sets the stub of FrameworkElement.OnApplyTemplate()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnChildDesiredSizeChanged(System.Windows.UIElement)">
+            <summary>Sets the stub of UIElement.OnChildDesiredSizeChanged(UIElement child)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnChildDesiredSizeChangedUIElement">
+            <summary>Sets the stub of UIElement.OnChildDesiredSizeChanged(UIElement child)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentChanged(System.Object,System.Object)">
+            <summary>Sets the stub of ContentControl.OnContentChanged(Object oldContent, Object newContent)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentChangedObjectObject">
+            <summary>Sets the stub of ContentControl.OnContentChanged(Object oldContent, Object newContent)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentStringFormatChanged(System.String,System.String)">
+            <summary>Sets the stub of ContentControl.OnContentStringFormatChanged(String oldContentStringFormat, String newContentStringFormat)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentStringFormatChangedStringString">
+            <summary>Sets the stub of ContentControl.OnContentStringFormatChanged(String oldContentStringFormat, String newContentStringFormat)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentTemplateChanged(System.Windows.DataTemplate,System.Windows.DataTemplate)">
+            <summary>Sets the stub of ContentControl.OnContentTemplateChanged(DataTemplate oldContentTemplate, DataTemplate newContentTemplate)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentTemplateChangedDataTemplateDataTemplate">
+            <summary>Sets the stub of ContentControl.OnContentTemplateChanged(DataTemplate oldContentTemplate, DataTemplate newContentTemplate)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentTemplateSelectorChanged(System.Windows.Controls.DataTemplateSelector,System.Windows.Controls.DataTemplateSelector)">
+            <summary>Sets the stub of ContentControl.OnContentTemplateSelectorChanged(DataTemplateSelector oldContentTemplateSelector, DataTemplateSelector newContentTemplateSelector)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContentTemplateSelectorChangedDataTemplateSelectorDataTemplateSelector">
+            <summary>Sets the stub of ContentControl.OnContentTemplateSelectorChanged(DataTemplateSelector oldContentTemplateSelector, DataTemplateSelector newContentTemplateSelector)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContextMenuClosing(System.Windows.Controls.ContextMenuEventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnContextMenuClosing(ContextMenuEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContextMenuClosingContextMenuEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnContextMenuClosing(ContextMenuEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContextMenuOpening(System.Windows.Controls.ContextMenuEventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnContextMenuOpening(ContextMenuEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnContextMenuOpeningContextMenuEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnContextMenuOpening(ContextMenuEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnCreateAutomationPeer">
+            <summary>Sets the stub of UserControl.OnCreateAutomationPeer()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnCreateAutomationPeer01">
+            <summary>Sets the stub of UserControl.OnCreateAutomationPeer()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDragEnter(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnDragEnter(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDragEnterDragEventArgs">
+            <summary>Sets the stub of UIElement.OnDragEnter(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDragLeave(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnDragLeave(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDragLeaveDragEventArgs">
+            <summary>Sets the stub of UIElement.OnDragLeave(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDragOver(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnDragOver(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDragOverDragEventArgs">
+            <summary>Sets the stub of UIElement.OnDragOver(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDrop(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnDrop(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnDropDragEventArgs">
+            <summary>Sets the stub of UIElement.OnDrop(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGiveFeedback(System.Windows.GiveFeedbackEventArgs)">
+            <summary>Sets the stub of UIElement.OnGiveFeedback(GiveFeedbackEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGiveFeedbackGiveFeedbackEventArgs">
+            <summary>Sets the stub of UIElement.OnGiveFeedback(GiveFeedbackEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotFocus(System.Windows.RoutedEventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnGotFocus(RoutedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotFocusRoutedEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnGotFocus(RoutedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotKeyboardFocusKeyboardFocusChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotMouseCapture(System.Windows.Input.MouseEventArgs)">
+            <summary>Sets the stub of UIElement.OnGotMouseCapture(MouseEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotMouseCaptureMouseEventArgs">
+            <summary>Sets the stub of UIElement.OnGotMouseCapture(MouseEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotStylusCapture(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnGotStylusCapture(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotStylusCaptureStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnGotStylusCapture(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotTouchCapture(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnGotTouchCapture(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnGotTouchCaptureTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnGotTouchCapture(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnInitialized(System.EventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnInitialized(EventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnInitializedEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnInitialized(EventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsKeyboardFocusWithinChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsKeyboardFocusWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsKeyboardFocusWithinChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsKeyboardFocusWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsKeyboardFocusedChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsKeyboardFocusedChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsKeyboardFocusedChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsKeyboardFocusedChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsMouseCaptureWithinChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsMouseCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsMouseCaptureWithinChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsMouseCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsMouseCapturedChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsMouseCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsMouseCapturedChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsMouseCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsMouseDirectlyOverChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsMouseDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsMouseDirectlyOverChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsMouseDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsStylusCaptureWithinChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsStylusCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsStylusCaptureWithinChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsStylusCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsStylusCapturedChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsStylusCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsStylusCapturedChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsStylusCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsStylusDirectlyOverChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsStylusDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnIsStylusDirectlyOverChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsStylusDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnKeyDown(System.Windows.Input.KeyEventArgs)">
+            <summary>Sets the stub of UIElement.OnKeyDown(KeyEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnKeyDownKeyEventArgs">
+            <summary>Sets the stub of UIElement.OnKeyDown(KeyEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnKeyUp(System.Windows.Input.KeyEventArgs)">
+            <summary>Sets the stub of UIElement.OnKeyUp(KeyEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnKeyUpKeyEventArgs">
+            <summary>Sets the stub of UIElement.OnKeyUp(KeyEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostFocus(System.Windows.RoutedEventArgs)">
+            <summary>Sets the stub of UIElement.OnLostFocus(RoutedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostFocusRoutedEventArgs">
+            <summary>Sets the stub of UIElement.OnLostFocus(RoutedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostKeyboardFocusKeyboardFocusChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostMouseCapture(System.Windows.Input.MouseEventArgs)">
+            <summary>Sets the stub of UIElement.OnLostMouseCapture(MouseEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostMouseCaptureMouseEventArgs">
+            <summary>Sets the stub of UIElement.OnLostMouseCapture(MouseEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostStylusCapture(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnLostStylusCapture(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostStylusCaptureStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnLostStylusCapture(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostTouchCapture(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnLostTouchCapture(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnLostTouchCaptureTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnLostTouchCapture(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationBoundaryFeedback(System.Windows.Input.ManipulationBoundaryFeedbackEventArgs)">
+            <summary>Sets the stub of UIElement.OnManipulationBoundaryFeedback(ManipulationBoundaryFeedbackEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationBoundaryFeedbackManipulationBoundaryFeedbackEventArgs">
+            <summary>Sets the stub of UIElement.OnManipulationBoundaryFeedback(ManipulationBoundaryFeedbackEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationCompleted(System.Windows.Input.ManipulationCompletedEventArgs)">
+            <summary>Sets the stub of UIElement.OnManipulationCompleted(ManipulationCompletedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationCompletedManipulationCompletedEventArgs">
+            <summary>Sets the stub of UIElement.OnManipulationCompleted(ManipulationCompletedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationDelta(System.Windows.Input.ManipulationDeltaEventArgs)">
+            <summary>Sets the stub of UIElement.OnManipulationDelta(ManipulationDeltaEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationDeltaManipulationDeltaEventArgs">
+            <summary>Sets the stub of UIElement.OnManipulationDelta(ManipulationDeltaEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationInertiaStarting(System.Windows.Input.ManipulationInertiaStartingEventArgs)">
+            <summary>Sets the stub of UIElement.OnManipulationInertiaStarting(ManipulationInertiaStartingEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationInertiaStartingManipulationInertiaStartingEventArgs">
+            <summary>Sets the stub of UIElement.OnManipulationInertiaStarting(ManipulationInertiaStartingEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationStarted(System.Windows.Input.ManipulationStartedEventArgs)">
+            <summary>Sets the stub of UIElement.OnManipulationStarted(ManipulationStartedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationStartedManipulationStartedEventArgs">
+            <summary>Sets the stub of UIElement.OnManipulationStarted(ManipulationStartedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationStarting(System.Windows.Input.ManipulationStartingEventArgs)">
+            <summary>Sets the stub of UIElement.OnManipulationStarting(ManipulationStartingEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnManipulationStartingManipulationStartingEventArgs">
+            <summary>Sets the stub of UIElement.OnManipulationStarting(ManipulationStartingEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseDoubleClick(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of Control.OnMouseDoubleClick(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseDoubleClickMouseButtonEventArgs">
+            <summary>Sets the stub of Control.OnMouseDoubleClick(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseDown(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseDownMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseEnter(System.Windows.Input.MouseEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseEnter(MouseEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseEnterMouseEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseEnter(MouseEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseLeave(System.Windows.Input.MouseEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseLeave(MouseEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseLeaveMouseEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseLeave(MouseEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseLeftButtonDown(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseLeftButtonDownMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseLeftButtonUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseLeftButtonUpMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseMove(System.Windows.Input.MouseEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseMove(MouseEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseMoveMouseEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseMove(MouseEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseRightButtonDown(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseRightButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseRightButtonDownMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseRightButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseRightButtonUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseRightButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseRightButtonUpMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseRightButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseUpMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseWheel(System.Windows.Input.MouseWheelEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseWheel(MouseWheelEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnMouseWheelMouseWheelEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseWheel(MouseWheelEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDragEnter(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewDragEnter(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDragEnterDragEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewDragEnter(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDragLeave(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewDragLeave(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDragLeaveDragEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewDragLeave(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDragOver(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewDragOver(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDragOverDragEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewDragOver(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDrop(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewDrop(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewDropDragEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewDrop(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewGiveFeedback(System.Windows.GiveFeedbackEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewGiveFeedback(GiveFeedbackEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewGiveFeedbackGiveFeedbackEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewGiveFeedback(GiveFeedbackEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewGotKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewGotKeyboardFocusKeyboardFocusChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewKeyDown(System.Windows.Input.KeyEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewKeyDown(KeyEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewKeyDownKeyEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewKeyDown(KeyEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewKeyUp(System.Windows.Input.KeyEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewKeyUp(KeyEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewKeyUpKeyEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewKeyUp(KeyEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewLostKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewLostKeyboardFocusKeyboardFocusChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseDoubleClick(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of Control.OnPreviewMouseDoubleClick(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseDoubleClickMouseButtonEventArgs">
+            <summary>Sets the stub of Control.OnPreviewMouseDoubleClick(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseDown(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseDownMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseLeftButtonDown(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseLeftButtonDownMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseLeftButtonUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseLeftButtonUpMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseMove(System.Windows.Input.MouseEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseMove(MouseEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseMoveMouseEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseMove(MouseEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseRightButtonDown(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseRightButtonDownMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseRightButtonUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseRightButtonUpMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseUpMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseWheel(System.Windows.Input.MouseWheelEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseWheel(MouseWheelEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewMouseWheelMouseWheelEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseWheel(MouseWheelEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewQueryContinueDrag(System.Windows.QueryContinueDragEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewQueryContinueDragQueryContinueDragEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusButtonDown(System.Windows.Input.StylusButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusButtonDown(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusButtonDownStylusButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusButtonDown(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusButtonUp(System.Windows.Input.StylusButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusButtonUp(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusButtonUpStylusButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusButtonUp(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusDown(System.Windows.Input.StylusDownEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusDown(StylusDownEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusDownStylusDownEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusDown(StylusDownEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusInAirMove(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusInAirMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusInAirMoveStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusInAirMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusInRange(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusInRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusInRangeStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusInRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusMove(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusMoveStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusOutOfRange(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusOutOfRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusOutOfRangeStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusOutOfRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusSystemGesture(System.Windows.Input.StylusSystemGestureEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusSystemGestureStylusSystemGestureEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusUp(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusUp(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewStylusUpStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusUp(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTextInput(System.Windows.Input.TextCompositionEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewTextInput(TextCompositionEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTextInputTextCompositionEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewTextInput(TextCompositionEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTouchDown(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewTouchDown(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTouchDownTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewTouchDown(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTouchMove(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewTouchMove(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTouchMoveTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewTouchMove(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTouchUp(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewTouchUp(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPreviewTouchUpTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewTouchUp(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPropertyChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnPropertyChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnPropertyChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnPropertyChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnQueryContinueDrag(System.Windows.QueryContinueDragEventArgs)">
+            <summary>Sets the stub of UIElement.OnQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnQueryContinueDragQueryContinueDragEventArgs">
+            <summary>Sets the stub of UIElement.OnQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnQueryCursor(System.Windows.Input.QueryCursorEventArgs)">
+            <summary>Sets the stub of UIElement.OnQueryCursor(QueryCursorEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnQueryCursorQueryCursorEventArgs">
+            <summary>Sets the stub of UIElement.OnQueryCursor(QueryCursorEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnRender(System.Windows.Media.DrawingContext)">
+            <summary>Sets the stub of UIElement.OnRender(DrawingContext drawingContext)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnRenderDrawingContext">
+            <summary>Sets the stub of UIElement.OnRender(DrawingContext drawingContext)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnRenderSizeChanged(System.Windows.SizeChangedInfo)">
+            <summary>Sets the stub of FrameworkElement.OnRenderSizeChanged(SizeChangedInfo sizeInfo)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnRenderSizeChangedSizeChangedInfo">
+            <summary>Sets the stub of FrameworkElement.OnRenderSizeChanged(SizeChangedInfo sizeInfo)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStyleChanged(System.Windows.Style,System.Windows.Style)">
+            <summary>Sets the stub of FrameworkElement.OnStyleChanged(Style oldStyle, Style newStyle)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStyleChangedStyleStyle">
+            <summary>Sets the stub of FrameworkElement.OnStyleChanged(Style oldStyle, Style newStyle)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusButtonDown(System.Windows.Input.StylusButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusButtonDown(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusButtonDownStylusButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusButtonDown(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusButtonUp(System.Windows.Input.StylusButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusButtonUp(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusButtonUpStylusButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusButtonUp(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusDown(System.Windows.Input.StylusDownEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusDown(StylusDownEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusDownStylusDownEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusDown(StylusDownEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusEnter(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusEnter(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusEnterStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusEnter(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusInAirMove(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusInAirMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusInAirMoveStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusInAirMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusInRange(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusInRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusInRangeStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusInRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusLeave(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusLeave(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusLeaveStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusLeave(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusMove(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusMoveStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusOutOfRange(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusOutOfRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusOutOfRangeStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusOutOfRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusSystemGesture(System.Windows.Input.StylusSystemGestureEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusSystemGestureStylusSystemGestureEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusUp(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusUp(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnStylusUpStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusUp(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTemplateChanged(System.Windows.Controls.ControlTemplate,System.Windows.Controls.ControlTemplate)">
+            <summary>Sets the stub of Control.OnTemplateChanged(ControlTemplate oldTemplate, ControlTemplate newTemplate)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTemplateChangedControlTemplateControlTemplate">
+            <summary>Sets the stub of Control.OnTemplateChanged(ControlTemplate oldTemplate, ControlTemplate newTemplate)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTextInput(System.Windows.Input.TextCompositionEventArgs)">
+            <summary>Sets the stub of UIElement.OnTextInput(TextCompositionEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTextInputTextCompositionEventArgs">
+            <summary>Sets the stub of UIElement.OnTextInput(TextCompositionEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnToolTipClosing(System.Windows.Controls.ToolTipEventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnToolTipClosing(ToolTipEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnToolTipClosingToolTipEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnToolTipClosing(ToolTipEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnToolTipOpening(System.Windows.Controls.ToolTipEventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnToolTipOpening(ToolTipEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnToolTipOpeningToolTipEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnToolTipOpening(ToolTipEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchDown(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnTouchDown(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchDownTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnTouchDown(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchEnter(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnTouchEnter(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchEnterTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnTouchEnter(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchLeave(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnTouchLeave(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchLeaveTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnTouchLeave(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchMove(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnTouchMove(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchMoveTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnTouchMove(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchUp(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnTouchUp(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnTouchUpTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnTouchUp(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnVisualChildrenChanged(System.Windows.DependencyObject,System.Windows.DependencyObject)">
+            <summary>Sets the stub of Visual.OnVisualChildrenChanged(DependencyObject visualAdded, DependencyObject visualRemoved)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnVisualChildrenChangedDependencyObjectDependencyObject">
+            <summary>Sets the stub of Visual.OnVisualChildrenChanged(DependencyObject visualAdded, DependencyObject visualRemoved)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnVisualParentChanged(System.Windows.DependencyObject)">
+            <summary>Sets the stub of FrameworkElement.OnVisualParentChanged(DependencyObject oldParent)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.OnVisualParentChangedDependencyObject">
+            <summary>Sets the stub of FrameworkElement.OnVisualParentChanged(DependencyObject oldParent)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.ParentLayoutInvalidated(System.Windows.UIElement)">
+            <summary>Sets the stub of FrameworkElement.ParentLayoutInvalidated(UIElement child)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.ParentLayoutInvalidatedUIElement">
+            <summary>Sets the stub of FrameworkElement.ParentLayoutInvalidated(UIElement child)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.ShouldSerializeContent">
+            <summary>Sets the stub of ContentControl.ShouldSerializeContent()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.ShouldSerializeContent01">
+            <summary>Sets the stub of ContentControl.ShouldSerializeContent()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.ShouldSerializeProperty(System.Windows.DependencyProperty)">
+            <summary>Sets the stub of DependencyObject.ShouldSerializeProperty(DependencyProperty dp)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.ShouldSerializePropertyDependencyProperty">
+            <summary>Sets the stub of DependencyObject.ShouldSerializeProperty(DependencyProperty dp)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.ToString">
+            <summary>Sets the stub of Control.ToString()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.ToString01">
+            <summary>Sets the stub of Control.ToString()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.VisualChildrenCountGet">
+            <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.HandlesScrolling">
+            <summary>Sets the stub of Control.get_HandlesScrolling()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.HasEffectiveKeyboardFocus">
+            <summary>Sets the stub of UIElement.get_HasEffectiveKeyboardFocus()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.IsEnabledCore">
+            <summary>Sets the stub of UIElement.get_IsEnabledCore()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.LogicalChildren">
+            <summary>Sets the stub of ContentControl.get_LogicalChildren()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.StubMasterPasswordView.VisualChildrenCount">
             <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
         </member>
         <member name="T:AppsTracker.Views.SettingsViews.Fakes.StubScreenshotsView">
