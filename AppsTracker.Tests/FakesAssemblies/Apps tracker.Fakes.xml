@@ -37654,6 +37654,60 @@
         <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommand.AllInstances.ExecuteObject">
             <summary>Sets the shim of DelegateCommand.Execute(Object parameter)</summary>
         </member>
+        <member name="T:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync">
+            <summary>Shim type of AppsTracker.MVVM.DelegateCommandAsync</summary>
+        </member>
+        <member name="M:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.#ctor(AppsTracker.MVVM.DelegateCommandAsync)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="M:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.Bind(System.Windows.Input.ICommand)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.CanExecuteChangedAddEventHandler">
+            <summary>Sets the shim of DelegateCommandAsync.add_CanExecuteChanged(EventHandler value)</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.CanExecuteChangedRemoveEventHandler">
+            <summary>Sets the shim of DelegateCommandAsync.remove_CanExecuteChanged(EventHandler value)</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.CanExecuteObject">
+            <summary>Sets the shim of DelegateCommandAsync.CanExecute(Object parameter)</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.ConstructorFuncOfObjectTask">
+            <summary>Sets the shim of DelegateCommandAsync.DelegateCommandAsync(Func`2&lt;Object,Task&gt; parameterizedDelegate)</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.ConstructorFuncOfTask">
+            <summary>Sets the shim of DelegateCommandAsync.DelegateCommandAsync(Func`1&lt;Task&gt; delegate)</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.ExecuteObject">
+            <summary>Sets the shim of DelegateCommandAsync.Execute(Object parameter)</summary>
+        </member>
+        <member name="T:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.AllInstances.CanExecuteChangedAddEventHandler">
+            <summary>Sets the shim of DelegateCommandAsync.add_CanExecuteChanged(EventHandler value)</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.AllInstances.CanExecuteChangedRemoveEventHandler">
+            <summary>Sets the shim of DelegateCommandAsync.remove_CanExecuteChanged(EventHandler value)</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.AllInstances.CanExecuteObject">
+            <summary>Sets the shim of DelegateCommandAsync.CanExecute(Object parameter)</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.ShimDelegateCommandAsync.AllInstances.ExecuteObject">
+            <summary>Sets the shim of DelegateCommandAsync.Execute(Object parameter)</summary>
+        </member>
         <member name="T:AppsTracker.MVVM.Fakes.ShimMediator">
             <summary>Shim type of AppsTracker.MVVM.Mediator</summary>
         </member>
@@ -37859,6 +37913,27 @@
             <summary>Gets or sets the instance behavior.</summary>
         </member>
         <member name="P:AppsTracker.MVVM.Fakes.StubDelegateCommand.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="T:AppsTracker.MVVM.Fakes.StubDelegateCommandAsync">
+            <summary>Stub type of AppsTracker.MVVM.DelegateCommandAsync</summary>
+        </member>
+        <member name="M:AppsTracker.MVVM.Fakes.StubDelegateCommandAsync.#ctor(System.Func{System.Threading.Tasks.Task})">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:AppsTracker.MVVM.Fakes.StubDelegateCommandAsync.#ctor(System.Func{System.Object,System.Threading.Tasks.Task})">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:AppsTracker.MVVM.Fakes.StubDelegateCommandAsync.InitializeStub">
+            <summary>Initializes a new instance of type StubDelegateCommandAsync</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.StubDelegateCommandAsync.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.StubDelegateCommandAsync.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:AppsTracker.MVVM.Fakes.StubDelegateCommandAsync.InstanceObserver">
             <summary>Gets or sets the instance observer.</summary>
         </member>
         <member name="T:AppsTracker.MVVM.Fakes.StubICommunicator">
