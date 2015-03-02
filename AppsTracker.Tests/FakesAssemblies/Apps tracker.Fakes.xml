@@ -37072,17 +37072,11 @@
         <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.Behavior">
             <summary>Assigns the behavior for all methods of the shimmed type</summary>
         </member>
-        <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.CharGet">
-            <summary>Sets the shim of KeyboardHookArgs.get_Char()</summary>
-        </member>
         <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.ConstructorInt32">
             <summary>Sets the shim of KeyboardHookArgs.KeyboardHookArgs(Int32 keyCode)</summary>
         </member>
-        <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.ConstructorInt32Char">
-            <summary>Sets the shim of KeyboardHookArgs.KeyboardHookArgs(Int32 keyCode, Char c)</summary>
-        </member>
-        <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.ConstructorInt32String">
-            <summary>Sets the shim of KeyboardHookArgs.KeyboardHookArgs(Int32 keyCode, String str)</summary>
+        <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.ConstructorInt32StringString">
+            <summary>Sets the shim of KeyboardHookArgs.KeyboardHookArgs(Int32 keyCode, String keyText, String keyTextRaw)</summary>
         </member>
         <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.KeyCodeGet">
             <summary>Sets the shim of KeyboardHookArgs.get_KeyCode()</summary>
@@ -37090,14 +37084,14 @@
         <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.KeyNameGet">
             <summary>Sets the shim of KeyboardHookArgs.get_KeyName()</summary>
         </member>
-        <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.StringGet">
-            <summary>Sets the shim of KeyboardHookArgs.get_String()</summary>
+        <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.KeyTextGet">
+            <summary>Sets the shim of KeyboardHookArgs.get_KeyText()</summary>
+        </member>
+        <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.KeyTextRawGet">
+            <summary>Sets the shim of KeyboardHookArgs.get_KeyTextRaw()</summary>
         </member>
         <member name="T:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.AllInstances">
             <summary>Define shims for all instances members</summary>
-        </member>
-        <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.AllInstances.CharGet">
-            <summary>Sets the shim of KeyboardHookArgs.get_Char()</summary>
         </member>
         <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.AllInstances.KeyCodeGet">
             <summary>Sets the shim of KeyboardHookArgs.get_KeyCode()</summary>
@@ -37105,8 +37099,11 @@
         <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.AllInstances.KeyNameGet">
             <summary>Sets the shim of KeyboardHookArgs.get_KeyName()</summary>
         </member>
-        <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.AllInstances.StringGet">
-            <summary>Sets the shim of KeyboardHookArgs.get_String()</summary>
+        <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.AllInstances.KeyTextGet">
+            <summary>Sets the shim of KeyboardHookArgs.get_KeyText()</summary>
+        </member>
+        <member name="P:AppsTracker.Hooks.Fakes.ShimKeyboardHookArgs.AllInstances.KeyTextRawGet">
+            <summary>Sets the shim of KeyboardHookArgs.get_KeyTextRaw()</summary>
         </member>
         <member name="T:AppsTracker.Hooks.Fakes.ShimMouseHookArgs">
             <summary>Shim type of AppsTracker.Hooks.MouseHookArgs</summary>
