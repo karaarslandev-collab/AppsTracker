@@ -63715,6 +63715,156 @@
         <member name="P:AppsTracker.Views.SettingsViews.Fakes.StubScreenshotsView.VisualChildrenCount">
             <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
         </member>
+        <member name="T:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior">
+            <summary>Shim type of AppsTracker.Widgets.Behavior.ListBoxDropBehavior</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.#ctor(AppsTracker.Widgets.Behavior.ListBoxDropBehavior)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.Bind(System.Windows.Media.Animation.IAnimatable)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.Bind(System.Windows.Interactivity.IAttachedObject)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.AssociatedObject_DragEnterObjectDragEventArgs">
+            <summary>Sets the shim of ListBoxDropBehavior.AssociatedObject_DragEnter(Object sender, DragEventArgs e)</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.AssociatedObject_DragLeaveObjectDragEventArgs">
+            <summary>Sets the shim of ListBoxDropBehavior.AssociatedObject_DragLeave(Object sender, DragEventArgs e)</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.AssociatedObject_DragOverObjectDragEventArgs">
+            <summary>Sets the shim of ListBoxDropBehavior.AssociatedObject_DragOver(Object sender, DragEventArgs e)</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.AssociatedObject_DropObjectDragEventArgs">
+            <summary>Sets the shim of ListBoxDropBehavior.AssociatedObject_Drop(Object sender, DragEventArgs e)</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.Constructor">
+            <summary>Sets the shim of ListBoxDropBehavior.ListBoxDropBehavior()</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.OnAttached">
+            <summary>Sets the shim of ListBoxDropBehavior.OnAttached()</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.SetDragDropEffectsDragEventArgs">
+            <summary>Sets the shim of ListBoxDropBehavior.SetDragDropEffects(DragEventArgs e)</summary>
+        </member>
+        <member name="T:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.AllInstances.AssociatedObject_DragEnterObjectDragEventArgs">
+            <summary>Sets the shim of ListBoxDropBehavior.AssociatedObject_DragEnter(Object sender, DragEventArgs e)</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.AllInstances.AssociatedObject_DragLeaveObjectDragEventArgs">
+            <summary>Sets the shim of ListBoxDropBehavior.AssociatedObject_DragLeave(Object sender, DragEventArgs e)</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.AllInstances.AssociatedObject_DragOverObjectDragEventArgs">
+            <summary>Sets the shim of ListBoxDropBehavior.AssociatedObject_DragOver(Object sender, DragEventArgs e)</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.AllInstances.AssociatedObject_DropObjectDragEventArgs">
+            <summary>Sets the shim of ListBoxDropBehavior.AssociatedObject_Drop(Object sender, DragEventArgs e)</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.AllInstances.OnAttached">
+            <summary>Sets the shim of ListBoxDropBehavior.OnAttached()</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.ShimListBoxDropBehavior.AllInstances.SetDragDropEffectsDragEventArgs">
+            <summary>Sets the shim of ListBoxDropBehavior.SetDragDropEffects(DragEventArgs e)</summary>
+        </member>
+        <member name="T:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior">
+            <summary>Stub type of AppsTracker.Widgets.Behavior.ListBoxDropBehavior</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.#ctor">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.CloneCore(System.Windows.Freezable)">
+            <summary>Sets the stub of Freezable.CloneCore(Freezable sourceFreezable)</summary>
+        </member>
+        <member name="F:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.CloneCoreFreezable">
+            <summary>Sets the stub of Freezable.CloneCore(Freezable sourceFreezable)</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.CloneCurrentValueCore(System.Windows.Freezable)">
+            <summary>Sets the stub of Freezable.CloneCurrentValueCore(Freezable sourceFreezable)</summary>
+        </member>
+        <member name="F:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.CloneCurrentValueCoreFreezable">
+            <summary>Sets the stub of Freezable.CloneCurrentValueCore(Freezable sourceFreezable)</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.CreateInstanceCore">
+            <summary>Sets the stub of Behavior.CreateInstanceCore()</summary>
+        </member>
+        <member name="F:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.CreateInstanceCore01">
+            <summary>Sets the stub of Behavior.CreateInstanceCore()</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.FreezeCore(System.Boolean)">
+            <summary>Sets the stub of Animatable.FreezeCore(Boolean isChecking)</summary>
+        </member>
+        <member name="F:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.FreezeCoreBoolean">
+            <summary>Sets the stub of Animatable.FreezeCore(Boolean isChecking)</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.GetAsFrozenCore(System.Windows.Freezable)">
+            <summary>Sets the stub of Freezable.GetAsFrozenCore(Freezable sourceFreezable)</summary>
+        </member>
+        <member name="F:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.GetAsFrozenCoreFreezable">
+            <summary>Sets the stub of Freezable.GetAsFrozenCore(Freezable sourceFreezable)</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.GetCurrentValueAsFrozenCore(System.Windows.Freezable)">
+            <summary>Sets the stub of Freezable.GetCurrentValueAsFrozenCore(Freezable sourceFreezable)</summary>
+        </member>
+        <member name="F:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.GetCurrentValueAsFrozenCoreFreezable">
+            <summary>Sets the stub of Freezable.GetCurrentValueAsFrozenCore(Freezable sourceFreezable)</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.InitializeStub">
+            <summary>Initializes a new instance of type StubListBoxDropBehavior</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.OnAttached">
+            <summary>Sets the stub of ListBoxDropBehavior.OnAttached()</summary>
+        </member>
+        <member name="F:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.OnAttached01">
+            <summary>Sets the stub of ListBoxDropBehavior.OnAttached()</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.OnChanged">
+            <summary>Sets the stub of Freezable.OnChanged()</summary>
+        </member>
+        <member name="F:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.OnChanged01">
+            <summary>Sets the stub of Freezable.OnChanged()</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.OnDetaching">
+            <summary>Sets the stub of Behavior.OnDetaching()</summary>
+        </member>
+        <member name="F:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.OnDetaching01">
+            <summary>Sets the stub of Behavior.OnDetaching()</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.OnPropertyChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of Freezable.OnPropertyChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.OnPropertyChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of Freezable.OnPropertyChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.ShouldSerializeProperty(System.Windows.DependencyProperty)">
+            <summary>Sets the stub of DependencyObject.ShouldSerializeProperty(DependencyProperty dp)</summary>
+        </member>
+        <member name="F:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.ShouldSerializePropertyDependencyProperty">
+            <summary>Sets the stub of DependencyObject.ShouldSerializeProperty(DependencyProperty dp)</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:AppsTracker.Widgets.Behavior.Fakes.StubListBoxDropBehavior.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
         <member name="T:Microsoft.QualityTools.Testing.Fakes.Delegates.AppstrackerDelegates">
             <summary>Contains custom delegates used for the stubs and shims of Apps tracker</summary>
         </member>
