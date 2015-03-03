@@ -33991,6 +33991,45 @@
         <member name="P:AppsTracker.Fakes.ShimMainWindow.AllInstances._ctorb__1ObjectCancelEventArgs">
             <summary>Sets the shim of MainWindow.&lt;.ctor&gt;b__1(Object s, CancelEventArgs e)</summary>
         </member>
+        <member name="T:AppsTracker.Fakes.ShimMultiSelectedIndexBooleanConverter">
+            <summary>Shim type of AppsTracker.MultiSelectedIndexBooleanConverter</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimMultiSelectedIndexBooleanConverter.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimMultiSelectedIndexBooleanConverter.#ctor(AppsTracker.MultiSelectedIndexBooleanConverter)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimMultiSelectedIndexBooleanConverter.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimMultiSelectedIndexBooleanConverter.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimMultiSelectedIndexBooleanConverter.Bind(System.Windows.Data.IMultiValueConverter)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimMultiSelectedIndexBooleanConverter.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimMultiSelectedIndexBooleanConverter.Constructor">
+            <summary>Sets the shim of MultiSelectedIndexBooleanConverter.MultiSelectedIndexBooleanConverter()</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimMultiSelectedIndexBooleanConverter.ConvertBackObjectTypeArrayObjectCultureInfo">
+            <summary>Sets the shim of MultiSelectedIndexBooleanConverter.ConvertBack(Object value, Type[] targetTypes, Object parameter, CultureInfo culture)</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimMultiSelectedIndexBooleanConverter.ConvertObjectArrayTypeObjectCultureInfo">
+            <summary>Sets the shim of MultiSelectedIndexBooleanConverter.Convert(Object[] values, Type targetType, Object parameter, CultureInfo culture)</summary>
+        </member>
+        <member name="T:AppsTracker.Fakes.ShimMultiSelectedIndexBooleanConverter.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimMultiSelectedIndexBooleanConverter.AllInstances.ConvertBackObjectTypeArrayObjectCultureInfo">
+            <summary>Sets the shim of MultiSelectedIndexBooleanConverter.ConvertBack(Object value, Type[] targetTypes, Object parameter, CultureInfo culture)</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimMultiSelectedIndexBooleanConverter.AllInstances.ConvertObjectArrayTypeObjectCultureInfo">
+            <summary>Sets the shim of MultiSelectedIndexBooleanConverter.Convert(Object[] values, Type targetType, Object parameter, CultureInfo culture)</summary>
+        </member>
         <member name="T:AppsTracker.Fakes.ShimNumberValidation">
             <summary>Shim type of AppsTracker.NumberValidation</summary>
         </member>
@@ -36141,6 +36180,24 @@
         </member>
         <member name="P:AppsTracker.Fakes.StubMainWindow.VisualChildrenCount">
             <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
+        </member>
+        <member name="T:AppsTracker.Fakes.StubMultiSelectedIndexBooleanConverter">
+            <summary>Stub type of AppsTracker.MultiSelectedIndexBooleanConverter</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.StubMultiSelectedIndexBooleanConverter.#ctor">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.StubMultiSelectedIndexBooleanConverter.InitializeStub">
+            <summary>Initializes a new instance of type StubMultiSelectedIndexBooleanConverter</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.StubMultiSelectedIndexBooleanConverter.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.StubMultiSelectedIndexBooleanConverter.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.StubMultiSelectedIndexBooleanConverter.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
         </member>
         <member name="T:AppsTracker.Fakes.StubNumberValidation">
             <summary>Stub type of AppsTracker.NumberValidation</summary>
