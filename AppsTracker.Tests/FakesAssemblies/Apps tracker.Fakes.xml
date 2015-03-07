@@ -31333,6 +31333,9 @@
         <member name="P:AppsTracker.Fakes.ShimApp._RegisterServicesb__6">
             <summary>Sets the shim of App.&lt;RegisterServices&gt;b__6()</summary>
         </member>
+        <member name="P:AppsTracker.Fakes.ShimApp._RegisterServicesb__7">
+            <summary>Sets the shim of App.&lt;RegisterServices&gt;b__7()</summary>
+        </member>
         <member name="P:AppsTracker.Fakes.ShimApp._ctorb__1ObjectSessionEndingCancelEventArgs">
             <summary>Sets the shim of App.&lt;.ctor&gt;b__1(Object s, SessionEndingCancelEventArgs e)</summary>
         </member>
@@ -37905,6 +37908,9 @@
         </member>
         <member name="T:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances">
             <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.SetPropertyValueOf1M0RefM0String``1(Microsoft.QualityTools.Testing.Fakes.Delegates.AppstrackerDelegates.Ref1Action4{AppsTracker.MVVM.ViewModelBase,``0,``0,System.String})">
+            <summary>Sets the shim of ViewModelBase.SetPropertyValue(!!0&amp; target, !!0 value, String caller)</summary>
         </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.Dispose">
             <summary>Sets the shim of ViewModelBase.Dispose()</summary>
