@@ -31336,6 +31336,9 @@
         <member name="P:AppsTracker.Fakes.ShimApp._RegisterServicesb__7">
             <summary>Sets the shim of App.&lt;RegisterServices&gt;b__7()</summary>
         </member>
+        <member name="P:AppsTracker.Fakes.ShimApp._RegisterServicesb__8">
+            <summary>Sets the shim of App.&lt;RegisterServices&gt;b__8()</summary>
+        </member>
         <member name="P:AppsTracker.Fakes.ShimApp._ctorb__1ObjectSessionEndingCancelEventArgs">
             <summary>Sets the shim of App.&lt;.ctor&gt;b__1(Object s, SessionEndingCancelEventArgs e)</summary>
         </member>
@@ -33577,47 +33580,47 @@
         <member name="P:AppsTracker.Fakes.ShimEntryPoint.ShimSingleInstanceManager.AllInstances.OnStartupStartupEventArgs">
             <summary>Sets the shim of SingleInstanceManager.OnStartup(StartupEventArgs eventArgs)</summary>
         </member>
-        <member name="T:AppsTracker.Fakes.ShimExtensionMethods">
-            <summary>Shim type of AppsTracker.ExtensionMethods</summary>
+        <member name="T:AppsTracker.Fakes.ShimExtensions">
+            <summary>Shim type of AppsTracker.Extensions</summary>
         </member>
-        <member name="M:AppsTracker.Fakes.ShimExtensionMethods.#ctor">
+        <member name="M:AppsTracker.Fakes.ShimExtensions.#ctor">
             <summary>Initializes a new shim instance</summary>
         </member>
-        <member name="M:AppsTracker.Fakes.ShimExtensionMethods.BehaveAsCurrent">
+        <member name="M:AppsTracker.Fakes.ShimExtensions.BehaveAsCurrent">
             <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
         </member>
-        <member name="M:AppsTracker.Fakes.ShimExtensionMethods.BehaveAsNotImplemented">
+        <member name="M:AppsTracker.Fakes.ShimExtensions.BehaveAsNotImplemented">
             <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
         </member>
-        <member name="M:AppsTracker.Fakes.ShimExtensionMethods.InvokeSafelyOf1EventHandlerOfM0ObjectM0``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{System.EventHandler{``0},System.Object,``0})">
-            <summary>Sets the shim of ExtensionMethods.InvokeSafely(EventHandler`1&lt;!!0&gt; handler, Object sender, !!0 args)</summary>
+        <member name="M:AppsTracker.Fakes.ShimExtensions.InvokeSafelyOf1EventHandlerOfM0ObjectM0``1(Microsoft.QualityTools.Testing.Fakes.FakesDelegates.Action{System.EventHandler{``0},System.Object,``0})">
+            <summary>Sets the shim of Extensions.InvokeSafely(EventHandler`1&lt;!!0&gt; handler, Object sender, !!0 args)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.Behavior">
+        <member name="P:AppsTracker.Fakes.ShimExtensions.Behavior">
             <summary>Assigns the behavior for all methods of the shimmed type</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.ConvertToDoubleScreenShotInterval">
-            <summary>Sets the shim of ExtensionMethods.ConvertToDouble(ScreenShotInterval interval)</summary>
+        <member name="P:AppsTracker.Fakes.ShimExtensions.ConvertToDoubleScreenShotInterval">
+            <summary>Sets the shim of Extensions.ConvertToDouble(ScreenShotInterval interval)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.ConvertToLoggingStatusBoolean">
-            <summary>Sets the shim of ExtensionMethods.ConvertToLoggingStatus(Boolean boolean)</summary>
+        <member name="P:AppsTracker.Fakes.ShimExtensions.ConvertToLoggingStatusBoolean">
+            <summary>Sets the shim of Extensions.ConvertToLoggingStatus(Boolean boolean)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.ConvertToScreenshotIntervalDouble">
-            <summary>Sets the shim of ExtensionMethods.ConvertToScreenshotInterval(Double miliseconds)</summary>
+        <member name="P:AppsTracker.Fakes.ShimExtensions.ConvertToScreenshotIntervalDouble">
+            <summary>Sets the shim of Extensions.ConvertToScreenshotInterval(Double miliseconds)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.InvokeSafelyEventHandlerObjectEventArgs">
-            <summary>Sets the shim of ExtensionMethods.InvokeSafely(EventHandler handler, Object sender, EventArgs args)</summary>
+        <member name="P:AppsTracker.Fakes.ShimExtensions.InvokeSafelyEventHandlerObjectEventArgs">
+            <summary>Sets the shim of Extensions.InvokeSafely(EventHandler handler, Object sender, EventArgs args)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.ResetDispatcherTimer">
-            <summary>Sets the shim of ExtensionMethods.Reset(DispatcherTimer timer)</summary>
+        <member name="P:AppsTracker.Fakes.ShimExtensions.ResetDispatcherTimer">
+            <summary>Sets the shim of Extensions.Reset(DispatcherTimer timer)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.RunningLoggingStatus">
-            <summary>Sets the shim of ExtensionMethods.Running(LoggingStatus status)</summary>
+        <member name="P:AppsTracker.Fakes.ShimExtensions.RunningLoggingStatus">
+            <summary>Sets the shim of Extensions.Running(LoggingStatus status)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.ToExtendedStringUsageTypes">
-            <summary>Sets the shim of ExtensionMethods.ToExtendedString(UsageTypes type)</summary>
+        <member name="P:AppsTracker.Fakes.ShimExtensions.ToExtendedStringUsageTypes">
+            <summary>Sets the shim of Extensions.ToExtendedString(UsageTypes type)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimExtensionMethods.TruncateStringInt32">
-            <summary>Sets the shim of ExtensionMethods.Truncate(String value, Int32 maxLength)</summary>
+        <member name="P:AppsTracker.Fakes.ShimExtensions.TruncateStringInt32">
+            <summary>Sets the shim of Extensions.Truncate(String value, Int32 maxLength)</summary>
         </member>
         <member name="T:AppsTracker.Fakes.ShimGlobals">
             <summary>Shim type of AppsTracker.Globals</summary>
@@ -59515,6 +59518,9 @@
         <member name="P:AppsTracker.Views.SettingsViews.Fakes.ShimGeneralView.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
             <summary>Sets the shim of GeneralView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
         </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.ShimGeneralView._CreateDelegateTypeString">
+            <summary>Sets the shim of GeneralView._CreateDelegate(Type delegateType, String handler)</summary>
+        </member>
         <member name="T:AppsTracker.Views.SettingsViews.Fakes.ShimGeneralView.AllInstances">
             <summary>Define shims for all instances members</summary>
         </member>
@@ -59523,6 +59529,9 @@
         </member>
         <member name="P:AppsTracker.Views.SettingsViews.Fakes.ShimGeneralView.AllInstances.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
             <summary>Sets the shim of GeneralView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
+        </member>
+        <member name="P:AppsTracker.Views.SettingsViews.Fakes.ShimGeneralView.AllInstances._CreateDelegateTypeString">
+            <summary>Sets the shim of GeneralView._CreateDelegate(Type delegateType, String handler)</summary>
         </member>
         <member name="T:AppsTracker.Views.SettingsViews.Fakes.ShimLoggingView">
             <summary>Shim type of AppsTracker.Views.SettingsViews.LoggingView</summary>

@@ -15,7 +15,7 @@ using AppsTracker.Data.Models;
 
 namespace AppsTracker
 {
-    public static class ExtensionMethods
+    public static class Extensions
     {
         public static string Truncate(this string value, int maxLength)
         {
