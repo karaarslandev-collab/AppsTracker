@@ -31231,51 +31231,6 @@
         <member name="P:AppsTracker.Controls.Fakes.StubprogressBar.VisualChildrenCount">
             <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
         </member>
-        <member name="T:AppsTracker.Exceptions.Fakes.ShimFileLogger">
-            <summary>Shim type of AppsTracker.Exceptions.FileLogger</summary>
-        </member>
-        <member name="M:AppsTracker.Exceptions.Fakes.ShimFileLogger.#ctor">
-            <summary>Initializes a new shim instance</summary>
-        </member>
-        <member name="M:AppsTracker.Exceptions.Fakes.ShimFileLogger.#ctor(AppsTracker.Exceptions.FileLogger)">
-            <summary>Initializes a new shim for the given instance</summary>
-        </member>
-        <member name="M:AppsTracker.Exceptions.Fakes.ShimFileLogger.BehaveAsCurrent">
-            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="M:AppsTracker.Exceptions.Fakes.ShimFileLogger.BehaveAsNotImplemented">
-            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="P:AppsTracker.Exceptions.Fakes.ShimFileLogger.Behavior">
-            <summary>Assigns the behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="P:AppsTracker.Exceptions.Fakes.ShimFileLogger.Constructor">
-            <summary>Sets the shim of FileLogger.FileLogger()</summary>
-        </member>
-        <member name="P:AppsTracker.Exceptions.Fakes.ShimFileLogger.LogException">
-            <summary>Sets the shim of FileLogger.Log(Exception ex)</summary>
-        </member>
-        <member name="T:AppsTracker.Exceptions.Fakes.ShimFileLogger.AllInstances">
-            <summary>Define shims for all instances members</summary>
-        </member>
-        <member name="T:AppsTracker.Exceptions.Fakes.StubFileLogger">
-            <summary>Stub type of AppsTracker.Exceptions.FileLogger</summary>
-        </member>
-        <member name="M:AppsTracker.Exceptions.Fakes.StubFileLogger.#ctor">
-            <summary>Initializes a new instance</summary>
-        </member>
-        <member name="M:AppsTracker.Exceptions.Fakes.StubFileLogger.InitializeStub">
-            <summary>Initializes a new instance of type StubFileLogger</summary>
-        </member>
-        <member name="P:AppsTracker.Exceptions.Fakes.StubFileLogger.CallBase">
-            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
-        </member>
-        <member name="P:AppsTracker.Exceptions.Fakes.StubFileLogger.InstanceBehavior">
-            <summary>Gets or sets the instance behavior.</summary>
-        </member>
-        <member name="P:AppsTracker.Exceptions.Fakes.StubFileLogger.InstanceObserver">
-            <summary>Gets or sets the instance observer.</summary>
-        </member>
         <member name="T:AppsTracker.Fakes.ShimApp">
             <summary>Shim type of AppsTracker.App</summary>
         </member>
@@ -33621,6 +33576,45 @@
         </member>
         <member name="P:AppsTracker.Fakes.ShimExtensions.TruncateStringInt32">
             <summary>Sets the shim of Extensions.Truncate(String value, Int32 maxLength)</summary>
+        </member>
+        <member name="T:AppsTracker.Fakes.ShimFileLogger">
+            <summary>Shim type of AppsTracker.FileLogger</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimFileLogger.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimFileLogger.#ctor(AppsTracker.FileLogger)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimFileLogger.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:AppsTracker.Fakes.ShimFileLogger.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimFileLogger.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimFileLogger.Constructor">
+            <summary>Sets the shim of FileLogger.FileLogger()</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimFileLogger.InstanceGet">
+            <summary>Sets the shim of FileLogger.get_Instance()</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimFileLogger.LogException">
+            <summary>Sets the shim of FileLogger.Log(Exception ex)</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimFileLogger.StaticConstructor">
+            <summary>Sets the shim of FileLogger.FileLogger()</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimFileLogger._cctorb__0">
+            <summary>Sets the shim of FileLogger.&lt;.cctor&gt;b__0()</summary>
+        </member>
+        <member name="T:AppsTracker.Fakes.ShimFileLogger.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:AppsTracker.Fakes.ShimFileLogger.AllInstances.LogException">
+            <summary>Sets the shim of FileLogger.Log(Exception ex)</summary>
         </member>
         <member name="T:AppsTracker.Fakes.ShimGlobals">
             <summary>Shim type of AppsTracker.Globals</summary>
