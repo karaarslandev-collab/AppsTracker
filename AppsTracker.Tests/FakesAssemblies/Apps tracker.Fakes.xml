@@ -50614,6 +50614,81 @@
         <member name="P:AppsTracker.Views.Fakes.ShimAppDetailedView.AllInstances._CreateDelegateTypeString">
             <summary>Sets the shim of AppDetailedView._CreateDelegate(Type delegateType, String handler)</summary>
         </member>
+        <member name="T:AppsTracker.Views.Fakes.ShimAppDetailsView">
+            <summary>Shim type of AppsTracker.Views.AppDetailsView</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.ShimAppDetailsView.#ctor">
+            <summary>Initializes a new shim instance</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.ShimAppDetailsView.#ctor(AppsTracker.Views.AppDetailsView)">
+            <summary>Initializes a new shim for the given instance</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.ShimAppDetailsView.BehaveAsCurrent">
+            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.ShimAppDetailsView.BehaveAsNotImplemented">
+            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.ShimAppDetailsView.Bind(System.Windows.IInputElement)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.ShimAppDetailsView.Bind(System.Windows.Markup.IAddChild)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.ShimAppDetailsView.Bind(System.Windows.Media.Animation.IAnimatable)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.ShimAppDetailsView.Bind(System.Windows.IFrameworkInputElement)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.ShimAppDetailsView.Bind(System.ComponentModel.ISupportInitialize)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.ShimAppDetailsView.Bind(System.Windows.Markup.IComponentConnector)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.ShimAppDetailsView.Bind(System.Windows.Markup.IQueryAmbient)">
+            <summary>Binds the members of the interface to the shim.</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.ShimAppDetailsView.Behavior">
+            <summary>Assigns the behavior for all methods of the shimmed type</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.ShimAppDetailsView.CommandBinding_Executed_1ObjectExecutedRoutedEventArgs">
+            <summary>Sets the shim of AppDetailsView.CommandBinding_Executed_1(Object sender, ExecutedRoutedEventArgs e)</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.ShimAppDetailsView.Constructor">
+            <summary>Sets the shim of AppDetailsView.AppDetailsView()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.ShimAppDetailsView.InitializeComponent">
+            <summary>Sets the shim of AppDetailsView.InitializeComponent()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.ShimAppDetailsView.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
+            <summary>Sets the shim of AppDetailsView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.ShimAppDetailsView.Thumb_DragDelta_1ObjectDragDeltaEventArgs">
+            <summary>Sets the shim of AppDetailsView.Thumb_DragDelta_1(Object sender, DragDeltaEventArgs e)</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.ShimAppDetailsView._CreateDelegateTypeString">
+            <summary>Sets the shim of AppDetailsView._CreateDelegate(Type delegateType, String handler)</summary>
+        </member>
+        <member name="T:AppsTracker.Views.Fakes.ShimAppDetailsView.AllInstances">
+            <summary>Define shims for all instances members</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.ShimAppDetailsView.AllInstances.CommandBinding_Executed_1ObjectExecutedRoutedEventArgs">
+            <summary>Sets the shim of AppDetailsView.CommandBinding_Executed_1(Object sender, ExecutedRoutedEventArgs e)</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.ShimAppDetailsView.AllInstances.InitializeComponent">
+            <summary>Sets the shim of AppDetailsView.InitializeComponent()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.ShimAppDetailsView.AllInstances.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
+            <summary>Sets the shim of AppDetailsView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.ShimAppDetailsView.AllInstances.Thumb_DragDelta_1ObjectDragDeltaEventArgs">
+            <summary>Sets the shim of AppDetailsView.Thumb_DragDelta_1(Object sender, DragDeltaEventArgs e)</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.ShimAppDetailsView.AllInstances._CreateDelegateTypeString">
+            <summary>Sets the shim of AppDetailsView._CreateDelegate(Type delegateType, String handler)</summary>
+        </member>
         <member name="T:AppsTracker.Views.Fakes.ShimDataHostView">
             <summary>Shim type of AppsTracker.Views.DataHostView</summary>
         </member>
@@ -50745,81 +50820,6 @@
         </member>
         <member name="P:AppsTracker.Views.Fakes.ShimData_dayView.AllInstances._CreateDelegateTypeString">
             <summary>Sets the shim of Data_dayView._CreateDelegate(Type delegateType, String handler)</summary>
-        </member>
-        <member name="T:AppsTracker.Views.Fakes.ShimData_logsView">
-            <summary>Shim type of AppsTracker.Views.Data_logsView</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.ShimData_logsView.#ctor">
-            <summary>Initializes a new shim instance</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.ShimData_logsView.#ctor(AppsTracker.Views.Data_logsView)">
-            <summary>Initializes a new shim for the given instance</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.ShimData_logsView.BehaveAsCurrent">
-            <summary>Assigns the &apos;Current&apos; behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.ShimData_logsView.BehaveAsNotImplemented">
-            <summary>Assigns the &apos;NotImplemented&apos; behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.ShimData_logsView.Bind(System.Windows.IInputElement)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.ShimData_logsView.Bind(System.Windows.Markup.IAddChild)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.ShimData_logsView.Bind(System.Windows.Media.Animation.IAnimatable)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.ShimData_logsView.Bind(System.Windows.IFrameworkInputElement)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.ShimData_logsView.Bind(System.ComponentModel.ISupportInitialize)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.ShimData_logsView.Bind(System.Windows.Markup.IComponentConnector)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.ShimData_logsView.Bind(System.Windows.Markup.IQueryAmbient)">
-            <summary>Binds the members of the interface to the shim.</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.ShimData_logsView.Behavior">
-            <summary>Assigns the behavior for all methods of the shimmed type</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.ShimData_logsView.CommandBinding_Executed_1ObjectExecutedRoutedEventArgs">
-            <summary>Sets the shim of Data_logsView.CommandBinding_Executed_1(Object sender, ExecutedRoutedEventArgs e)</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.ShimData_logsView.Constructor">
-            <summary>Sets the shim of Data_logsView.Data_logsView()</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.ShimData_logsView.InitializeComponent">
-            <summary>Sets the shim of Data_logsView.InitializeComponent()</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.ShimData_logsView.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
-            <summary>Sets the shim of Data_logsView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.ShimData_logsView.Thumb_DragDelta_1ObjectDragDeltaEventArgs">
-            <summary>Sets the shim of Data_logsView.Thumb_DragDelta_1(Object sender, DragDeltaEventArgs e)</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.ShimData_logsView._CreateDelegateTypeString">
-            <summary>Sets the shim of Data_logsView._CreateDelegate(Type delegateType, String handler)</summary>
-        </member>
-        <member name="T:AppsTracker.Views.Fakes.ShimData_logsView.AllInstances">
-            <summary>Define shims for all instances members</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.ShimData_logsView.AllInstances.CommandBinding_Executed_1ObjectExecutedRoutedEventArgs">
-            <summary>Sets the shim of Data_logsView.CommandBinding_Executed_1(Object sender, ExecutedRoutedEventArgs e)</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.ShimData_logsView.AllInstances.InitializeComponent">
-            <summary>Sets the shim of Data_logsView.InitializeComponent()</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.ShimData_logsView.AllInstances.SystemWindowsMarkupIComponentConnectorConnectInt32Object">
-            <summary>Sets the shim of Data_logsView.System.Windows.Markup.IComponentConnector.Connect(Int32 connectionId, Object target)</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.ShimData_logsView.AllInstances.Thumb_DragDelta_1ObjectDragDeltaEventArgs">
-            <summary>Sets the shim of Data_logsView.Thumb_DragDelta_1(Object sender, DragDeltaEventArgs e)</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.ShimData_logsView.AllInstances._CreateDelegateTypeString">
-            <summary>Sets the shim of Data_logsView._CreateDelegate(Type delegateType, String handler)</summary>
         </member>
         <member name="T:AppsTracker.Views.Fakes.ShimKeylogsView">
             <summary>Shim type of AppsTracker.Views.KeylogsView</summary>
@@ -52055,6 +52055,822 @@
             <summary>Sets the stub of ContentControl.get_LogicalChildren()</summary>
         </member>
         <member name="P:AppsTracker.Views.Fakes.StubAppDetailedView.VisualChildrenCount">
+            <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
+        </member>
+        <member name="T:AppsTracker.Views.Fakes.StubAppDetailsView">
+            <summary>Stub type of AppsTracker.Views.AppDetailsView</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.#ctor">
+            <summary>Initializes a new instance</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.AddChild(System.Object)">
+            <summary>Sets the stub of ContentControl.AddChild(Object value)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.AddChildObject">
+            <summary>Sets the stub of ContentControl.AddChild(Object value)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.AddText(System.String)">
+            <summary>Sets the stub of ContentControl.AddText(String text)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.AddTextString">
+            <summary>Sets the stub of ContentControl.AddText(String text)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.ArrangeOverride(System.Windows.Size)">
+            <summary>Sets the stub of Control.ArrangeOverride(Size arrangeBounds)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.ArrangeOverrideSize">
+            <summary>Sets the stub of Control.ArrangeOverride(Size arrangeBounds)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.BeginInit">
+            <summary>Sets the stub of FrameworkElement.BeginInit()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.BeginInit01">
+            <summary>Sets the stub of FrameworkElement.BeginInit()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.EndInit">
+            <summary>Sets the stub of FrameworkElement.EndInit()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.EndInit01">
+            <summary>Sets the stub of FrameworkElement.EndInit()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.GetLayoutClip(System.Windows.Size)">
+            <summary>Sets the stub of FrameworkElement.GetLayoutClip(Size layoutSlotSize)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.GetLayoutClipSize">
+            <summary>Sets the stub of FrameworkElement.GetLayoutClip(Size layoutSlotSize)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.GetUIParentCore">
+            <summary>Sets the stub of FrameworkElement.GetUIParentCore()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.GetUIParentCore01">
+            <summary>Sets the stub of FrameworkElement.GetUIParentCore()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.GetVisualChild(System.Int32)">
+            <summary>Sets the stub of FrameworkElement.GetVisualChild(Int32 index)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.GetVisualChildInt32">
+            <summary>Sets the stub of FrameworkElement.GetVisualChild(Int32 index)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.HandlesScrollingGet">
+            <summary>Sets the stub of Control.get_HandlesScrolling()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.HasEffectiveKeyboardFocusGet">
+            <summary>Sets the stub of UIElement.get_HasEffectiveKeyboardFocus()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.HitTestCore(System.Windows.Media.GeometryHitTestParameters)">
+            <summary>Sets the stub of UIElement.HitTestCore(GeometryHitTestParameters hitTestParameters)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.HitTestCore(System.Windows.Media.PointHitTestParameters)">
+            <summary>Sets the stub of UIElement.HitTestCore(PointHitTestParameters hitTestParameters)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.HitTestCoreGeometryHitTestParameters">
+            <summary>Sets the stub of UIElement.HitTestCore(GeometryHitTestParameters hitTestParameters)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.HitTestCorePointHitTestParameters">
+            <summary>Sets the stub of UIElement.HitTestCore(PointHitTestParameters hitTestParameters)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.InitializeStub">
+            <summary>Initializes a new instance of type StubAppDetailsView</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.IsEnabledCoreGet">
+            <summary>Sets the stub of UIElement.get_IsEnabledCore()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.LogicalChildrenGet">
+            <summary>Sets the stub of ContentControl.get_LogicalChildren()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.MeasureOverride(System.Windows.Size)">
+            <summary>Sets the stub of Control.MeasureOverride(Size constraint)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.MeasureOverrideSize">
+            <summary>Sets the stub of Control.MeasureOverride(Size constraint)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnAccessKey(System.Windows.Input.AccessKeyEventArgs)">
+            <summary>Sets the stub of UIElement.OnAccessKey(AccessKeyEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnAccessKeyAccessKeyEventArgs">
+            <summary>Sets the stub of UIElement.OnAccessKey(AccessKeyEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnApplyTemplate">
+            <summary>Sets the stub of FrameworkElement.OnApplyTemplate()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnApplyTemplate01">
+            <summary>Sets the stub of FrameworkElement.OnApplyTemplate()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnChildDesiredSizeChanged(System.Windows.UIElement)">
+            <summary>Sets the stub of UIElement.OnChildDesiredSizeChanged(UIElement child)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnChildDesiredSizeChangedUIElement">
+            <summary>Sets the stub of UIElement.OnChildDesiredSizeChanged(UIElement child)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnContentChanged(System.Object,System.Object)">
+            <summary>Sets the stub of ContentControl.OnContentChanged(Object oldContent, Object newContent)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnContentChangedObjectObject">
+            <summary>Sets the stub of ContentControl.OnContentChanged(Object oldContent, Object newContent)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnContentStringFormatChanged(System.String,System.String)">
+            <summary>Sets the stub of ContentControl.OnContentStringFormatChanged(String oldContentStringFormat, String newContentStringFormat)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnContentStringFormatChangedStringString">
+            <summary>Sets the stub of ContentControl.OnContentStringFormatChanged(String oldContentStringFormat, String newContentStringFormat)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnContentTemplateChanged(System.Windows.DataTemplate,System.Windows.DataTemplate)">
+            <summary>Sets the stub of ContentControl.OnContentTemplateChanged(DataTemplate oldContentTemplate, DataTemplate newContentTemplate)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnContentTemplateChangedDataTemplateDataTemplate">
+            <summary>Sets the stub of ContentControl.OnContentTemplateChanged(DataTemplate oldContentTemplate, DataTemplate newContentTemplate)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnContentTemplateSelectorChanged(System.Windows.Controls.DataTemplateSelector,System.Windows.Controls.DataTemplateSelector)">
+            <summary>Sets the stub of ContentControl.OnContentTemplateSelectorChanged(DataTemplateSelector oldContentTemplateSelector, DataTemplateSelector newContentTemplateSelector)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnContentTemplateSelectorChangedDataTemplateSelectorDataTemplateSelector">
+            <summary>Sets the stub of ContentControl.OnContentTemplateSelectorChanged(DataTemplateSelector oldContentTemplateSelector, DataTemplateSelector newContentTemplateSelector)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnContextMenuClosing(System.Windows.Controls.ContextMenuEventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnContextMenuClosing(ContextMenuEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnContextMenuClosingContextMenuEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnContextMenuClosing(ContextMenuEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnContextMenuOpening(System.Windows.Controls.ContextMenuEventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnContextMenuOpening(ContextMenuEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnContextMenuOpeningContextMenuEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnContextMenuOpening(ContextMenuEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnCreateAutomationPeer">
+            <summary>Sets the stub of UserControl.OnCreateAutomationPeer()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnCreateAutomationPeer01">
+            <summary>Sets the stub of UserControl.OnCreateAutomationPeer()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnDragEnter(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnDragEnter(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnDragEnterDragEventArgs">
+            <summary>Sets the stub of UIElement.OnDragEnter(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnDragLeave(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnDragLeave(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnDragLeaveDragEventArgs">
+            <summary>Sets the stub of UIElement.OnDragLeave(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnDragOver(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnDragOver(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnDragOverDragEventArgs">
+            <summary>Sets the stub of UIElement.OnDragOver(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnDrop(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnDrop(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnDropDragEventArgs">
+            <summary>Sets the stub of UIElement.OnDrop(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnGiveFeedback(System.Windows.GiveFeedbackEventArgs)">
+            <summary>Sets the stub of UIElement.OnGiveFeedback(GiveFeedbackEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnGiveFeedbackGiveFeedbackEventArgs">
+            <summary>Sets the stub of UIElement.OnGiveFeedback(GiveFeedbackEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnGotFocus(System.Windows.RoutedEventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnGotFocus(RoutedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnGotFocusRoutedEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnGotFocus(RoutedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnGotKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnGotKeyboardFocusKeyboardFocusChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnGotMouseCapture(System.Windows.Input.MouseEventArgs)">
+            <summary>Sets the stub of UIElement.OnGotMouseCapture(MouseEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnGotMouseCaptureMouseEventArgs">
+            <summary>Sets the stub of UIElement.OnGotMouseCapture(MouseEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnGotStylusCapture(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnGotStylusCapture(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnGotStylusCaptureStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnGotStylusCapture(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnGotTouchCapture(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnGotTouchCapture(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnGotTouchCaptureTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnGotTouchCapture(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnInitialized(System.EventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnInitialized(EventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnInitializedEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnInitialized(EventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsKeyboardFocusWithinChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsKeyboardFocusWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsKeyboardFocusWithinChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsKeyboardFocusWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsKeyboardFocusedChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsKeyboardFocusedChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsKeyboardFocusedChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsKeyboardFocusedChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsMouseCaptureWithinChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsMouseCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsMouseCaptureWithinChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsMouseCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsMouseCapturedChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsMouseCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsMouseCapturedChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsMouseCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsMouseDirectlyOverChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsMouseDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsMouseDirectlyOverChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsMouseDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsStylusCaptureWithinChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsStylusCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsStylusCaptureWithinChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsStylusCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsStylusCapturedChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsStylusCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsStylusCapturedChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsStylusCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsStylusDirectlyOverChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnIsStylusDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnIsStylusDirectlyOverChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnIsStylusDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnKeyDown(System.Windows.Input.KeyEventArgs)">
+            <summary>Sets the stub of UIElement.OnKeyDown(KeyEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnKeyDownKeyEventArgs">
+            <summary>Sets the stub of UIElement.OnKeyDown(KeyEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnKeyUp(System.Windows.Input.KeyEventArgs)">
+            <summary>Sets the stub of UIElement.OnKeyUp(KeyEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnKeyUpKeyEventArgs">
+            <summary>Sets the stub of UIElement.OnKeyUp(KeyEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnLostFocus(System.Windows.RoutedEventArgs)">
+            <summary>Sets the stub of UIElement.OnLostFocus(RoutedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnLostFocusRoutedEventArgs">
+            <summary>Sets the stub of UIElement.OnLostFocus(RoutedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnLostKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnLostKeyboardFocusKeyboardFocusChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnLostMouseCapture(System.Windows.Input.MouseEventArgs)">
+            <summary>Sets the stub of UIElement.OnLostMouseCapture(MouseEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnLostMouseCaptureMouseEventArgs">
+            <summary>Sets the stub of UIElement.OnLostMouseCapture(MouseEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnLostStylusCapture(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnLostStylusCapture(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnLostStylusCaptureStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnLostStylusCapture(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnLostTouchCapture(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnLostTouchCapture(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnLostTouchCaptureTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnLostTouchCapture(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnManipulationBoundaryFeedback(System.Windows.Input.ManipulationBoundaryFeedbackEventArgs)">
+            <summary>Sets the stub of UIElement.OnManipulationBoundaryFeedback(ManipulationBoundaryFeedbackEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnManipulationBoundaryFeedbackManipulationBoundaryFeedbackEventArgs">
+            <summary>Sets the stub of UIElement.OnManipulationBoundaryFeedback(ManipulationBoundaryFeedbackEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnManipulationCompleted(System.Windows.Input.ManipulationCompletedEventArgs)">
+            <summary>Sets the stub of UIElement.OnManipulationCompleted(ManipulationCompletedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnManipulationCompletedManipulationCompletedEventArgs">
+            <summary>Sets the stub of UIElement.OnManipulationCompleted(ManipulationCompletedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnManipulationDelta(System.Windows.Input.ManipulationDeltaEventArgs)">
+            <summary>Sets the stub of UIElement.OnManipulationDelta(ManipulationDeltaEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnManipulationDeltaManipulationDeltaEventArgs">
+            <summary>Sets the stub of UIElement.OnManipulationDelta(ManipulationDeltaEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnManipulationInertiaStarting(System.Windows.Input.ManipulationInertiaStartingEventArgs)">
+            <summary>Sets the stub of UIElement.OnManipulationInertiaStarting(ManipulationInertiaStartingEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnManipulationInertiaStartingManipulationInertiaStartingEventArgs">
+            <summary>Sets the stub of UIElement.OnManipulationInertiaStarting(ManipulationInertiaStartingEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnManipulationStarted(System.Windows.Input.ManipulationStartedEventArgs)">
+            <summary>Sets the stub of UIElement.OnManipulationStarted(ManipulationStartedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnManipulationStartedManipulationStartedEventArgs">
+            <summary>Sets the stub of UIElement.OnManipulationStarted(ManipulationStartedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnManipulationStarting(System.Windows.Input.ManipulationStartingEventArgs)">
+            <summary>Sets the stub of UIElement.OnManipulationStarting(ManipulationStartingEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnManipulationStartingManipulationStartingEventArgs">
+            <summary>Sets the stub of UIElement.OnManipulationStarting(ManipulationStartingEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseDoubleClick(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of Control.OnMouseDoubleClick(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseDoubleClickMouseButtonEventArgs">
+            <summary>Sets the stub of Control.OnMouseDoubleClick(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseDown(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseDownMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseEnter(System.Windows.Input.MouseEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseEnter(MouseEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseEnterMouseEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseEnter(MouseEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseLeave(System.Windows.Input.MouseEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseLeave(MouseEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseLeaveMouseEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseLeave(MouseEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseLeftButtonDown(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseLeftButtonDownMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseLeftButtonUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseLeftButtonUpMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseMove(System.Windows.Input.MouseEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseMove(MouseEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseMoveMouseEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseMove(MouseEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseRightButtonDown(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseRightButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseRightButtonDownMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseRightButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseRightButtonUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseRightButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseRightButtonUpMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseRightButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseUpMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseWheel(System.Windows.Input.MouseWheelEventArgs)">
+            <summary>Sets the stub of UIElement.OnMouseWheel(MouseWheelEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnMouseWheelMouseWheelEventArgs">
+            <summary>Sets the stub of UIElement.OnMouseWheel(MouseWheelEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewDragEnter(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewDragEnter(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewDragEnterDragEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewDragEnter(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewDragLeave(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewDragLeave(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewDragLeaveDragEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewDragLeave(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewDragOver(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewDragOver(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewDragOverDragEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewDragOver(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewDrop(System.Windows.DragEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewDrop(DragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewDropDragEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewDrop(DragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewGiveFeedback(System.Windows.GiveFeedbackEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewGiveFeedback(GiveFeedbackEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewGiveFeedbackGiveFeedbackEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewGiveFeedback(GiveFeedbackEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewGotKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewGotKeyboardFocusKeyboardFocusChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewKeyDown(System.Windows.Input.KeyEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewKeyDown(KeyEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewKeyDownKeyEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewKeyDown(KeyEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewKeyUp(System.Windows.Input.KeyEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewKeyUp(KeyEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewKeyUpKeyEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewKeyUp(KeyEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewLostKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewLostKeyboardFocusKeyboardFocusChangedEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseDoubleClick(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of Control.OnPreviewMouseDoubleClick(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseDoubleClickMouseButtonEventArgs">
+            <summary>Sets the stub of Control.OnPreviewMouseDoubleClick(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseDown(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseDownMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseLeftButtonDown(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseLeftButtonDownMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseLeftButtonUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseLeftButtonUpMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseMove(System.Windows.Input.MouseEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseMove(MouseEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseMoveMouseEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseMove(MouseEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseRightButtonDown(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseRightButtonDownMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonDown(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseRightButtonUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseRightButtonUpMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseUp(System.Windows.Input.MouseButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseUpMouseButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseUp(MouseButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseWheel(System.Windows.Input.MouseWheelEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewMouseWheel(MouseWheelEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewMouseWheelMouseWheelEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewMouseWheel(MouseWheelEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewQueryContinueDrag(System.Windows.QueryContinueDragEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewQueryContinueDragQueryContinueDragEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusButtonDown(System.Windows.Input.StylusButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusButtonDown(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusButtonDownStylusButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusButtonDown(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusButtonUp(System.Windows.Input.StylusButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusButtonUp(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusButtonUpStylusButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusButtonUp(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusDown(System.Windows.Input.StylusDownEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusDown(StylusDownEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusDownStylusDownEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusDown(StylusDownEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusInAirMove(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusInAirMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusInAirMoveStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusInAirMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusInRange(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusInRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusInRangeStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusInRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusMove(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusMoveStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusOutOfRange(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusOutOfRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusOutOfRangeStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusOutOfRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusSystemGesture(System.Windows.Input.StylusSystemGestureEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusSystemGestureStylusSystemGestureEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusUp(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewStylusUp(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewStylusUpStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewStylusUp(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewTextInput(System.Windows.Input.TextCompositionEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewTextInput(TextCompositionEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewTextInputTextCompositionEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewTextInput(TextCompositionEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewTouchDown(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewTouchDown(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewTouchDownTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewTouchDown(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewTouchMove(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewTouchMove(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewTouchMoveTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewTouchMove(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewTouchUp(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnPreviewTouchUp(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPreviewTouchUpTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnPreviewTouchUp(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnPropertyChanged(System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnPropertyChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnPropertyChangedDependencyPropertyChangedEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnPropertyChanged(DependencyPropertyChangedEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnQueryContinueDrag(System.Windows.QueryContinueDragEventArgs)">
+            <summary>Sets the stub of UIElement.OnQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnQueryContinueDragQueryContinueDragEventArgs">
+            <summary>Sets the stub of UIElement.OnQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnQueryCursor(System.Windows.Input.QueryCursorEventArgs)">
+            <summary>Sets the stub of UIElement.OnQueryCursor(QueryCursorEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnQueryCursorQueryCursorEventArgs">
+            <summary>Sets the stub of UIElement.OnQueryCursor(QueryCursorEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnRender(System.Windows.Media.DrawingContext)">
+            <summary>Sets the stub of UIElement.OnRender(DrawingContext drawingContext)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnRenderDrawingContext">
+            <summary>Sets the stub of UIElement.OnRender(DrawingContext drawingContext)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnRenderSizeChanged(System.Windows.SizeChangedInfo)">
+            <summary>Sets the stub of FrameworkElement.OnRenderSizeChanged(SizeChangedInfo sizeInfo)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnRenderSizeChangedSizeChangedInfo">
+            <summary>Sets the stub of FrameworkElement.OnRenderSizeChanged(SizeChangedInfo sizeInfo)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnStyleChanged(System.Windows.Style,System.Windows.Style)">
+            <summary>Sets the stub of FrameworkElement.OnStyleChanged(Style oldStyle, Style newStyle)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnStyleChangedStyleStyle">
+            <summary>Sets the stub of FrameworkElement.OnStyleChanged(Style oldStyle, Style newStyle)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusButtonDown(System.Windows.Input.StylusButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusButtonDown(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusButtonDownStylusButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusButtonDown(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusButtonUp(System.Windows.Input.StylusButtonEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusButtonUp(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusButtonUpStylusButtonEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusButtonUp(StylusButtonEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusDown(System.Windows.Input.StylusDownEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusDown(StylusDownEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusDownStylusDownEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusDown(StylusDownEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusEnter(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusEnter(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusEnterStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusEnter(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusInAirMove(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusInAirMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusInAirMoveStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusInAirMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusInRange(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusInRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusInRangeStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusInRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusLeave(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusLeave(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusLeaveStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusLeave(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusMove(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusMoveStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusMove(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusOutOfRange(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusOutOfRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusOutOfRangeStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusOutOfRange(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusSystemGesture(System.Windows.Input.StylusSystemGestureEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusSystemGestureStylusSystemGestureEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusUp(System.Windows.Input.StylusEventArgs)">
+            <summary>Sets the stub of UIElement.OnStylusUp(StylusEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnStylusUpStylusEventArgs">
+            <summary>Sets the stub of UIElement.OnStylusUp(StylusEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnTemplateChanged(System.Windows.Controls.ControlTemplate,System.Windows.Controls.ControlTemplate)">
+            <summary>Sets the stub of Control.OnTemplateChanged(ControlTemplate oldTemplate, ControlTemplate newTemplate)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnTemplateChangedControlTemplateControlTemplate">
+            <summary>Sets the stub of Control.OnTemplateChanged(ControlTemplate oldTemplate, ControlTemplate newTemplate)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnTextInput(System.Windows.Input.TextCompositionEventArgs)">
+            <summary>Sets the stub of UIElement.OnTextInput(TextCompositionEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnTextInputTextCompositionEventArgs">
+            <summary>Sets the stub of UIElement.OnTextInput(TextCompositionEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnToolTipClosing(System.Windows.Controls.ToolTipEventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnToolTipClosing(ToolTipEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnToolTipClosingToolTipEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnToolTipClosing(ToolTipEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnToolTipOpening(System.Windows.Controls.ToolTipEventArgs)">
+            <summary>Sets the stub of FrameworkElement.OnToolTipOpening(ToolTipEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnToolTipOpeningToolTipEventArgs">
+            <summary>Sets the stub of FrameworkElement.OnToolTipOpening(ToolTipEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnTouchDown(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnTouchDown(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnTouchDownTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnTouchDown(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnTouchEnter(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnTouchEnter(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnTouchEnterTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnTouchEnter(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnTouchLeave(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnTouchLeave(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnTouchLeaveTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnTouchLeave(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnTouchMove(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnTouchMove(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnTouchMoveTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnTouchMove(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnTouchUp(System.Windows.Input.TouchEventArgs)">
+            <summary>Sets the stub of UIElement.OnTouchUp(TouchEventArgs e)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnTouchUpTouchEventArgs">
+            <summary>Sets the stub of UIElement.OnTouchUp(TouchEventArgs e)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnVisualChildrenChanged(System.Windows.DependencyObject,System.Windows.DependencyObject)">
+            <summary>Sets the stub of Visual.OnVisualChildrenChanged(DependencyObject visualAdded, DependencyObject visualRemoved)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnVisualChildrenChangedDependencyObjectDependencyObject">
+            <summary>Sets the stub of Visual.OnVisualChildrenChanged(DependencyObject visualAdded, DependencyObject visualRemoved)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.OnVisualParentChanged(System.Windows.DependencyObject)">
+            <summary>Sets the stub of FrameworkElement.OnVisualParentChanged(DependencyObject oldParent)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.OnVisualParentChangedDependencyObject">
+            <summary>Sets the stub of FrameworkElement.OnVisualParentChanged(DependencyObject oldParent)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.ParentLayoutInvalidated(System.Windows.UIElement)">
+            <summary>Sets the stub of FrameworkElement.ParentLayoutInvalidated(UIElement child)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.ParentLayoutInvalidatedUIElement">
+            <summary>Sets the stub of FrameworkElement.ParentLayoutInvalidated(UIElement child)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.ShouldSerializeContent">
+            <summary>Sets the stub of ContentControl.ShouldSerializeContent()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.ShouldSerializeContent01">
+            <summary>Sets the stub of ContentControl.ShouldSerializeContent()</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.ShouldSerializeProperty(System.Windows.DependencyProperty)">
+            <summary>Sets the stub of DependencyObject.ShouldSerializeProperty(DependencyProperty dp)</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.ShouldSerializePropertyDependencyProperty">
+            <summary>Sets the stub of DependencyObject.ShouldSerializeProperty(DependencyProperty dp)</summary>
+        </member>
+        <member name="M:AppsTracker.Views.Fakes.StubAppDetailsView.ToString">
+            <summary>Sets the stub of Control.ToString()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.ToString01">
+            <summary>Sets the stub of Control.ToString()</summary>
+        </member>
+        <member name="F:AppsTracker.Views.Fakes.StubAppDetailsView.VisualChildrenCountGet">
+            <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.StubAppDetailsView.CallBase">
+            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.StubAppDetailsView.HandlesScrolling">
+            <summary>Sets the stub of Control.get_HandlesScrolling()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.StubAppDetailsView.HasEffectiveKeyboardFocus">
+            <summary>Sets the stub of UIElement.get_HasEffectiveKeyboardFocus()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.StubAppDetailsView.InstanceBehavior">
+            <summary>Gets or sets the instance behavior.</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.StubAppDetailsView.InstanceObserver">
+            <summary>Gets or sets the instance observer.</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.StubAppDetailsView.IsEnabledCore">
+            <summary>Sets the stub of UIElement.get_IsEnabledCore()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.StubAppDetailsView.LogicalChildren">
+            <summary>Sets the stub of ContentControl.get_LogicalChildren()</summary>
+        </member>
+        <member name="P:AppsTracker.Views.Fakes.StubAppDetailsView.VisualChildrenCount">
             <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
         </member>
         <member name="T:AppsTracker.Views.Fakes.StubDataHostView">
@@ -53687,822 +54503,6 @@
             <summary>Sets the stub of ContentControl.get_LogicalChildren()</summary>
         </member>
         <member name="P:AppsTracker.Views.Fakes.StubData_dayView.VisualChildrenCount">
-            <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
-        </member>
-        <member name="T:AppsTracker.Views.Fakes.StubData_logsView">
-            <summary>Stub type of AppsTracker.Views.Data_logsView</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.#ctor">
-            <summary>Initializes a new instance</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.AddChild(System.Object)">
-            <summary>Sets the stub of ContentControl.AddChild(Object value)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.AddChildObject">
-            <summary>Sets the stub of ContentControl.AddChild(Object value)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.AddText(System.String)">
-            <summary>Sets the stub of ContentControl.AddText(String text)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.AddTextString">
-            <summary>Sets the stub of ContentControl.AddText(String text)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.ArrangeOverride(System.Windows.Size)">
-            <summary>Sets the stub of Control.ArrangeOverride(Size arrangeBounds)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.ArrangeOverrideSize">
-            <summary>Sets the stub of Control.ArrangeOverride(Size arrangeBounds)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.BeginInit">
-            <summary>Sets the stub of FrameworkElement.BeginInit()</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.BeginInit01">
-            <summary>Sets the stub of FrameworkElement.BeginInit()</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.EndInit">
-            <summary>Sets the stub of FrameworkElement.EndInit()</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.EndInit01">
-            <summary>Sets the stub of FrameworkElement.EndInit()</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.GetLayoutClip(System.Windows.Size)">
-            <summary>Sets the stub of FrameworkElement.GetLayoutClip(Size layoutSlotSize)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.GetLayoutClipSize">
-            <summary>Sets the stub of FrameworkElement.GetLayoutClip(Size layoutSlotSize)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.GetUIParentCore">
-            <summary>Sets the stub of FrameworkElement.GetUIParentCore()</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.GetUIParentCore01">
-            <summary>Sets the stub of FrameworkElement.GetUIParentCore()</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.GetVisualChild(System.Int32)">
-            <summary>Sets the stub of FrameworkElement.GetVisualChild(Int32 index)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.GetVisualChildInt32">
-            <summary>Sets the stub of FrameworkElement.GetVisualChild(Int32 index)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.HandlesScrollingGet">
-            <summary>Sets the stub of Control.get_HandlesScrolling()</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.HasEffectiveKeyboardFocusGet">
-            <summary>Sets the stub of UIElement.get_HasEffectiveKeyboardFocus()</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.HitTestCore(System.Windows.Media.GeometryHitTestParameters)">
-            <summary>Sets the stub of UIElement.HitTestCore(GeometryHitTestParameters hitTestParameters)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.HitTestCore(System.Windows.Media.PointHitTestParameters)">
-            <summary>Sets the stub of UIElement.HitTestCore(PointHitTestParameters hitTestParameters)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.HitTestCoreGeometryHitTestParameters">
-            <summary>Sets the stub of UIElement.HitTestCore(GeometryHitTestParameters hitTestParameters)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.HitTestCorePointHitTestParameters">
-            <summary>Sets the stub of UIElement.HitTestCore(PointHitTestParameters hitTestParameters)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.InitializeStub">
-            <summary>Initializes a new instance of type StubData_logsView</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.IsEnabledCoreGet">
-            <summary>Sets the stub of UIElement.get_IsEnabledCore()</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.LogicalChildrenGet">
-            <summary>Sets the stub of ContentControl.get_LogicalChildren()</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.MeasureOverride(System.Windows.Size)">
-            <summary>Sets the stub of Control.MeasureOverride(Size constraint)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.MeasureOverrideSize">
-            <summary>Sets the stub of Control.MeasureOverride(Size constraint)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnAccessKey(System.Windows.Input.AccessKeyEventArgs)">
-            <summary>Sets the stub of UIElement.OnAccessKey(AccessKeyEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnAccessKeyAccessKeyEventArgs">
-            <summary>Sets the stub of UIElement.OnAccessKey(AccessKeyEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnApplyTemplate">
-            <summary>Sets the stub of FrameworkElement.OnApplyTemplate()</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnApplyTemplate01">
-            <summary>Sets the stub of FrameworkElement.OnApplyTemplate()</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnChildDesiredSizeChanged(System.Windows.UIElement)">
-            <summary>Sets the stub of UIElement.OnChildDesiredSizeChanged(UIElement child)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnChildDesiredSizeChangedUIElement">
-            <summary>Sets the stub of UIElement.OnChildDesiredSizeChanged(UIElement child)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnContentChanged(System.Object,System.Object)">
-            <summary>Sets the stub of ContentControl.OnContentChanged(Object oldContent, Object newContent)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnContentChangedObjectObject">
-            <summary>Sets the stub of ContentControl.OnContentChanged(Object oldContent, Object newContent)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnContentStringFormatChanged(System.String,System.String)">
-            <summary>Sets the stub of ContentControl.OnContentStringFormatChanged(String oldContentStringFormat, String newContentStringFormat)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnContentStringFormatChangedStringString">
-            <summary>Sets the stub of ContentControl.OnContentStringFormatChanged(String oldContentStringFormat, String newContentStringFormat)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnContentTemplateChanged(System.Windows.DataTemplate,System.Windows.DataTemplate)">
-            <summary>Sets the stub of ContentControl.OnContentTemplateChanged(DataTemplate oldContentTemplate, DataTemplate newContentTemplate)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnContentTemplateChangedDataTemplateDataTemplate">
-            <summary>Sets the stub of ContentControl.OnContentTemplateChanged(DataTemplate oldContentTemplate, DataTemplate newContentTemplate)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnContentTemplateSelectorChanged(System.Windows.Controls.DataTemplateSelector,System.Windows.Controls.DataTemplateSelector)">
-            <summary>Sets the stub of ContentControl.OnContentTemplateSelectorChanged(DataTemplateSelector oldContentTemplateSelector, DataTemplateSelector newContentTemplateSelector)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnContentTemplateSelectorChangedDataTemplateSelectorDataTemplateSelector">
-            <summary>Sets the stub of ContentControl.OnContentTemplateSelectorChanged(DataTemplateSelector oldContentTemplateSelector, DataTemplateSelector newContentTemplateSelector)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnContextMenuClosing(System.Windows.Controls.ContextMenuEventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnContextMenuClosing(ContextMenuEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnContextMenuClosingContextMenuEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnContextMenuClosing(ContextMenuEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnContextMenuOpening(System.Windows.Controls.ContextMenuEventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnContextMenuOpening(ContextMenuEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnContextMenuOpeningContextMenuEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnContextMenuOpening(ContextMenuEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnCreateAutomationPeer">
-            <summary>Sets the stub of UserControl.OnCreateAutomationPeer()</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnCreateAutomationPeer01">
-            <summary>Sets the stub of UserControl.OnCreateAutomationPeer()</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnDragEnter(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnDragEnter(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnDragEnterDragEventArgs">
-            <summary>Sets the stub of UIElement.OnDragEnter(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnDragLeave(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnDragLeave(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnDragLeaveDragEventArgs">
-            <summary>Sets the stub of UIElement.OnDragLeave(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnDragOver(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnDragOver(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnDragOverDragEventArgs">
-            <summary>Sets the stub of UIElement.OnDragOver(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnDrop(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnDrop(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnDropDragEventArgs">
-            <summary>Sets the stub of UIElement.OnDrop(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnGiveFeedback(System.Windows.GiveFeedbackEventArgs)">
-            <summary>Sets the stub of UIElement.OnGiveFeedback(GiveFeedbackEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnGiveFeedbackGiveFeedbackEventArgs">
-            <summary>Sets the stub of UIElement.OnGiveFeedback(GiveFeedbackEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnGotFocus(System.Windows.RoutedEventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnGotFocus(RoutedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnGotFocusRoutedEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnGotFocus(RoutedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnGotKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnGotKeyboardFocusKeyboardFocusChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnGotMouseCapture(System.Windows.Input.MouseEventArgs)">
-            <summary>Sets the stub of UIElement.OnGotMouseCapture(MouseEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnGotMouseCaptureMouseEventArgs">
-            <summary>Sets the stub of UIElement.OnGotMouseCapture(MouseEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnGotStylusCapture(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnGotStylusCapture(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnGotStylusCaptureStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnGotStylusCapture(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnGotTouchCapture(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnGotTouchCapture(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnGotTouchCaptureTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnGotTouchCapture(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnInitialized(System.EventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnInitialized(EventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnInitializedEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnInitialized(EventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnIsKeyboardFocusWithinChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsKeyboardFocusWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnIsKeyboardFocusWithinChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsKeyboardFocusWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnIsKeyboardFocusedChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsKeyboardFocusedChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnIsKeyboardFocusedChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsKeyboardFocusedChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnIsMouseCaptureWithinChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsMouseCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnIsMouseCaptureWithinChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsMouseCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnIsMouseCapturedChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsMouseCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnIsMouseCapturedChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsMouseCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnIsMouseDirectlyOverChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsMouseDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnIsMouseDirectlyOverChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsMouseDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnIsStylusCaptureWithinChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsStylusCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnIsStylusCaptureWithinChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsStylusCaptureWithinChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnIsStylusCapturedChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsStylusCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnIsStylusCapturedChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsStylusCapturedChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnIsStylusDirectlyOverChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnIsStylusDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnIsStylusDirectlyOverChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnIsStylusDirectlyOverChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnKeyDown(System.Windows.Input.KeyEventArgs)">
-            <summary>Sets the stub of UIElement.OnKeyDown(KeyEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnKeyDownKeyEventArgs">
-            <summary>Sets the stub of UIElement.OnKeyDown(KeyEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnKeyUp(System.Windows.Input.KeyEventArgs)">
-            <summary>Sets the stub of UIElement.OnKeyUp(KeyEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnKeyUpKeyEventArgs">
-            <summary>Sets the stub of UIElement.OnKeyUp(KeyEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnLostFocus(System.Windows.RoutedEventArgs)">
-            <summary>Sets the stub of UIElement.OnLostFocus(RoutedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnLostFocusRoutedEventArgs">
-            <summary>Sets the stub of UIElement.OnLostFocus(RoutedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnLostKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnLostKeyboardFocusKeyboardFocusChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnLostMouseCapture(System.Windows.Input.MouseEventArgs)">
-            <summary>Sets the stub of UIElement.OnLostMouseCapture(MouseEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnLostMouseCaptureMouseEventArgs">
-            <summary>Sets the stub of UIElement.OnLostMouseCapture(MouseEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnLostStylusCapture(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnLostStylusCapture(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnLostStylusCaptureStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnLostStylusCapture(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnLostTouchCapture(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnLostTouchCapture(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnLostTouchCaptureTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnLostTouchCapture(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnManipulationBoundaryFeedback(System.Windows.Input.ManipulationBoundaryFeedbackEventArgs)">
-            <summary>Sets the stub of UIElement.OnManipulationBoundaryFeedback(ManipulationBoundaryFeedbackEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnManipulationBoundaryFeedbackManipulationBoundaryFeedbackEventArgs">
-            <summary>Sets the stub of UIElement.OnManipulationBoundaryFeedback(ManipulationBoundaryFeedbackEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnManipulationCompleted(System.Windows.Input.ManipulationCompletedEventArgs)">
-            <summary>Sets the stub of UIElement.OnManipulationCompleted(ManipulationCompletedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnManipulationCompletedManipulationCompletedEventArgs">
-            <summary>Sets the stub of UIElement.OnManipulationCompleted(ManipulationCompletedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnManipulationDelta(System.Windows.Input.ManipulationDeltaEventArgs)">
-            <summary>Sets the stub of UIElement.OnManipulationDelta(ManipulationDeltaEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnManipulationDeltaManipulationDeltaEventArgs">
-            <summary>Sets the stub of UIElement.OnManipulationDelta(ManipulationDeltaEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnManipulationInertiaStarting(System.Windows.Input.ManipulationInertiaStartingEventArgs)">
-            <summary>Sets the stub of UIElement.OnManipulationInertiaStarting(ManipulationInertiaStartingEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnManipulationInertiaStartingManipulationInertiaStartingEventArgs">
-            <summary>Sets the stub of UIElement.OnManipulationInertiaStarting(ManipulationInertiaStartingEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnManipulationStarted(System.Windows.Input.ManipulationStartedEventArgs)">
-            <summary>Sets the stub of UIElement.OnManipulationStarted(ManipulationStartedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnManipulationStartedManipulationStartedEventArgs">
-            <summary>Sets the stub of UIElement.OnManipulationStarted(ManipulationStartedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnManipulationStarting(System.Windows.Input.ManipulationStartingEventArgs)">
-            <summary>Sets the stub of UIElement.OnManipulationStarting(ManipulationStartingEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnManipulationStartingManipulationStartingEventArgs">
-            <summary>Sets the stub of UIElement.OnManipulationStarting(ManipulationStartingEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnMouseDoubleClick(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of Control.OnMouseDoubleClick(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnMouseDoubleClickMouseButtonEventArgs">
-            <summary>Sets the stub of Control.OnMouseDoubleClick(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnMouseDown(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnMouseDownMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnMouseEnter(System.Windows.Input.MouseEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseEnter(MouseEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnMouseEnterMouseEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseEnter(MouseEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnMouseLeave(System.Windows.Input.MouseEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseLeave(MouseEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnMouseLeaveMouseEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseLeave(MouseEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnMouseLeftButtonDown(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnMouseLeftButtonDownMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnMouseLeftButtonUp(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnMouseLeftButtonUpMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnMouseMove(System.Windows.Input.MouseEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseMove(MouseEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnMouseMoveMouseEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseMove(MouseEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnMouseRightButtonDown(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseRightButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnMouseRightButtonDownMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseRightButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnMouseRightButtonUp(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseRightButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnMouseRightButtonUpMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseRightButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnMouseUp(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnMouseUpMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnMouseWheel(System.Windows.Input.MouseWheelEventArgs)">
-            <summary>Sets the stub of UIElement.OnMouseWheel(MouseWheelEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnMouseWheelMouseWheelEventArgs">
-            <summary>Sets the stub of UIElement.OnMouseWheel(MouseWheelEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewDragEnter(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewDragEnter(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewDragEnterDragEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewDragEnter(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewDragLeave(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewDragLeave(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewDragLeaveDragEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewDragLeave(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewDragOver(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewDragOver(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewDragOverDragEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewDragOver(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewDrop(System.Windows.DragEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewDrop(DragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewDropDragEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewDrop(DragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewGiveFeedback(System.Windows.GiveFeedbackEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewGiveFeedback(GiveFeedbackEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewGiveFeedbackGiveFeedbackEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewGiveFeedback(GiveFeedbackEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewGotKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewGotKeyboardFocusKeyboardFocusChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewGotKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewKeyDown(System.Windows.Input.KeyEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewKeyDown(KeyEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewKeyDownKeyEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewKeyDown(KeyEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewKeyUp(System.Windows.Input.KeyEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewKeyUp(KeyEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewKeyUpKeyEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewKeyUp(KeyEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewLostKeyboardFocus(System.Windows.Input.KeyboardFocusChangedEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewLostKeyboardFocusKeyboardFocusChangedEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewLostKeyboardFocus(KeyboardFocusChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseDoubleClick(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of Control.OnPreviewMouseDoubleClick(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseDoubleClickMouseButtonEventArgs">
-            <summary>Sets the stub of Control.OnPreviewMouseDoubleClick(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseDown(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseDownMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseLeftButtonDown(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseLeftButtonDownMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseLeftButtonUp(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseLeftButtonUpMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseLeftButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseMove(System.Windows.Input.MouseEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseMove(MouseEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseMoveMouseEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseMove(MouseEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseRightButtonDown(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseRightButtonDownMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonDown(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseRightButtonUp(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseRightButtonUpMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseRightButtonUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseUp(System.Windows.Input.MouseButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseUpMouseButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseUp(MouseButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseWheel(System.Windows.Input.MouseWheelEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewMouseWheel(MouseWheelEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewMouseWheelMouseWheelEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewMouseWheel(MouseWheelEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewQueryContinueDrag(System.Windows.QueryContinueDragEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewQueryContinueDragQueryContinueDragEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusButtonDown(System.Windows.Input.StylusButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusButtonDown(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusButtonDownStylusButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusButtonDown(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusButtonUp(System.Windows.Input.StylusButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusButtonUp(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusButtonUpStylusButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusButtonUp(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusDown(System.Windows.Input.StylusDownEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusDown(StylusDownEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusDownStylusDownEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusDown(StylusDownEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusInAirMove(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusInAirMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusInAirMoveStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusInAirMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusInRange(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusInRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusInRangeStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusInRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusMove(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusMoveStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusOutOfRange(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusOutOfRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusOutOfRangeStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusOutOfRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusSystemGesture(System.Windows.Input.StylusSystemGestureEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusSystemGestureStylusSystemGestureEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusUp(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewStylusUp(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewStylusUpStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewStylusUp(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewTextInput(System.Windows.Input.TextCompositionEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewTextInput(TextCompositionEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewTextInputTextCompositionEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewTextInput(TextCompositionEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewTouchDown(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewTouchDown(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewTouchDownTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewTouchDown(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewTouchMove(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewTouchMove(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewTouchMoveTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewTouchMove(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewTouchUp(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnPreviewTouchUp(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPreviewTouchUpTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnPreviewTouchUp(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnPropertyChanged(System.Windows.DependencyPropertyChangedEventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnPropertyChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnPropertyChangedDependencyPropertyChangedEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnPropertyChanged(DependencyPropertyChangedEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnQueryContinueDrag(System.Windows.QueryContinueDragEventArgs)">
-            <summary>Sets the stub of UIElement.OnQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnQueryContinueDragQueryContinueDragEventArgs">
-            <summary>Sets the stub of UIElement.OnQueryContinueDrag(QueryContinueDragEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnQueryCursor(System.Windows.Input.QueryCursorEventArgs)">
-            <summary>Sets the stub of UIElement.OnQueryCursor(QueryCursorEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnQueryCursorQueryCursorEventArgs">
-            <summary>Sets the stub of UIElement.OnQueryCursor(QueryCursorEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnRender(System.Windows.Media.DrawingContext)">
-            <summary>Sets the stub of UIElement.OnRender(DrawingContext drawingContext)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnRenderDrawingContext">
-            <summary>Sets the stub of UIElement.OnRender(DrawingContext drawingContext)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnRenderSizeChanged(System.Windows.SizeChangedInfo)">
-            <summary>Sets the stub of FrameworkElement.OnRenderSizeChanged(SizeChangedInfo sizeInfo)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnRenderSizeChangedSizeChangedInfo">
-            <summary>Sets the stub of FrameworkElement.OnRenderSizeChanged(SizeChangedInfo sizeInfo)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnStyleChanged(System.Windows.Style,System.Windows.Style)">
-            <summary>Sets the stub of FrameworkElement.OnStyleChanged(Style oldStyle, Style newStyle)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnStyleChangedStyleStyle">
-            <summary>Sets the stub of FrameworkElement.OnStyleChanged(Style oldStyle, Style newStyle)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnStylusButtonDown(System.Windows.Input.StylusButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusButtonDown(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnStylusButtonDownStylusButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusButtonDown(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnStylusButtonUp(System.Windows.Input.StylusButtonEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusButtonUp(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnStylusButtonUpStylusButtonEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusButtonUp(StylusButtonEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnStylusDown(System.Windows.Input.StylusDownEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusDown(StylusDownEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnStylusDownStylusDownEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusDown(StylusDownEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnStylusEnter(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusEnter(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnStylusEnterStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusEnter(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnStylusInAirMove(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusInAirMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnStylusInAirMoveStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusInAirMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnStylusInRange(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusInRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnStylusInRangeStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusInRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnStylusLeave(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusLeave(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnStylusLeaveStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusLeave(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnStylusMove(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnStylusMoveStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusMove(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnStylusOutOfRange(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusOutOfRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnStylusOutOfRangeStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusOutOfRange(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnStylusSystemGesture(System.Windows.Input.StylusSystemGestureEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnStylusSystemGestureStylusSystemGestureEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusSystemGesture(StylusSystemGestureEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnStylusUp(System.Windows.Input.StylusEventArgs)">
-            <summary>Sets the stub of UIElement.OnStylusUp(StylusEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnStylusUpStylusEventArgs">
-            <summary>Sets the stub of UIElement.OnStylusUp(StylusEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnTemplateChanged(System.Windows.Controls.ControlTemplate,System.Windows.Controls.ControlTemplate)">
-            <summary>Sets the stub of Control.OnTemplateChanged(ControlTemplate oldTemplate, ControlTemplate newTemplate)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnTemplateChangedControlTemplateControlTemplate">
-            <summary>Sets the stub of Control.OnTemplateChanged(ControlTemplate oldTemplate, ControlTemplate newTemplate)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnTextInput(System.Windows.Input.TextCompositionEventArgs)">
-            <summary>Sets the stub of UIElement.OnTextInput(TextCompositionEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnTextInputTextCompositionEventArgs">
-            <summary>Sets the stub of UIElement.OnTextInput(TextCompositionEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnToolTipClosing(System.Windows.Controls.ToolTipEventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnToolTipClosing(ToolTipEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnToolTipClosingToolTipEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnToolTipClosing(ToolTipEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnToolTipOpening(System.Windows.Controls.ToolTipEventArgs)">
-            <summary>Sets the stub of FrameworkElement.OnToolTipOpening(ToolTipEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnToolTipOpeningToolTipEventArgs">
-            <summary>Sets the stub of FrameworkElement.OnToolTipOpening(ToolTipEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnTouchDown(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnTouchDown(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnTouchDownTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnTouchDown(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnTouchEnter(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnTouchEnter(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnTouchEnterTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnTouchEnter(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnTouchLeave(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnTouchLeave(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnTouchLeaveTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnTouchLeave(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnTouchMove(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnTouchMove(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnTouchMoveTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnTouchMove(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnTouchUp(System.Windows.Input.TouchEventArgs)">
-            <summary>Sets the stub of UIElement.OnTouchUp(TouchEventArgs e)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnTouchUpTouchEventArgs">
-            <summary>Sets the stub of UIElement.OnTouchUp(TouchEventArgs e)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnVisualChildrenChanged(System.Windows.DependencyObject,System.Windows.DependencyObject)">
-            <summary>Sets the stub of Visual.OnVisualChildrenChanged(DependencyObject visualAdded, DependencyObject visualRemoved)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnVisualChildrenChangedDependencyObjectDependencyObject">
-            <summary>Sets the stub of Visual.OnVisualChildrenChanged(DependencyObject visualAdded, DependencyObject visualRemoved)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.OnVisualParentChanged(System.Windows.DependencyObject)">
-            <summary>Sets the stub of FrameworkElement.OnVisualParentChanged(DependencyObject oldParent)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.OnVisualParentChangedDependencyObject">
-            <summary>Sets the stub of FrameworkElement.OnVisualParentChanged(DependencyObject oldParent)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.ParentLayoutInvalidated(System.Windows.UIElement)">
-            <summary>Sets the stub of FrameworkElement.ParentLayoutInvalidated(UIElement child)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.ParentLayoutInvalidatedUIElement">
-            <summary>Sets the stub of FrameworkElement.ParentLayoutInvalidated(UIElement child)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.ShouldSerializeContent">
-            <summary>Sets the stub of ContentControl.ShouldSerializeContent()</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.ShouldSerializeContent01">
-            <summary>Sets the stub of ContentControl.ShouldSerializeContent()</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.ShouldSerializeProperty(System.Windows.DependencyProperty)">
-            <summary>Sets the stub of DependencyObject.ShouldSerializeProperty(DependencyProperty dp)</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.ShouldSerializePropertyDependencyProperty">
-            <summary>Sets the stub of DependencyObject.ShouldSerializeProperty(DependencyProperty dp)</summary>
-        </member>
-        <member name="M:AppsTracker.Views.Fakes.StubData_logsView.ToString">
-            <summary>Sets the stub of Control.ToString()</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.ToString01">
-            <summary>Sets the stub of Control.ToString()</summary>
-        </member>
-        <member name="F:AppsTracker.Views.Fakes.StubData_logsView.VisualChildrenCountGet">
-            <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.StubData_logsView.CallBase">
-            <summary>Gets or sets a value that indicates if the base method should be called instead of the fallback behavior</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.StubData_logsView.HandlesScrolling">
-            <summary>Sets the stub of Control.get_HandlesScrolling()</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.StubData_logsView.HasEffectiveKeyboardFocus">
-            <summary>Sets the stub of UIElement.get_HasEffectiveKeyboardFocus()</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.StubData_logsView.InstanceBehavior">
-            <summary>Gets or sets the instance behavior.</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.StubData_logsView.InstanceObserver">
-            <summary>Gets or sets the instance observer.</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.StubData_logsView.IsEnabledCore">
-            <summary>Sets the stub of UIElement.get_IsEnabledCore()</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.StubData_logsView.LogicalChildren">
-            <summary>Sets the stub of ContentControl.get_LogicalChildren()</summary>
-        </member>
-        <member name="P:AppsTracker.Views.Fakes.StubData_logsView.VisualChildrenCount">
             <summary>Sets the stub of FrameworkElement.get_VisualChildrenCount()</summary>
         </member>
         <member name="T:AppsTracker.Views.Fakes.StubKeylogsView">
