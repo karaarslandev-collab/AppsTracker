@@ -4,15 +4,15 @@ using AppsTracker.Data.Service;
 
 namespace AppsTracker.Views
 {
-    public partial class Data_dayView : UserControl
+    public partial class AppOverView : UserControl
     {
         private readonly IXmlSettingsService xmlService;
 
-        public Data_dayView()
+        public AppOverView()
         {
             InitializeComponent();
             xmlService = ServiceFactory.Get<IXmlSettingsService>();
-            var height = xmlService.DaysViewSettings.SeparatorPosition;
+            var height = xmlService.LogsViewSettings.HorizontalSeparatorPosition;
             if (height != default(double))
                 rootLayout.RowDefinitions[1].Height = new GridLength(height);
         }
@@ -23,7 +23,7 @@ namespace AppsTracker.Views
             {
                 var height = rootLayout.RowDefinitions[1].ActualHeight + e.VerticalChange;
                 rootLayout.RowDefinitions[1].Height = new GridLength(height);
-                xmlService.DaysViewSettings.SeparatorPosition = height;
+                xmlService.LogsViewSettings.HorizontalSeparatorPosition = height;
             }
         }
     }

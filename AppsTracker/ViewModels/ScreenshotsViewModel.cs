@@ -90,8 +90,8 @@ namespace AppsTracker.ViewModels
         private IEnumerable<Log> GetContent()
         {
             return dataService.GetFiltered<Log>(l => l.Screenshots.Count > 0
-                                                && l.DateCreated >= Globals.Date1
-                                                && l.DateCreated <= Globals.Date2
+                                                && l.DateCreated >= Globals.DateFrom
+                                                && l.DateCreated <= Globals.DateTo
                                                 && l.Window.Application.UserID == Globals.SelectedUserID
                                                 , l => l.Screenshots
                                                 , l => l.Window.Application);
