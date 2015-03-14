@@ -33649,17 +33649,17 @@
         <member name="P:AppsTracker.Fakes.ShimGlobals.DBSizeOperationalSetBoolean">
             <summary>Sets the shim of Globals.set_DBSizeOperational(Boolean value)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimGlobals.Date1Get">
-            <summary>Sets the shim of Globals.get_Date1()</summary>
+        <member name="P:AppsTracker.Fakes.ShimGlobals.DateFromGet">
+            <summary>Sets the shim of Globals.get_DateFrom()</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimGlobals.Date1SetDateTime">
-            <summary>Sets the shim of Globals.set_Date1(DateTime value)</summary>
+        <member name="P:AppsTracker.Fakes.ShimGlobals.DateFromSetDateTime">
+            <summary>Sets the shim of Globals.set_DateFrom(DateTime value)</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimGlobals.Date2Get">
-            <summary>Sets the shim of Globals.get_Date2()</summary>
+        <member name="P:AppsTracker.Fakes.ShimGlobals.DateToGet">
+            <summary>Sets the shim of Globals.get_DateTo()</summary>
         </member>
-        <member name="P:AppsTracker.Fakes.ShimGlobals.Date2SetDateTime">
-            <summary>Sets the shim of Globals.set_Date2(DateTime value)</summary>
+        <member name="P:AppsTracker.Fakes.ShimGlobals.DateToSetDateTime">
+            <summary>Sets the shim of Globals.set_DateTo(DateTime value)</summary>
         </member>
         <member name="P:AppsTracker.Fakes.ShimGlobals.GetDBSize">
             <summary>Sets the shim of Globals.GetDBSize()</summary>
@@ -37837,9 +37837,6 @@
         <member name="P:AppsTracker.MVVM.Fakes.ShimObservableObject.Behavior">
             <summary>Assigns the behavior for all methods of the shimmed type</summary>
         </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimObservableObject.ClearPropertyChangedEventHandlers">
-            <summary>Sets the shim of ObservableObject.ClearPropertyChangedEventHandlers()</summary>
-        </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimObservableObject.Constructor">
             <summary>Sets the shim of ObservableObject.ObservableObject()</summary>
         </member>
@@ -37855,8 +37852,8 @@
         <member name="T:AppsTracker.MVVM.Fakes.ShimObservableObject.AllInstances">
             <summary>Define shims for all instances members</summary>
         </member>
-        <member name="P:AppsTracker.MVVM.Fakes.ShimObservableObject.AllInstances.ClearPropertyChangedEventHandlers">
-            <summary>Sets the shim of ObservableObject.ClearPropertyChangedEventHandlers()</summary>
+        <member name="M:AppsTracker.MVVM.Fakes.ShimObservableObject.AllInstances.SetPropertyValueOf1M0RefM0String``1(Microsoft.QualityTools.Testing.Fakes.Delegates.AppstrackerDelegates.Ref1Action4{AppsTracker.MVVM.ObservableObject,``0,``0,System.String})">
+            <summary>Sets the shim of ObservableObject.SetPropertyValue(!!0&amp; target, !!0 value, String caller)</summary>
         </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimObservableObject.AllInstances.PropertyChangedAddPropertyChangedEventHandler">
             <summary>Sets the shim of ObservableObject.add_PropertyChanged(PropertyChangedEventHandler value)</summary>
@@ -37905,9 +37902,6 @@
         </member>
         <member name="T:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances">
             <summary>Define shims for all instances members</summary>
-        </member>
-        <member name="M:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.SetPropertyValueOf1M0RefM0String``1(Microsoft.QualityTools.Testing.Fakes.Delegates.AppstrackerDelegates.Ref1Action4{AppsTracker.MVVM.ViewModelBase,``0,``0,System.String})">
-            <summary>Sets the shim of ViewModelBase.SetPropertyValue(!!0&amp; target, !!0 value, String caller)</summary>
         </member>
         <member name="P:AppsTracker.MVVM.Fakes.ShimViewModelBase.AllInstances.Dispose">
             <summary>Sets the shim of ViewModelBase.Dispose()</summary>
