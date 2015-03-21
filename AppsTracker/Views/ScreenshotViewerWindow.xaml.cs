@@ -1,12 +1,12 @@
-﻿using AppsTracker.ViewModels;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Windows;
 using System.Windows.Input;
 using System.Windows.Media.Animation;
+using AppsTracker.ViewModels;
 
-namespace AppsTracker.Controls
+namespace AppsTracker.Views
 {
     public partial class ScreenshotViewerWindow : Window
     {
@@ -100,16 +100,6 @@ namespace AppsTracker.Controls
         {
             ScaleUnloaded();
             e.Handled = true;
-        }
-
-        private void Window_MouseMove(object sender, MouseEventArgs e)
-        {
-
-        }
-
-        private void Window_MouseDown(object sender, MouseButtonEventArgs e)
-        {
-
         }
 
     }

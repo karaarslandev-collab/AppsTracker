@@ -3,26 +3,25 @@ using System.Windows;
 using System.Windows.Input;
 using System.Windows.Media.Animation;
 using AppsTracker.ViewModels;
-using AppsTracker.Data;
 
 namespace AppsTracker
 {
     public partial class MainWindow : Window, IDisposable
     {
-        private bool _disposed;
-        private MainViewModel _mainViewModel;
+        private bool disposed;
+        private readonly MainViewModel mainViewModel;
 
         public MainWindow()
         {
             InitializeComponent();
-            _mainViewModel = new MainViewModel();
-            this.DataContext = _mainViewModel;
+            mainViewModel = new MainViewModel();
+            this.DataContext = mainViewModel;
             this.Loaded += (s, e) =>
             {
                 ScaleLoaded();
                 this.MaxHeight = System.Windows.Forms.Screen.PrimaryScreen.WorkingArea.Height + 7;
             };
-            this.Closing += (s, e) => { _mainViewModel.Dispose(); _mainViewModel = null; };
+            this.Closing += (s, e) => { mainViewModel.Dispose(); };
         }
 
         #region Animations
@@ -119,10 +118,10 @@ namespace AppsTracker
 
         private void Dispose(bool disposing)
         {
-            if (!_disposed)
+            if (!disposed)
             {
-                _disposed = true;
-                _mainViewModel.Dispose();
+                disposed = true;
+                mainViewModel.Dispose();
             }
         }
     }

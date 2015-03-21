@@ -9,11 +9,10 @@
 using System.Security.Cryptography;
 using System.Text;
 
-namespace AppsTracker.Encryption
+namespace AppsTracker.Hashing
 {
-    internal static class Encrypt
+    internal static class Hash
     {
-
         private static byte[] GetHashSHA2(string inputString)
         {
             HashAlgorithm algorithm = SHA256.Create();
