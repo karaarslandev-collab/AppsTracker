@@ -1,6 +1,6 @@
 ﻿using AppsTracker.Data.Models;
 
-namespace AppsTracker.Tracking.Helpers
+namespace AppsTracker.Tracking.Limits
 {
     public interface ILimitHandler
     {
